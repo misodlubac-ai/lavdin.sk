@@ -1,0 +1,11 @@
+# Lavdin - Rezervačný systém
+
+Lavdin spája zákazníkov s prevádzkami v okolí. Pridajte svoju službu do moderného vyhľadávača, získajte vlastný profil a nechajte ľudí nájsť vás presne vo chvíli, keď hľadajú termín.
+
+## Odkazy
+
+- [Hlavná stránka](https://www.lavdin.sk)
+- [Katalóg služieb](https://panel.lavdin.sk/catalog)
+- [Komunitné fórum](https://forum.lavdin.sk)
+- [Zásady ochrany osobných údajov](https://www.lavdin.sk/privacy)
+- [Obchodné podmienky](https://www.lavdin.sk/terms)

@@ -1,0 +1,35 @@
+--- app/Services/SuperAdmin/SuperAdminDebug.php	2026-10-16 13:46:42.000000000 -0500
++++ .agents/teamwork/explorer_m2_remediation_1/proposed_SuperAdminDebug.php	2026-10-16 14:05:21.000000000 -0500
+@@ -26,18 +26,18 @@
+ 
+ namespace App\Services\SuperAdmin;
+ 
+-use App\Core\Auth;
++use Exception;
++use PDO;
+ use App\Core\Classes\Database;
+ use App\Core\FileCache;
+-use App\Core\Mail;
+-use App\Models\Company;
+ use App\Services\SuperAdmin\SuperAdmin;
+ use App\Services\SuperAdmin\SuperAdminCompanies;
+-use Exception;
++use App\Core\Auth;
++use App\Core\Mail;
++use App\Models\Company;
+ 
+ use function defined;
+ use function in_array;
+-use function intval;
+ use function strlen;
+ 
+ /**
+@@ -438,7 +438,7 @@
+ 
+         if ($tester_action === 'mock_data' && ($post['mock_type'] ?? '') === 'registration') {
+             $unique = time();
+-            $data = ['name' => "Mock Company $unique", 'email' => "mock{$unique}@" . APP_DOMAIN, 'password' => 'MockPass123!', 'subdomain' => "mock-{$unique}", 'firstname' => 'Mock', 'lastname' => 'Admin', 'street' => 'Mock Street 1', 'city' => 'Mock City', 'zip' => '12345', 'phone' => '+421900000000'];
++            $data = ['name' => 'Mock Company ' . $unique, 'email' => "mock{$unique}@" . APP_DOMAIN, 'password' => 'MockPass123!', 'subdomain' => "mock-{$unique}", 'firstname' => 'Mock', 'lastname' => 'Admin', 'street' => 'Mock Street 1', 'city' => 'Mock City', 'zip' => '12345', 'phone' => '+421900000000'];
+             try {
+                 $result = $GLOBALS["app"]->get(Company::class)->register($data);
+                 if ($result['success']) {

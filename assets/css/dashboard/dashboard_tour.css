@@ -1,0 +1,194 @@
+.tour-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1080;
+  background: 0 0;
+  pointer-events: auto;
+}
+.tour-spotlight-hole {
+  position: fixed;
+  z-index: 1081;
+  border-radius: var(--radius-md);
+  box-shadow:
+    0 0 0 9999px rgba(2, 6, 23, 0.65),
+    0 0 15px rgba(0, 0, 0, 0.5) inset;
+  border: 2px solid var(--color-blue-500);
+  background: 0 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.tour-popover {
+  position: absolute;
+  width: 320px;
+  background: var(--color-white);
+  color: var(--color-slate-700);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  z-index: 1082;
+  display: none;
+  border: 1px solid var(--color-border-light);
+  box-shadow: 0 20px 40px -15px rgba(2, 6, 23, 0.15);
+  font-family: Inter, system-ui, sans-serif;
+}
+.tour-popover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-slate-100);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+.tour-popover-title {
+  font-size: 0.95rem;
+  color: var(--color-blue-600);
+  font-weight: 700;
+  font-family: Outfit, sans-serif;
+  margin: 0;
+}
+.tour-close-btn {
+  background: 0 0;
+  border: none;
+  color: var(--color-text-muted);
+  opacity: 0.7;
+  transition: 0.2s;
+  padding: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.tour-close-btn:hover {
+  color: var(--color-text-main);
+  opacity: 1;
+  transform: translateY(-4px);
+}
+.tour-popover-body {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--color-slate-600);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.tour-popover-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-slate-100);
+  padding-top: 12px;
+  font-weight: 600;
+}
+.tour-popover-buttons {
+  display: flex;
+  gap: 8px;
+}
+.tour-popover-buttons button {
+  border-radius: var(--radius-md);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border: none;
+  transition: 0.2s;
+}
+.tour-popover-buttons .btn-prev {
+  background: var(--color-slate-100);
+  color: var(--color-slate-600);
+}
+.tour-popover-buttons .btn-prev:hover {
+  background: var(--color-slate-200);
+  color: var(--color-text-main);
+}
+.tour-popover-buttons .btn-next,
+[data-bs-theme="dark"] body .tour-popover-buttons .btn-next {
+  background: var(--color-blue-600);
+  color: var(--color-white);
+}
+.tour-popover-buttons .btn-next:hover {
+  background: var(--color-blue-700);
+}
+.tour-progress-bar-wrap {
+  width: 100%;
+  height: 4px;
+  background: var(--color-slate-100);
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  overflow: hidden;
+}
+.tour-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(
+    90deg,
+    var(--color-blue-600),
+    var(--color-blue-500)
+  );
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+  transition: width 0.3s;
+}
+[data-bs-theme="dark"] body .tour-popover {
+  background: var(--color-bg-surface);
+  color: var(--color-slate-200);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+[data-bs-theme="dark"] body .tour-popover-header {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+[data-bs-theme="dark"] body .tour-popover-title {
+  color: var(--color-blue-400);
+}
+[data-bs-theme="dark"] body .tour-close-btn {
+  color: var(--color-text-muted);
+}
+[data-bs-theme="dark"] body .tour-close-btn:hover {
+  color: var(--color-white);
+}
+[data-bs-theme="dark"] body .tour-popover-body {
+  color: var(--color-slate-300);
+}
+[data-bs-theme="dark"] body .tour-popover-footer {
+  color: var(--color-text-muted);
+  border-top-color: rgba(255, 255, 255, 0.05);
+}
+[data-bs-theme="dark"] body .tour-popover-buttons .btn-prev {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-slate-300);
+}
+[data-bs-theme="dark"] body .tour-popover-buttons .btn-prev:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--color-white);
+}
+[data-bs-theme="dark"] body .tour-progress-bar-wrap {
+  background: rgba(255, 255, 255, 0.08);
+}
+[data-bs-theme="dark"] body .tour-progress-bar {
+  background: linear-gradient(
+    90deg,
+    var(--color-blue-500),
+    var(--color-blue-400)
+  );
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+@media (max-width: 991px) {
+  .tour-popover {
+    width: calc(100% - 30px);
+    left: 15px !important;
+    right: 15px !important;
+    position: fixed !important;
+    max-height: 50vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 12px 16px !important;
+  }
+  .tour-popover-body {
+    overflow-y: auto !important;
+    max-height: 25vh !important;
+    margin-bottom: 12px !important;
+  }
+}

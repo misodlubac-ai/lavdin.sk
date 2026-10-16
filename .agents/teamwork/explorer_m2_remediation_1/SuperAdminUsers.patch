@@ -1,0 +1,205 @@
+--- app/Services/SuperAdmin/SuperAdminUsers.php	2026-10-16 13:46:19.000000000 -0500
++++ .agents/teamwork/explorer_m2_remediation_1/proposed_SuperAdminUsers.php	2026-10-16 14:05:21.000000000 -0500
+@@ -27,13 +27,11 @@
+ 
+ namespace App\Services\SuperAdmin;
+ 
+-use App\Core\Auth;
++use Exception;
++use PDO;
+ use App\Core\Classes\Database;
+ use App\Services\SuperAdmin\SuperAdmin;
+-use Exception;
+-
+-use function defined;
+-use function in_array;
++use App\Core\Auth;
+ 
+ if (!defined('IN_LAVDIN')) {
+     exit;
+@@ -56,7 +54,7 @@
+     {
+         try {
+             return Database::getInstance()->fetchAll("SELECT * FROM roles ORDER BY id ASC");
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::getAllRoles error: " . $e->getMessage());
+             return [];
+         }
+@@ -117,11 +115,11 @@
+             $baseSql .= " AND u.email_verified_at IS NULL";
+         }
+ 
+-        $countSql = "SELECT COUNT(*) $baseSql";
++        $countSql = "SELECT COUNT(*) " . $baseSql;
+         $totalRecords = (int) $db->fetchValue($countSql, $params);
+         $totalPages = max(1, (int) ceil($totalRecords / $limit));
+ 
+-        $sql = "SELECT u.*, c.name as company_name $baseSql";
++        $sql = "SELECT u.*, c.name as company_name " . $baseSql;
+ 
+         $sql .= match ($sort) {
+             'oldest' => " ORDER BY u.created_at ASC",
+@@ -197,7 +195,7 @@
+             foreach ($tables_to_clean as $tbl) {
+                 try {
+                     $db->execute("DELETE FROM `$tbl` WHERE user_id = ?", [$targetUserId]);
+-                } catch (Exception $e) {
++                } catch (\Exception $e) {
+                     // Ignore missing table/column errors gracefully
+                 }
+             }
+@@ -205,7 +203,7 @@
+             // Finally, delete the user itself
+             $db->execute("DELETE FROM users WHERE id = ?", [$targetUserId]);
+             return ['success' => true];
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::deleteUser error: " . $e->getMessage());
+             return ['success' => false, 'error' => 'delete_failed'];
+         }
+@@ -234,7 +232,7 @@
+             }
+             $db->commit();
+             return $success;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             if (isset($db) && $db->getPDO()->inTransaction()) {
+                 $db->rollBack();
+             }
+@@ -253,8 +251,6 @@
+     */
+     public static function unsuspendUser(int $userId): bool
+     {
+-        $trialValid = null;
+-        $manualValid = null;
+         try {
+             $db = Database::getInstance();
+             $db->beginTransaction();
+@@ -264,7 +260,7 @@
+             ) !== false;
+             if ($success) {
+                 $userRole = $db->fetchValue("SELECT role FROM users WHERE id = ?", [$userId]);
+-                $isSuperadmin = $userRole === 'superadmin';
++                $isSuperadmin = ($userRole === 'superadmin');
+ 
+                 $ownedCompanies = $db->fetchAll(
+                     "SELECT id, billing_plan, stripe_subscription_id, trial_ends_at, manual_tier_ends_at FROM companies WHERE owner_id = ?",
+@@ -305,7 +301,7 @@
+             }
+             $db->commit();
+             return $success;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             if (isset($db) && $db->getPDO()->inTransaction()) {
+                 $db->rollBack();
+             }
+@@ -345,7 +341,7 @@
+                 [$userId]
+             );
+             return $user ?: null;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::getUserForImpersonation error: " . $e->getMessage());
+             return null;
+         }
+@@ -367,7 +363,7 @@
+                 "UPDATE users SET email_verified_at = NOW() WHERE id = ?",
+                 [$userId]
+             ) !== false;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::verifyUserEmail error: " . $e->getMessage());
+             return false;
+         }
+@@ -389,7 +385,7 @@
+                 "UPDATE users SET email_verified_at = NULL WHERE id = ?",
+                 [$userId]
+             ) !== false;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::unverifyUserEmail error: " . $e->getMessage());
+             return false;
+         }
+@@ -415,7 +411,11 @@
+         $firstname = trim($data['firstname'] ?? '');
+         $lastname = trim($data['lastname'] ?? '');
+ 
+-        $password = $sendActivation ? bin2hex(random_bytes(16)) : $data['password'] ?? '';
++        if ($sendActivation) {
++            $password = bin2hex(random_bytes(16)); // Dummy password
++        } else {
++            $password = $data['password'] ?? '';
++        }
+ 
+         if (empty($username) || empty($email) || empty($password)) {
+             return ['success' => false, 'error' => 'Missing required fields'];
+@@ -444,7 +444,7 @@
+             }
+ 
+             return ['success' => true];
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::createUser error: " . $e->getMessage());
+             return ['success' => false, 'error' => 'Database error'];
+         }
+@@ -482,7 +482,7 @@
+                     "SELECT ip_address, user_agent, created_at FROM login_history WHERE user_id = ? ORDER BY created_at DESC LIMIT 10",
+                     [$userId]
+                 );
+-            } catch (Exception $e) {
++            } catch (\Exception $e) {
+                 $user['login_history'] = [];
+             }
+ 
+@@ -490,7 +490,7 @@
+             unset($user['password']);
+ 
+             return $user;
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::getUserDetail error: " . $e->getMessage());
+             return null;
+         }
+@@ -534,12 +534,12 @@
+                 // Generate a unique subdomain from username
+                 $baseSlug = preg_replace('/[^a-z0-9-]/', '', strtolower($user['username']));
+                 if (empty($baseSlug)) {
+-                    $baseSlug = "firma-$userId";
++                    $baseSlug = 'firma-' . $userId;
+                 }
+                 $subdomain = $baseSlug;
+                 $counter = 1;
+                 while ($db->fetchValue("SELECT COUNT(*) FROM companies WHERE subdomain = ?", [$subdomain]) > 0) {
+-                    $subdomain = "$baseSlug-" . $counter++;
++                    $subdomain = $baseSlug . '-' . $counter++;
+                 }
+ 
+                 // Create company
+@@ -558,7 +558,7 @@
+                 // Link user to company
+                 $db->execute("UPDATE users SET company_id = ? WHERE id = ?", [$companyId, $userId]);
+ 
+-                $messages[] = "Firma \"$displayName\" ($subdomain) bola automaticky vytvorená.";
++                $messages[] = 'Firma "' . $displayName . '" (' . $subdomain . ') bola automaticky vytvorená.';
+             }
+ 
+ 
+@@ -570,7 +570,7 @@
+                 'success' => true,
+                 'messages' => $messages
+             ];
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::updateUserRole error: " . $e->getMessage());
+             return ['success' => false, 'error' => 'update_failed'];
+         }
+@@ -635,7 +635,7 @@
+             $sql = "UPDATE users SET " . implode(', ', $setClauses) . " WHERE id = ?";
+             $db->execute($sql, $params);
+             return ['success' => true];
+-        } catch (Exception $e) {
++        } catch (\Exception $e) {
+             error_log("SuperAdmin::updateUserFields error: " . $e->getMessage());
+             return ['success' => false, 'error' => 'update_failed'];
+         }

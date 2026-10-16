@@ -1,0 +1,126 @@
+/* 
+ * Button Component Styles
+ * Relies on variables.css for tokens.
+ */
+
+.btn-reborn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  /* Standardization */
+  transition: var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.5px;
+}
+
+.btn-reborn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-reborn:active {
+  transform: translateY(1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Primary Button Variant */
+.btn-premium-primary,
+.btn-primary-custom,
+.btn-reborn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-primary-dark)
+  );
+  color: var(--color-white);
+  border: none;
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-premium-primary:hover,
+.btn-primary-custom:hover,
+.btn-reborn-primary:hover {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-hover),
+    var(--color-primary)
+  );
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-premium);
+}
+
+/* Outline Button Variant */
+.btn-reborn-outline {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-reborn-outline:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* Glass/Dark Glass Button (Used in Hero) */
+.btn-dark-glass {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-dark-glass:hover {
+  background: rgba(0, 0, 0, 0.8);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: var(--color-white);
+}
+
+/* Favorite Button State */
+.btn-favorite.is-favorite {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text-main);
+}
+
+.btn-favorite.is-favorite:hover {
+  background: var(--color-white);
+}
+
+/* Pill Navigation Links (Services Filter) */
+.nav-link-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1.25rem;
+  background: transparent;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  font-weight: 500;
+  transition: var(--transition-fast);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-link-pill:hover {
+  background: rgba(0, 0, 0, 0.02);
+  color: var(--color-text-main);
+}
+
+.nav-link-pill.active {
+  background: var(--color-primary);
+  color: var(--color-text-light);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Social Pills */

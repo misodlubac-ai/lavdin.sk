@@ -1,0 +1,421 @@
+/* 
+ * Android App Sidebar Styles 
+ * Replaces default sidebar.css for $is_android_app
+ * Uses design-system CSS variables for full light/dark theme support
+ */
+
+/* ── BASE CONTAINER ── */
+
+/* Ensure full width for the sliding container if it exists */
+
+/* Main sidebar container - uses CSS variables for theme support */
+.dashboard-sidebar,
+.sidebar-d-contents {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+.dashboard-sidebar {
+  background-color: var(--color-bg-surface, var(--color-white));
+  color: var(--color-text-main, var(--color-slate-800));
+  height: 100vh;
+  overflow-y: auto;
+  padding-bottom: 100px; /* Space for bottom nav */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── HIDE DESKTOP-ONLY ELEMENTS ── */
+.sidebar-accordion-trigger .accordion-icon,
+.sidebar-plan-wrapper {
+  display: none !important;
+}
+
+/* ── GRID LAYOUT ── */
+
+/* The navigation container inside sidebar */
+.dashboard-sidebar .nav.flex-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Section labels span across both columns */
+.dashboard-sidebar .sidebar-nav-section-label {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-main, var(--color-slate-800));
+  margin-top: 16px;
+  margin-bottom: 4px;
+  text-transform: none;
+  letter-spacing: normal;
+  border-bottom: 1px solid var(--color-border, rgba(0, 0, 0, 0.08));
+  padding-bottom: 12px;
+}
+
+/* ── ACCORDIONS ── */
+
+/* Accordion wrapper spans full width */
+.dashboard-sidebar .sidebar-accordion {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+/* Accordion trigger styled as a section header */
+.dashboard-sidebar .sidebar-accordion-trigger {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-main, var(--color-slate-800));
+  margin-top: 16px;
+  margin-bottom: 4px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--color-border, rgba(0, 0, 0, 0.08));
+  background: transparent !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Hide the leading icon in accordion trigger (redundant on mobile) */
+.dashboard-sidebar .sidebar-accordion-trigger i:first-child {
+  display: none;
+}
+
+/* Accordion Content Grid */
+.dashboard-sidebar .sidebar-accordion-content {
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.dashboard-sidebar .sidebar-accordion.active .sidebar-accordion-content {
+  display: grid !important;
+}
+
+/* Reset accordion nav-link overrides from desktop sidebar.css */
+.dashboard-sidebar .sidebar-accordion .nav-link {
+  margin: 0 !important;
+  padding: 16px 12px !important;
+}
+
+/* ── NAV LINK CARDS ── */
+
+.dashboard-sidebar .nav-link {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--color-bg-subtle, #f1f5f9);
+  border-radius: 0.5rem;
+  padding: 16px 12px;
+  border: 1px solid var(--color-border, rgba(0, 0, 0, 0.06));
+  min-height: 100px;
+  color: var(--color-text-muted, var(--color-slate-500));
+  transition: all 0.3s ease;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Link active state */
+.dashboard-sidebar .nav-link.active {
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+  box-shadow:
+    inset 0 0 20px rgba(37, 99, 235, 0.08),
+    0 0 15px rgba(37, 99, 235, 0.04);
+  color: var(--color-primary, #2563eb);
+}
+
+/* Link hover state */
+.dashboard-sidebar .nav-link:hover:not(.active) {
+  background: var(--color-bg-base, var(--color-slate-50));
+  border-color: var(--color-border-hover, rgba(0, 0, 0, 0.12));
+  color: var(--color-text-main, var(--color-slate-800));
+}
+
+/* ── ICONS ── */
+
+.dashboard-sidebar .nav-link i,
+.dashboard-sidebar .nav-link i.text-muted,
+.dashboard-sidebar .nav-link i.text-primary {
+  font-size: 24px;
+  margin-bottom: 12px;
+  margin-right: 0 !important;
+  color: var(--color-primary, #2563eb) !important;
+}
+
+/* Active card icon */
+.dashboard-sidebar .nav-link.active i {
+  color: var(--color-primary, #2563eb) !important;
+  text-shadow: 0 0 10px rgba(37, 99, 235, 0.3);
+}
+
+/* ── TEXT ── */
+
+.dashboard-sidebar .nav-link span:not(.badge) {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: normal !important;
+  line-height: 1.3;
+  overflow: visible;
+}
+
+/* ── BADGES ── */
+
+.dashboard-sidebar .nav-link .badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border-radius: var(--radius-md);
+  font-size: 10px;
+  padding: 4px 6px;
+  background-color: #ef4444 !important;
+  color: #fff !important;
+}
+
+/* ── LOCKED FEATURES ── */
+
+.dashboard-sidebar .nav-link.locked-feature {
+  opacity: 0.6;
+}
+
+/* ── PROFILE LINK (d-lg-none) ── */
+
+.dashboard-sidebar .nav .d-lg-none {
+  grid-column: 1 / -1;
+}
+
+.dashboard-sidebar .nav .d-lg-none .nav-link {
+  flex-direction: row;
+  min-height: auto;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  justify-content: flex-start;
+}
+
+.dashboard-sidebar .nav .d-lg-none .nav-link i {
+  margin-right: 12px !important;
+  margin-bottom: 0;
+}
+
+/* ── DIVIDERS ── */
+
+.dashboard-sidebar .nav-divider {
+  display: none;
+}
+
+/* ── QUICK ACTIONS (Logout, Preview, Help) ── */
+
+.dashboard-sidebar .sidebar-quick-actions {
+  grid-column: 1 / -1;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px !important;
+  margin-bottom: 16px !important;
+  border-top: 1px solid var(--color-border, rgba(0, 0, 0, 0.08));
+  padding: 16px 0 0 !important;
+}
+
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 0.5rem;
+  padding: 16px 12px;
+  min-height: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  gap: 12px;
+  width: auto;
+}
+
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-btn i {
+  font-size: 24px;
+  margin-right: 0 !important;
+  width: auto;
+}
+
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-btn span {
+  flex: unset;
+}
+
+/* Primary action (Preview, Help) */
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-primary {
+  background: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  color: var(--color-primary, #2563eb);
+}
+
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-primary:hover {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: rgba(37, 99, 235, 0.25);
+  transform: none;
+  box-shadow: none;
+}
+
+/* Help button */
+.dashboard-sidebar .sidebar-quick-actions .sidebar-help-btn-custom {
+  background: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  color: var(--color-primary, #2563eb);
+}
+
+/* Logout action */
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-logout {
+  background: rgba(239, 68, 68, 0.05);
+  border: 1px solid rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+}
+
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-logout:hover {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.25);
+  color: #b91c1c;
+}
+
+/* Hide the external link icon in preview button on Android */
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-ext {
+  display: none;
+}
+
+/* When only one button in quick-actions, span full width */
+.dashboard-sidebar .sidebar-quick-actions .sidebar-action-btn:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Login/register for unlogged users */
+.dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-primary
+  + .sidebar-action-primary {
+  /* Second primary button (Register) */
+}
+
+/* ===========================================================================
+   DARK THEME OVERRIDES
+   =========================================================================== */
+
+[data-bs-theme="dark"] .dashboard-sidebar,
+html[data-theme="dark"] .dashboard-sidebar {
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+
+/* Section labels */
+
+/* Accordion trigger */
+[data-bs-theme="dark"] .dashboard-sidebar .sidebar-accordion-trigger,
+[data-bs-theme="dark"] .dashboard-sidebar .sidebar-nav-section-label,
+html[data-theme="dark"] .dashboard-sidebar .sidebar-accordion-trigger,
+html[data-theme="dark"] .dashboard-sidebar .sidebar-nav-section-label {
+  color: var(--color-white);
+  border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Nav-link cards */
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link,
+html[data-theme="dark"] .dashboard-sidebar .nav-link {
+  background: #151a28;
+  border-color: rgba(255, 255, 255, 0.02);
+  color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link.active,
+html[data-theme="dark"] .dashboard-sidebar .nav-link.active {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow:
+    inset 0 0 20px rgba(37, 99, 235, 0.15),
+    0 0 15px rgba(37, 99, 235, 0.05);
+  color: var(--color-white);
+}
+
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link:hover:not(.active),
+html[data-theme="dark"] .dashboard-sidebar .nav-link:hover:not(.active) {
+  background: var(--color-slate-800);
+  color: var(--color-white);
+}
+
+/* Icons in dark mode */
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link i,
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link i.text-muted,
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link i.text-primary,
+html[data-theme="dark"] .dashboard-sidebar .nav-link i,
+html[data-theme="dark"] .dashboard-sidebar .nav-link i.text-muted,
+html[data-theme="dark"] .dashboard-sidebar .nav-link i.text-primary {
+  color: #3b82f6 !important;
+}
+
+[data-bs-theme="dark"] .dashboard-sidebar .nav-link.active i,
+html[data-theme="dark"] .dashboard-sidebar .nav-link.active i {
+  color: #60a5fa !important;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* Quick actions dark theme */
+[data-bs-theme="dark"] .dashboard-sidebar .sidebar-quick-actions,
+html[data-theme="dark"] .dashboard-sidebar .sidebar-quick-actions {
+  border-top-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-bs-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-primary,
+[data-bs-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-help-btn-custom,
+html[data-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-primary,
+html[data-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-help-btn-custom {
+  background: rgba(96, 165, 250, 0.1);
+  border-color: rgba(96, 165, 250, 0.2);
+  color: #60a5fa;
+}
+
+[data-bs-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-logout,
+html[data-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-logout {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+}
+
+[data-bs-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-logout:hover,
+html[data-theme="dark"]
+  .dashboard-sidebar
+  .sidebar-quick-actions
+  .sidebar-action-logout:hover {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+/* Menu header text in dark */
+[data-bs-theme="dark"] .dashboard-sidebar .text-white,
+html[data-theme="dark"] .dashboard-sidebar .text-white {
+  color: var(--color-white) !important;
+}

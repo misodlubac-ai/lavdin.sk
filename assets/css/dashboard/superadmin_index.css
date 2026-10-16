@@ -1,0 +1,293 @@
+/* Premium Superadmin Dashboard Styles */
+:root {
+  --sa-primary-glow: rgba(13, 110, 253, 0.4);
+  --sa-success-glow: rgba(25, 135, 84, 0.4);
+  --sa-info-glow: rgba(13, 202, 240, 0.4);
+  --sa-warning-glow: rgba(255, 193, 7, 0.4);
+  --sa-purple-glow: rgba(111, 66, 193, 0.4);
+  --sa-danger-glow: rgba(220, 53, 69, 0.4);
+
+  --sa-glass-bg: rgba(255, 255, 255, 0.7);
+  --sa-glass-border: rgba(255, 255, 255, 0.5);
+  --sa-glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+
+  --sa-card-radius: 20px;
+  --sa-hero-radius: 24px;
+}
+
+[data-bs-theme="dark"],
+[data-bs-theme="dark"] body {
+  --sa-glass-bg: rgba(255, 255, 255, 0.03);
+  --sa-glass-border: rgba(255, 255, 255, 0.08);
+  --sa-glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Glass Card Premium */
+.sa-glass-card {
+  background: var(--sa-glass-bg);
+  border: 1px solid var(--sa-glass-border) !important;
+  border-radius: var(--sa-card-radius);
+  box-shadow: var(--sa-glass-shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sa-glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+[data-bs-theme="dark"] body .sa-glass-card:hover {
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+/* Animated Border Top */
+.sa-glass-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  opacity: 0;
+  transition:
+    opacity 0.4s ease,
+    transform 0.6s ease;
+  transform: translateX(-100%);
+}
+[data-bs-theme="dark"] body .sa-glass-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+}
+
+.sa-glass-card:hover::before {
+  opacity: 1;
+  transform: translateX(100%);
+}
+
+/* Specific Card Themes */
+.sa-card-primary {
+  border-top: 3px solid var(--color-primary) !important;
+}
+.sa-card-primary:hover {
+  box-shadow: 0 15px 45px var(--sa-primary-glow);
+}
+
+.sa-card-success {
+  border-top: 3px solid #198754 !important;
+}
+.sa-card-success:hover {
+  box-shadow: 0 15px 45px var(--sa-success-glow);
+}
+
+.sa-card-info {
+  border-top: 3px solid #0dcaf0 !important;
+}
+.sa-card-info:hover {
+  box-shadow: 0 15px 45px var(--sa-info-glow);
+}
+
+.sa-card-warning {
+  border-top: 3px solid #ffc107 !important;
+}
+.sa-card-warning:hover {
+  box-shadow: 0 15px 45px var(--sa-warning-glow);
+}
+
+.sa-card-purple {
+  border-top: 3px solid #6f42c1 !important;
+}
+.sa-card-purple:hover {
+  box-shadow: 0 15px 45px var(--sa-purple-glow);
+}
+
+.sa-card-danger {
+  border-top: 3px solid #dc3545 !important;
+}
+.sa-card-danger:hover {
+  box-shadow: 0 15px 45px var(--sa-danger-glow);
+}
+
+/* KPI Content */
+.sa-card-content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 60px !important;
+}
+
+/* Chart Container */
+.sa-chart-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  z-index: 1;
+  opacity: 0.7;
+  transition:
+    opacity 0.4s,
+    height 0.4s;
+}
+
+.sa-glass-card:hover .sa-chart-container {
+  opacity: 1;
+  height: 75px;
+}
+
+/* KPI Icons */
+.sa-kpi-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-size: 1.5rem;
+}
+
+.sa-glass-card:hover .sa-kpi-icon {
+  transform: rotate(8deg);
+}
+
+/* Hero Section */
+.sa-hero {
+  background: linear-gradient(
+    135deg,
+    var(--dark-bg) 0%,
+    var(--dark-surface) 100%
+  );
+  border-radius: var(--sa-hero-radius);
+  position: relative;
+  overflow: hidden;
+  color: var(--color-white);
+  box-shadow: 0 20px 40px rgba(2, 6, 23, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-bs-theme="dark"] body .sa-hero {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Decorative elements in Hero */
+.sa-hero::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 60%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.05) 0%,
+    transparent 60%
+  );
+  transform: rotate(30deg);
+  pointer-events: none;
+}
+
+.sa-hero h1,
+.sa-hero p {
+  color: var(--color-white) !important;
+}
+
+/* Quick Actions */
+.sa-quick-action {
+  transition: all 0.3s ease;
+  background: var(--sa-glass-bg);
+  border: 1px solid var(--sa-glass-border) !important;
+  border-radius: 0.5rem !important;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.sa-quick-action:hover {
+  background: rgba(13, 110, 253, 0.08);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(13, 110, 253, 0.15);
+  border-color: rgba(13, 110, 253, 0.4) !important;
+}
+
+[data-bs-theme="dark"] body .sa-quick-action:hover {
+  background: rgba(13, 110, 253, 0.15);
+}
+
+.sa-quick-action .sa-qa-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+}
+
+.sa-quick-action:hover .sa-qa-icon {
+  
+}
+
+/* Control Center */
+.sa-control-card {
+  transition: all 0.3s ease;
+  border-radius: 0.5rem !important;
+}
+
+.sa-control-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+[data-bs-theme="dark"] body .sa-control-card:hover {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.sa-control-card .sa-cc-icon {
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.sa-control-card:hover .sa-cc-icon {
+  transform: rotate(5deg);
+}
+
+/* Table Enhancements */
+.sa-table tr {
+  transition: all 0.2s ease;
+  border-radius: var(--radius-md);
+}
+
+.sa-table tr:hover td {
+  background: rgba(13, 110, 253, 0.05);
+}
+
+.sa-table td:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.sa-table td:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.sa-badge {
+  transition: all 0.3s ease;
+}
+.sa-badge:hover {
+  
+}

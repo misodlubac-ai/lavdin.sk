@@ -1,0 +1,439 @@
+/* ═══════════════════════════════════════════════════════════════ */
+/*  Superadmin Settings — Page-specific overrides                  */
+/*  Base styles come from admin_settings.css (loaded for superadmin role) */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/* ── Nav link styles (legacy from old page, kept for backwards compat) ── */
+#v-pills-tab .nav-link {
+  color: var(--color-text-muted, var(--color-slate-600));
+  border-radius: var(--radius-md);
+  transition: 0.2s;
+}
+
+#v-pills-tab .nav-link:hover {
+  background-color: var(--hover-bg, #f1f5f9);
+}
+
+#v-pills-tab .nav-link.active {
+  background-color: var(--primary-color, #fff);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+#v-pills-tab .nav-link.active,
+#v-pills-tab .nav-link.active i {
+  color: var(--color-white, #2563eb);
+}
+
+[data-bs-theme="dark"] #v-pills-tab .nav-link.active,
+[data-bs-theme="dark"] #v-pills-tab .nav-link.active i {
+  color: #fff;
+}
+
+[data-bs-theme="dark"] #seoPreviewTitle {
+  color: #8ab4f8;
+}
+
+[data-bs-theme="dark"] #seoPreviewDesc {
+  color: #bdc1c6;
+}
+
+/* ── Debug Health Blocks ── */
+.sa-health-block {
+  background: var(--color-bg-body, var(--color-slate-50));
+  border: 1px solid var(--color-border, rgba(0, 0, 0, 0.06));
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.sa-health-label {
+  padding: 10px 14px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border, rgba(0, 0, 0, 0.06));
+  background: var(--color-bg-card, #fff);
+}
+
+.sa-health-output {
+  margin: 0;
+  padding: 12px 14px;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  max-height: 180px;
+  overflow-y: auto;
+  color: var(--color-text-main);
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  background: var(--color-bg-body, var(--color-slate-50));
+  scrollbar-width: thin;
+}
+
+[data-bs-theme="dark"] .sa-health-block {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-bs-theme="dark"] .sa-health-label {
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-bs-theme="dark"] .sa-health-label,
+[data-bs-theme="dark"] .sa-health-output {
+  background: rgba(0, 0, 0, 0.3);
+  color: #94a3b8;
+}
+
+/* ── Output Terminal (SQL results, SMTP status) ── */
+.sa-output-terminal {
+  color: #e2e8f0;
+  padding: 14px;
+  max-height: 220px;
+}
+
+/* ── Error Log Terminal ── */
+.sa-error-log-terminal,
+.sa-output-terminal {
+  background: var(--dark-bg);
+  border-radius: var(--radius-md);
+  font-size: 0.76rem;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  scrollbar-width: thin;
+}
+.sa-error-log-terminal {
+  margin: 0;
+  padding: 16px;
+  color: #f87171;
+  height: 320px;
+}
+
+/* ── Quick Action Buttons ── */
+.sa-action-btn {
+  padding: 8px 14px !important;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+  font-size: 0.78rem;
+}
+
+.sa-action-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Save bar overrides for SA context ── */
+.sa-settings-root .floating-save-bar {
+  border-radius: var(--radius-md);
+  padding: 16px 24px;
+  background: var(--color-bg-card, #fff);
+  border: 1px solid var(--color-border, rgba(0, 0, 0, 0.06));
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.sa-settings-root .floating-save-bar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.12);
+}
+
+/* ═══════════════════════════════════════════════════════════════ */
+/*  DARK THEME — Comprehensive contrast fixes                      */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/* ── Op-card: Visible surface ── */
+[data-bs-theme="dark"] .sa-settings-root .op-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ── Section description text ── */
+
+/* ── Subsection title text + line ── */
+[data-bs-theme="dark"] .sa-settings-root .section-desc,
+[data-bs-theme="dark"] .sa-settings-root .settings-subsection-title {
+  color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .settings-subsection-title::after {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Input fields: dark surface with bright text ── */
+[data-bs-theme="dark"] .sa-settings-root .form-control,
+[data-bs-theme="dark"] .sa-settings-root .form-select {
+  background: rgba(2, 6, 23, 0.6);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .form-control:focus,
+[data-bs-theme="dark"] .sa-settings-root .form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  background: rgba(2, 6, 23, 0.8);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .form-control::placeholder {
+  color: var(--color-slate-500);
+}
+
+/* ── Select dropdown options ── */
+[data-bs-theme="dark"] .sa-settings-root .form-select option {
+  background: var(--dark-surface);
+  color: #e2e8f0;
+}
+
+/* ── Input group labels ── */
+[data-bs-theme="dark"] .sa-settings-root .dash-input-group label {
+  color: #94a3b8;
+}
+
+/* ── Input group addon buttons ── */
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-primary {
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.4);
+}
+
+[data-bs-theme="dark"]
+  .sa-settings-root
+  .input-group
+  .btn-outline-primary:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border-color: #60a5fa;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-danger {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+[data-bs-theme="dark"]
+  .sa-settings-root
+  .input-group
+  .btn-outline-danger:hover {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-warning {
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.4);
+}
+
+[data-bs-theme="dark"]
+  .sa-settings-root
+  .input-group
+  .btn-outline-warning:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #fde68a;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-success {
+  color: #3b82f6;
+  border-color: rgba(52, 211, 153, 0.4);
+}
+
+[data-bs-theme="dark"]
+  .sa-settings-root
+  .input-group
+  .btn-outline-success:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #6ee7b7;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-info {
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .input-group .btn-outline-info:hover {
+  background: rgba(14, 165, 233, 0.15);
+}
+
+/* ── Standalone outline buttons ── */
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-danger {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-danger:hover {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border-color: rgba(248, 113, 113, 0.6);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-primary {
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-primary:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.6);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-warning {
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-warning:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #fde68a;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-secondary {
+  color: #94a3b8;
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-secondary:hover {
+  background: rgba(148, 163, 184, 0.1);
+  color: #cbd5e1;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-dark {
+  color: #cbd5e1;
+  border-color: rgba(203, 213, 225, 0.25);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-dark:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-success {
+  color: #3b82f6;
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-outline-success:hover {
+  background: rgba(59, 130, 246, 0.15);
+  color: #6ee7b7;
+}
+
+/* ── Warning button (SQL execute) ── */
+[data-bs-theme="dark"] .sa-settings-root .btn-warning {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.3);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-warning:hover {
+  background: rgba(59, 130, 246, 0.3);
+  color: #fde68a;
+}
+
+/* ── Dark button (Cron execute) ── */
+[data-bs-theme="dark"] .sa-settings-root .btn-dark {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .btn-dark:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--color-slate-50);
+}
+
+/* ── Switch rows ── */
+[data-bs-theme="dark"] .sa-settings-root .switch-row {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .switch-row:hover {
+  background: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .switch-row-title {
+  color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .switch-row-desc {
+  color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .switch-row-icon {
+  background: rgba(59, 130, 246, 0.12);
+  color: #60a5fa;
+}
+
+/* ── Section head ── */
+[data-bs-theme="dark"] .sa-settings-root .settings-section-head {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .settings-section-head h4 {
+  color: #f1f5f9;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .settings-section-head .icon-spec {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* ── Save bar dark theme ── */
+[data-bs-theme="dark"] .sa-settings-root .floating-save-bar {
+  background: rgba(2, 6, 23, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+[data-bs-theme="dark"] .sa-settings-root .save-bar-title {
+  color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .save-bar-subtitle {
+  color: var(--color-slate-500);
+}
+
+/* ── Stripe log action card ── */
+[data-bs-theme="dark"] .sa-settings-root .op-card .fw-bold {
+  color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .sa-settings-root .op-card .text-muted {
+  color: #94a3b8;
+}
+
+/* ── Form check labels in switch rows ── */
+[data-bs-theme="dark"] .sa-settings-root .form-check-label {
+  color: #cbd5e1;
+}
+
+/* ── Bootstrap text utilities ── */
+[data-bs-theme="dark"] .sa-settings-root .text-danger {
+  color: #f87171;
+}
+
+/* ── Tab strip mobile ── */
+[data-bs-theme="dark"] .sa-settings-root .settings-tab-strip {
+  background: rgba(2, 6, 23, 0.98);
+  border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ── Mobile Adjustments ── */
+
+@media (max-width: 991px) {
+  .sa-settings-root {
+    padding-top: calc(var(--header-height, 60px) + 55px) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .sa-error-log-terminal {
+    height: 220px;
+  }
+
+  .sa-action-btn {
+    font-size: 0.72rem;
+  }
+}

@@ -1,0 +1,19 @@
+# Allow access to this directory specifically (overriding parent rules)
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Allow from all
+</IfModule>
+
+# Disable PHP execution in this directory for security
+<FilesMatch "\.(?i:php|phtml|php3|php4|php5|php7|phps|pht|phar)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes -ExecCGI
+
+# Force download of certain potentially executable files if they bypass the above
+AddType application/octet-stream .php .phtml .php3 .php4 .php5 .php7 .phps .pht .phar

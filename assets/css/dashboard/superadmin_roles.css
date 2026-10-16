@@ -1,0 +1,90 @@
+.role-card {
+  background: var(--glass-bg);
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+  border-color: #cbd5e1;
+}
+
+.role-badge {
+  background: var(--brand-blue-light);
+  color: var(--brand-blue);
+  padding: 4px 12px;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.system-role {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.permission-group-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-slate-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.custom-checkbox .form-check-input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  border-color: #cbd5e1;
+}
+
+.custom-checkbox .form-check-input:checked {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+.custom-checkbox .form-check-label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.custom-checkbox .form-text {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.modal-content {
+  border-radius: var(--radius-lg);
+  border: none;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  background: var(--color-slate-50);
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.btn-create-role {
+  background: white;
+  color: var(--dark-surface);
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  border: none;
+  transition: all 0.2s;
+}
+
+.btn-create-role:hover {
+  background: var(--color-slate-50);
+  transform: translateY(-2px);
+}

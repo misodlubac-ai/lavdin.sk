@@ -1,0 +1,10 @@
+# UPDATE 1: Legal source/rendered files are internal application resources.
+# Public access must go through the whitelisted PublicLegalController routes,
+# never by requesting /app/Resources/Legal/... directly.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

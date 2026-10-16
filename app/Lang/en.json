@@ -1,0 +1,9 @@
+{
+    "catalog": "Catalog",
+    "search": "Search",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "reservations": "Reservations",
+    "profile": "Profile"
+}

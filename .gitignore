@@ -1,0 +1,9 @@
+.env
+.env.*
+/vendor/
+/storage/cache/
+/storage/logs/
+/storage/sessions/
+/node_modules/
+*.log
+

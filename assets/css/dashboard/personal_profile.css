@@ -1,0 +1,175 @@
+.session-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 3px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.session-item:hover {
+  border-color: #c7d2fe;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+}
+
+.session-item.is-current {
+  border-color: #a7f3d0;
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+}
+
+.session-item .session-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.session-item .session-icon.desktop {
+  background: #ede9fe;
+  color: #2563eb;
+}
+
+.session-item .session-icon.mobile {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.session-item .session-icon.tablet {
+  background: #fef3c7;
+  color: #2563eb;
+}
+
+.session-item .session-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.session-item .session-info .session-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--color-slate-800);
+  margin-bottom: 2px;
+}
+
+.session-item .session-info .session-meta {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.session-item .session-badge-current {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #3b82f6;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.session-item .session-badge-online {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3b82f6;
+  display: inline-block;
+  margin-right: 4px;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+  animation: sessionPulse 2s ease-in-out infinite;
+}
+
+@keyframes sessionPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.1);
+  }
+}
+
+.session-item .btn-revoke {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 2px;
+  white-space: nowrap;
+  align-self: center;
+}
+
+.session-single-ok {
+  text-align: center;
+  padding: 20px;
+  color: #3b82f6;
+}
+
+.session-single-ok i {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.session-single-ok p {
+  color: var(--color-slate-500);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Dark Theme Support */
+[data-bs-theme="dark"] .session-item,
+[data-theme="dark"] .session-item {
+  background: rgba(15, 23, 42, 0.5);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .session-item:hover,
+[data-theme="dark"] .session-item:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+  background: rgba(15, 23, 42, 0.8);
+}
+
+[data-bs-theme="dark"] .session-item.is-current,
+[data-theme="dark"] .session-item.is-current {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: rgba(59, 130, 246, 0.08);
+}
+
+[data-bs-theme="dark"] .session-item .session-info .session-title,
+[data-theme="dark"] .session-item .session-info .session-title {
+  color: var(--color-slate-50);
+}
+
+[data-bs-theme="dark"] .session-item .session-icon.desktop,
+[data-theme="dark"] .session-item .session-icon.desktop {
+  background: rgba(124, 58, 237, 0.15);
+  color: #93c5fd;
+}
+
+[data-bs-theme="dark"] .session-item .session-icon.mobile,
+[data-theme="dark"] .session-item .session-icon.mobile {
+  background: rgba(2, 132, 199, 0.15);
+  color: #38bdf8;
+}
+
+[data-bs-theme="dark"] .session-item .session-icon.tablet,
+[data-theme="dark"] .session-item .session-icon.tablet {
+  background: rgba(217, 119, 6, 0.15);
+  color: #60a5fa;
+}
+
+[data-bs-theme="dark"] #sessionCountBadge,
+[data-theme="dark"] #sessionCountBadge {
+  background: rgba(79, 70, 229, 0.2) !important;
+  color: #818cf8 !important;
+}

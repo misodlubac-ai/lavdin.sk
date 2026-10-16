@@ -1,0 +1,22 @@
+[data-bs-theme="dark"] .table {
+  color: var(--dark-text-main);
+  border-color: var(--dark-border);
+}
+
+[data-bs-theme="dark"] .table td,
+[data-bs-theme="dark"] .table th,
+[data-bs-theme="dark"] .table thead,
+[data-bs-theme="dark"] .table tr {
+  background-color: transparent;
+  border-color: var(--dark-border);
+  color: inherit;
+}
+
+[data-bs-theme="dark"] .table thead tr,
+[data-bs-theme="dark"] .table thead.bg-light {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+[data-bs-theme="dark"] .table-hover tbody tr:hover {
+  background-color: var(--dark-hover);
+}

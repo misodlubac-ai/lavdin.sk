@@ -1,0 +1,5 @@
+# Block direct access to core PHP files
+<FilesMatch "^(bootstrap|billing_gatekeeper|database|gui|init|migrations|security|services|utils_v2|armor|hooks|options|session)\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

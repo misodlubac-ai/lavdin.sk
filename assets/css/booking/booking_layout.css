@@ -1,0 +1,144 @@
+body {
+  background-color: var(--booking-bg);
+}
+.hp-field,
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+}
+.booking-wrapper {
+  color: var(--booking-text-dark);
+  font-family: inherit;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.b-panel-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--booking-text-dark);
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  justify-content: center;
+}
+.b-panel-title i {
+  color: var(--booking-primary);
+}
+.booking-wrapper {
+  background: var(--pb-bg);
+  min-height: 100vh;
+  font-family: var(--pb-font);
+  color: var(--pb-text-main);
+  transition: background-color 0.3s;
+}
+.premium-layout {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+@media (min-width: 992px) {
+  .premium-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .premium-steps-container {
+    flex: 1;
+  }
+  .premium-summary-sidebar {
+    width: 380px;
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+.b-dashed-panel {
+  border: 1.5px dashed var(--color-border-main);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+.b-dashed-panel-loyalty {
+  background: #fdfaf5;
+}
+.b-dashed-panel-package {
+  background-color: rgba(37, 99, 235, 0.02);
+}
+
+/* Utility classes replacing inline styles */
+.icon-circle-40 {
+    width: 40px;
+    height: 40px;
+}
+
+.rebook-title {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: var(--c-primary);
+}
+
+.rebook-desc {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+.b-time-section-border {
+    border-color: var(--color-border-main) !important;
+}
+
+.bulk-toggle-input {
+    cursor: pointer;
+    width: 32px;
+    height: 18px;
+    margin: 0 !important;
+}
+
+.icon-circle-36 {
+    width: 36px;
+    height: 36px;
+}
+
+.logged-in-text {
+    font-size: 0.9rem;
+}
+
+.tracking-wide {
+    letter-spacing: 0.8px;
+}
+
+.max-w-250 {
+    max-width: 250px;
+}
+
+.max-w-150 {
+    max-width: 150px;
+}
+
+.max-w-480 {
+    max-width: 480px;
+}
+
+.summary-title {
+    font-size: 0.7rem;
+    letter-spacing: 1.2px;
+}
+
+.summary-discount-row {
+    margin-top: 15px;
+    border-top: 1px dashed rgba(0, 0, 0, 0.08);
+    padding-top: 15px;
+}
+
+.summary-estimate {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}

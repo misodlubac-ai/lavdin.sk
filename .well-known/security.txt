@@ -1,0 +1,5 @@
+Contact: mailto:info@lavdin.sk
+Expires: 2027-05-15T10:37:30.000Z
+Preferred-Languages: sk, en
+Canonical: https://www.lavdin.sk/.well-known/security.txt
+Policy: https://www.lavdin.sk/security-policy

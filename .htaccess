@@ -1,0 +1,290 @@
+RewriteEngine On
+RewriteBase /
+
+# Handle CORS preflight requests efficiently
+RewriteCond %{REQUEST_METHOD} OPTIONS
+RewriteRule ^.*$ - [R=204,L]
+
+# 1. Security Headers & CORS
+ServerSignature Off
+<IfModule mod_headers.c>    
+    # --- CORS globally applied (including 3xx, 4xx, 5xx responses) ---
+    SetEnvIfNoCase Origin "^https?://(.*\.)?lavdin\.(com|sk)$" CORS_ALLOW=$0
+    SetEnvIfNoCase Origin "^https?://(localhost|127\.0\.0\.1)(:[0-9]+)?$" CORS_ALLOW=$0
+
+    Header always set Access-Control-Allow-Origin "%{CORS_ALLOW}e" env=CORS_ALLOW
+    Header always set Access-Control-Allow-Credentials "true" env=CORS_ALLOW
+    Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS, PUT, DELETE, PATCH" env=CORS_ALLOW
+    Header always set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With, X-CSRF-Token, X-Lavdin-Ajax, Cache-Control, Pragma, Expires, x-lavdin-prefetch" env=CORS_ALLOW
+    Header always set Access-Control-Max-Age "86400" env=CORS_ALLOW
+    Header always merge Vary "Origin"
+    # -----------------------------------------------------------------
+
+    Header unset X-Powered-By
+    Header always unset X-Powered-By
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    Header always set Permissions-Policy "accelerometer=(), camera=(), geolocation=(self \"https://panel.lavdin.sk\" \"https://www.lavdin.sk\"), microphone=(), payment=()"
+</IfModule>
+
+# 1.1 Service Worker Specific Configuration
+<FilesMatch "sw\.(js|php)$">
+    <IfModule mod_headers.c>
+        Header set Service-Worker-Allowed "/"
+        Header set Cache-Control "no-cache, no-store, must-revalidate, no-transform"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </IfModule>
+</FilesMatch>
+
+# 2. Browser Caching
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType application/xhtml+xml "access plus 0 seconds"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType application/x-javascript "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+    ExpiresDefault "access plus 2 days"
+</IfModule>
+
+# 2.1 Cache-Control for static assets
+<IfModule mod_headers.c>
+    # Disable ETags as we rely strictly on Cache-Control (faster validation)
+    Header unset ETag
+    FileETag None
+    
+    # Ensure CDNs and Proxies serve compressed vs uncompressed correctly
+    Header merge Vary "Accept-Encoding"
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(jpg|jpeg|png|gif|webp|avif|svg|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(woff|woff2|ttf|otf|eot)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+</IfModule>
+
+# 3. Brotli / GZIP Compression
+<IfModule mod_brotli.c>
+    AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/xml text/css text/javascript
+    AddOutputFilterByType BROTLI_COMPRESS application/javascript application/x-javascript application/json application/xml application/xhtml+xml
+    AddOutputFilterByType BROTLI_COMPRESS image/svg+xml image/x-icon
+    AddOutputFilterByType BROTLI_COMPRESS font/ttf font/otf application/vnd.ms-fontobject
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json application/xml application/xhtml+xml
+    AddOutputFilterByType DEFLATE image/svg+xml image/x-icon
+    AddOutputFilterByType DEFLATE font/ttf font/otf application/vnd.ms-fontobject
+
+    SetEnvIfNoCase Request_URI \.(?:gif|jpe?g|png|webp|avif)$ no-gzip dont-vary
+    SetEnvIfNoCase Request_URI \.(?:exe|t?gz|zip|bz2|sit|rar)$ no-gzip dont-vary
+    SetEnvIfNoCase Request_URI \.(?:pdf|avi|mov|mp3|mp4|rm)$ no-gzip dont-vary
+</IfModule>
+
+# 4. HTTPS Enforcement
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 5. Global Subdomain & Path Redirects (Moved before WWW enforcement to prevent redirect chains)
+RewriteCond %{REQUEST_METHOD} !^OPTIONS$
+RewriteCond %{HTTP_HOST} !^panel\. [NC]
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteCond %{REQUEST_URI} !^/app/Controllers/Public/ [NC]
+RewriteCond %{REQUEST_URI} !^/app/Controllers/Api/ [NC]
+RewriteRule ^(app|session|login|register|logout|auth|user|admin|employee|superadmin|purchase_success)(/.*)?$ https://panel.lavdin.sk/$1$2 [L,R=301,QSA]
+
+RewriteCond %{HTTP_HOST} ^chat\.lavdin\.(com|sk)$ [NC]
+RewriteRule ^(.*)$ https://panel.lavdin.sk/chat [L,R=301]
+
+# 5.1 Force core apps to panel subdomain
+RewriteCond %{HTTP_HOST} ^(www\.)?lavdin\.(com|sk)$ [NC]
+RewriteRule ^(chat)(?:\.php)?$ https://panel.lavdin.sk/$1 [L,R=301,QSA]
+
+# 5.2 Tenant Booking Redirect
+RewriteCond %{HTTP_HOST} ^([^.]+)\.lavdin\.(com|sk)$ [NC]
+RewriteCond %1 !^(www|panel|forum|chat|mail|ftp|localhost)$ [NC]
+RewriteRule ^booking(?:\.php)?/?(.*)$ https://panel.lavdin.sk/booking/$1?tenant=%1 [L,R=301,QSA]
+
+# 5.5 Forum Redirects (Force forum pages to the forum subdomain)
+RewriteCond %{HTTP_HOST} ^(www\.)?lavdin\.(com|sk)$ [NC]
+RewriteRule ^forum(?:\.php)?$ https://forum.lavdin.sk/ [L,R=301]
+
+RewriteCond %{HTTP_HOST} ^(www\.)?lavdin\.(com|sk)$ [NC]
+RewriteRule ^(topic|category|create_topic)(?:\.php)?$ https://forum.lavdin.sk/$1 [L,R=301,QSA]
+
+# 6. WWW Enforcement — QSA preserves query strings on redirect
+RewriteCond %{HTTP_HOST} ^lavdin\.(com|sk)$ [NC]
+RewriteRule ^(.*)$ https://www.lavdin.sk/$1 [L,R=301,QSA]
+
+
+# 7. Global PHP Extension Stripping & Domain Specific Routing
+
+# 7.1 Strip index.php
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$ [NC]
+RewriteCond %{THE_REQUEST} \s/+(.*?)index\.php[\s?] [NC]
+RewriteRule ^(.*)index\.php$ /$1 [R=301,L]
+
+# 7.2 Strip .php from all user-facing URLs (except specific webhooks)
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$ [NC]
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteCond %{REQUEST_URI} !^/app/Core/plugins/stripe-billing/webhook\.php$ [NC]
+RewriteCond %{REQUEST_URI} !^/cron_worker\.php$ [NC]
+RewriteRule ^(.*)\.php$ /$1 [R=301,L,QSA]
+
+# Panel to WWW (excluding dashboard/apps/pretty routes/auth and root)
+RewriteCond %{HTTP_HOST} ^panel\.lavdin\.(com|sk)$ [NC]
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} !^/(app|Core|api|assets|storage|session|chat|katalog|booking|confirmation|plugins|public|login|register|logout|auth|google|google_setup|recovery|reset-password|verify|activate|join|service_detail|index|profile|admin|employee|superadmin|user|integrations|purchase_success|switch-role) [NC]
+RewriteCond %{REQUEST_URI} !^/(sw\.js|sw\.php|manifest\.json|favicon\.ico|favicon\.png|offline\.html) [NC]
+RewriteRule ^(.*)$ https://www.lavdin.sk/$1 [L,R=301]
+
+# 8. SEO & Pretty URLs
+RewriteRule ^sw\.js$ sw.php [L]
+
+# 8.1 Legacy image paths (assets/images was reorganised into brand/, avatars/, landing/)
+# Keeps old URLs working for already-sent emails, cached OG images and DB-stored paths.
+RewriteRule ^assets/images/(lavdin\.png|lavdin\.webp|lavdin-white\.png)$ /assets/images/brand/$1 [R=301,L]
+RewriteRule ^assets/images/(prof1\.png|prof1\.webp)$ /assets/images/avatars/$1 [R=301,L]
+RewriteRule ^assets/images/(hero-vyhlad\.webp|profil-card\.webp|hero_bg\.png)$ /assets/images/landing/$1 [R=301,L]
+
+# 8.2 Legacy JS module paths fallback (assets/js/modules sorted into subdirectories)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/core/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/core/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/admin/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/admin/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/superadmin/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/superadmin/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/employee/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/employee/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/user/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/user/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/booking/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/booking/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/auth/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/auth/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/tenant/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/tenant/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/public/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/public/$1.js [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/assets/js/modules/pages/$1.js -f
+RewriteRule ^assets/js/modules/([^/]+)\.js$ /assets/js/modules/pages/$1.js [L]
+
+# 11. Security Layer
+
+# Block potentially harmful HTTP methods (TRACE/TRACK/DEBUG)
+RewriteCond %{REQUEST_METHOD} ^(TRACE|TRACK|DEBUG) [NC]
+RewriteRule .* - [F,L]
+
+# Allow Stripe webhook through BEFORE the plugins rewrite
+RewriteRule ^app/Core/plugins/stripe-billing/webhook\.php$ - [L]
+
+RewriteRule ^plugins/(.*)$ app/Core/plugins/$1 [L,QSA]
+
+# Block access to dot-directories (like .git/, .github/) and dot-files via URL path
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule (^\.|/\.) - [F,L]
+
+# Block access to sensitive files — proper anchored regex with | alternation
+# Covers: env files, composer, package, logs, backups, source files
+<FilesMatch "^(\.env.*|composer\.(json|lock)|package\.(json|lock)|\.gitignore|php_error\.log|cron_debug\.txt|db_structure\.json|composer\.phar|phpunit|jsconfig\.json|_ide_helper_stub\.php|php-cs-fixer-wrapper\.sh)$|\.(bak|sql|swp|md|ini|sh|log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Block .json except manifest.json
+<FilesMatch "\.json$">
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+        RewriteCond %{REQUEST_URI} !/manifest\.json$
+        RewriteRule .* - [F,L]
+    </IfModule>
+</FilesMatch>
+
+# Block .txt except robots.txt and llms.txt
+<FilesMatch "\.txt$">
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+        RewriteCond %{REQUEST_URI} !/(robots|llms)\.txt$
+        RewriteRule .* - [F,L]
+    </IfModule>
+</FilesMatch>
+
+# Block tests/
+RewriteRule ^tests/ - [F,L]
+
+# Block direct access to storage (logs, cache, uploads PHP execution)
+RewriteRule ^storage/logs/.*$ - [F,L]
+RewriteRule ^storage/cache/.*$ - [F,L]
+
+# Block PHP execution in uploads — covers all PHP-executable extensions
+RewriteRule ^storage/uploads/.*\.(php[0-9]?|phtml|phar|phps)$ - [NC,F,L]
+
+# Block direct access to internal app directories (allow only internal redirects via REDIRECT_STATUS)
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{REQUEST_URI} !^/app/Core/(api|plugins)/ [NC]
+RewriteRule ^app/(Core|Views|Models|Services|Cron|Controllers)/.*$ - [F,L]
+
+# Disable directory listing
+Options -Indexes
+
+# 11.5 Serve existing .php files implicitly
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*?)/?$ $1.php [L]
+
+# 10.5 Legacy Vendor Redirects (Vendors migrated to generic freelancer subdomains)
+RewriteRule ^vendor/([^/]+)/?$ https://freelancer-$1.lavdin.sk/ [L,R=301]
+RewriteRule ^vendor(/.*)?$ index.php [L,QSA]
+
+# 11. Front Controller (Catch-all)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]

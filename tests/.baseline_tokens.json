@@ -1,0 +1,2322 @@
+{
+    "generated_at": "2026-10-16T18:10:55Z",
+    "total_files": 579,
+    "files": {
+        "app/Controllers/Admin/AdminAnalyticsController.php": {
+            "hash": "b95809a43dc167aacf8388d8edb93a2bfef2025d521395e03cbf3f155b223966",
+            "token_count": 552
+        },
+        "app/Controllers/Admin/AdminBookManualController.php": {
+            "hash": "17b3c4854db35289de9880651e26084f11a970d3fffd68c40757fe9c5b0963b6",
+            "token_count": 944
+        },
+        "app/Controllers/Admin/AdminClientsController.php": {
+            "hash": "e276f7a8953ae2b5d5b5714809955b859bf119e60a431aa9748b7ff5d1da7efd",
+            "token_count": 521
+        },
+        "app/Controllers/Admin/AdminFastSetupController.php": {
+            "hash": "ce7cf5637b62b647ea245d9ba7c9848065f041b024f48d25130581acbd91c5ac",
+            "token_count": 646
+        },
+        "app/Controllers/Admin/AdminGiftCardsController.php": {
+            "hash": "3208b7b7eb8830d5cdc221439bf1a52ca44c45b819de12a738119bde67dbcc0f",
+            "token_count": 197
+        },
+        "app/Controllers/Admin/AdminIndexController.php": {
+            "hash": "8ca441ff25f5892733c46136fb7605ebad00a432c22f21b0e69fda71dff2b3e7",
+            "token_count": 1554
+        },
+        "app/Controllers/Admin/AdminKnowledgesController.php": {
+            "hash": "f46038e3cec1232ddd8c65c4c5736a41c797bbffa7b508e0593381984d3f045b",
+            "token_count": 153
+        },
+        "app/Controllers/Admin/AdminLectionsController.php": {
+            "hash": "f2ff71b38ce5547eae1d70146e070afc901e0548515501013b03dbc652e7d75b",
+            "token_count": 199
+        },
+        "app/Controllers/Admin/AdminLoyaltyController.php": {
+            "hash": "44d482a115b4ea9e91cf6eea2b0e3edcc531333d8626e0f045cc94fb7c71d79b",
+            "token_count": 168
+        },
+        "app/Controllers/Admin/AdminMarketingController.php": {
+            "hash": "0492626855bbfc6dbe661d240011444dec50077a025bd9e189bc22cb1b8a47d6",
+            "token_count": 114
+        },
+        "app/Controllers/Admin/AdminModulesController.php": {
+            "hash": "958b5619e6400f6a97d41d3fb98b288a9f3237216e3d423f66315c5d69125392",
+            "token_count": 640
+        },
+        "app/Controllers/Admin/AdminOfferingsController.php": {
+            "hash": "225970d1f2941ff4b040dd89fc2bd403fa4eb93d35fc339f8c3e7de72bf63c26",
+            "token_count": 333
+        },
+        "app/Controllers/Admin/AdminPackagesController.php": {
+            "hash": "a1b88d04b0134cfb5cb3a2df45a9e63c35b815523e3cf2dd055e11443f5e836c",
+            "token_count": 272
+        },
+        "app/Controllers/Admin/AdminPosController.php": {
+            "hash": "9874b965ab5c7aa21e695f69cc796b6e4f54180aab4ca4aa30dbb13907476ab7",
+            "token_count": 117
+        },
+        "app/Controllers/Admin/AdminProductsController.php": {
+            "hash": "8225cef0c1bd10e84dafc67048801ca07ecb4b89a6f8db91ab860e1fc2225b2f",
+            "token_count": 148
+        },
+        "app/Controllers/Admin/AdminReservationsController.php": {
+            "hash": "faf5850c61a414e12678c843dd417f86da1608ab91e16f6f7a4788b71c6de40b",
+            "token_count": 500
+        },
+        "app/Controllers/Admin/AdminReviewsController.php": {
+            "hash": "0f035c9d2bcbca4275c7d9705179bc8d544c10f3807c2b402db9f48a3d1a3d7d",
+            "token_count": 366
+        },
+        "app/Controllers/Admin/AdminRolesController.php": {
+            "hash": "acad6ecc9106fd11e1e1cea0eb356b4e18bd6d85d2da3ef89b8e05016693747d",
+            "token_count": 303
+        },
+        "app/Controllers/Admin/AdminSettingsController.php": {
+            "hash": "3a3c88df594a6b17e00439e5522ac28173991e84fe0eb133b55a0d53247b5f2e",
+            "token_count": 2398
+        },
+        "app/Controllers/Admin/AdminSettingsPostHandlerController.php": {
+            "hash": "697e57d049005c02dce4e0ed1d01f7776e16f362ca8d92c0ebed284ab5378f84",
+            "token_count": 1552
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsCustomSectionsHandler.php": {
+            "hash": "9dba7f47df079281827a496af07c587025d9fc8cd80036712063a5cc5699925e",
+            "token_count": 665
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsEmployeesHandler.php": {
+            "hash": "d8cad99759aa678d2027b752285ec94a3b1be3a7164586383927570129513083",
+            "token_count": 496
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsEventsHandler.php": {
+            "hash": "dcf63e75b12bc28c997150e8d334971d72bdd0f5bfaa4b5a2dbf5d36b93620ee",
+            "token_count": 558
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsGalleryHandler.php": {
+            "hash": "011a8fb395fe339c444b9f17ee730e4b95c85e62f8de1d0fd267ab1171e13b42",
+            "token_count": 866
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsGeneralHandler.php": {
+            "hash": "c2a59e60b567446bee78a6d7d7fcc8c11c020d83cbb2c71f8e14b235f03e2d51",
+            "token_count": 2685
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsHandlerBase.php": {
+            "hash": "c55f3e7777261e9a1d3edd7b2c7c0b174c8450fb78a067b7367933428bc92b11",
+            "token_count": 60
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsHolidaysHandler.php": {
+            "hash": "027af16b931e1d790bc7e34782d9e2a479522249f548e8983e805b872d70ca6a",
+            "token_count": 339
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsHoursHandler.php": {
+            "hash": "8ba853440d110c3bc9b7cba7a49ce1a36e5379da48e696a0296c2bc84ddbcfa3",
+            "token_count": 315
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsLocationsHandler.php": {
+            "hash": "e3776591b46210759fac1a33b094e08c47f5f73431a9029cc6d7fa09478e91c3",
+            "token_count": 587
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsMiscHandler.php": {
+            "hash": "d5156c3de7637040669ad9e9fc00f22c271f64a993808f795a4a280866b9b063",
+            "token_count": 97
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsServicesHandler.php": {
+            "hash": "53970e0e0d4f31fa775b50f65c94cf8321e7b0edbd7b37e9f963039504b542cb",
+            "token_count": 1289
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsShowcaseHandler.php": {
+            "hash": "31782daa9b2466efd8e03daa0306006a33593645e070aa4620367f1db2719aaf",
+            "token_count": 368
+        },
+        "app/Controllers/Admin/SettingsHandlers/SettingsUserHandler.php": {
+            "hash": "52898d9129de3d43af43c7422377a1561781a07b39092db97023b80299526abf",
+            "token_count": 189
+        },
+        "app/Controllers/Api/ApiAppController.php": {
+            "hash": "51c8272c4ef39317e7a8e75d42add8e422510e83d7d46c3b9e1b9c9466ac9534",
+            "token_count": 2443
+        },
+        "app/Controllers/Api/ApiAuthController.php": {
+            "hash": "e82fff0d826bdf6d68693b966e5f194f3cd6bc99ded015c447631bb0f0638c8b",
+            "token_count": 4297
+        },
+        "app/Controllers/Api/ApiCartController.php": {
+            "hash": "ba476cd085095efbad9bec47cc7b675f121bc75e33e201b76669ef6268617b09",
+            "token_count": 591
+        },
+        "app/Controllers/Api/ApiCategoryController.php": {
+            "hash": "5a2d970ea6f9aa4189a15f1a94ae16193a56621bbd754ac375dd10b750a4b9de",
+            "token_count": 436
+        },
+        "app/Controllers/Api/ApiCompanyController.php": {
+            "hash": "40811bfa4f1aacd24565714df2cdbfe35c5cd0abaef8c170c8c7802235c99813",
+            "token_count": 3518
+        },
+        "app/Controllers/Api/ApiCrmController.php": {
+            "hash": "e6d66d2bd70e7d8b11439f6ca9bf2be20a98d550efa07812b62b58f1ed5087a1",
+            "token_count": 1674
+        },
+        "app/Controllers/Api/ApiCustomerAccessController.php": {
+            "hash": "84ed841b1c04ccd18297333496e0f1bff2209edf957748e1f89e04edd52d5815",
+            "token_count": 998
+        },
+        "app/Controllers/Api/ApiForumController.php": {
+            "hash": "a2b86d2161ed190450366f4eedf95d7932a68e9f593b28c40ded45d300720a0f",
+            "token_count": 740
+        },
+        "app/Controllers/Api/ApiGiftCardsController.php": {
+            "hash": "431ae5586552a3ee41754004d6c5a3e33b21cb165c6e08a5587c19cf9cb1f784",
+            "token_count": 1326
+        },
+        "app/Controllers/Api/ApiGoogleAdsController.php": {
+            "hash": "c05ce050b7aa3c5aa73da74b68dcf5ac16905cd740307886d5532b8af0323f80",
+            "token_count": 1474
+        },
+        "app/Controllers/Api/ApiKnowledgeController.php": {
+            "hash": "cb6d4a900b1df90bff4526d0b9c03612dce4fc0f650d2f06b0aba106718df25c",
+            "token_count": 893
+        },
+        "app/Controllers/Api/ApiMarketingController.php": {
+            "hash": "c98a33527dfede2180d43238c0f95aa11f738e9e95c2859ede593ac2093966d9",
+            "token_count": 1991
+        },
+        "app/Controllers/Api/ApiMessageController.php": {
+            "hash": "266e528013c2d7fb5c889dab513dc133871ff01cc507702ef8f63f228c9ce009",
+            "token_count": 1006
+        },
+        "app/Controllers/Api/ApiNotificationController.php": {
+            "hash": "81f441bfe5e7d989925c7bb4e4113e0ec4548e2b71282f2ac045ae76049740d3",
+            "token_count": 823
+        },
+        "app/Controllers/Api/ApiPackagesController.php": {
+            "hash": "2f7b2c921b118bb73a3515eef60018794d28b2d25f66b761e6a70ddf4818e89d",
+            "token_count": 1058
+        },
+        "app/Controllers/Api/ApiPosController.php": {
+            "hash": "2b53ae43cd43a8388abad97d4be85a6dcab2d57e0356a9004bc12867c2c8c912",
+            "token_count": 650
+        },
+        "app/Controllers/Api/ApiProductController.php": {
+            "hash": "c861feba393ca9707426609701749f54c8f6142d87a1da5764c46ce34b323452",
+            "token_count": 1012
+        },
+        "app/Controllers/Api/ApiPushController.php": {
+            "hash": "db6980ef7e7bfdca12dada0a15329dd515194c08b28a0a6ef281c840bc5ff7b1",
+            "token_count": 365
+        },
+        "app/Controllers/Api/ApiPusherDiagnosticsController.php": {
+            "hash": "26e767d820198dda9aace76a934e530f80941fd0a248a5d66b9ea1e712f74ead",
+            "token_count": 583
+        },
+        "app/Controllers/Api/ApiReportController.php": {
+            "hash": "dc6cfa2ec7cfc7416967334ab3e55671698ebdccb9e310f1ec7641af7d82b44f",
+            "token_count": 522
+        },
+        "app/Controllers/Api/ApiReservationController.php": {
+            "hash": "74b502d716bbb2d9fc1341177c7e9e03ddeb6aed147dd729fae0cbeb77212222",
+            "token_count": 4703
+        },
+        "app/Controllers/Api/ApiReviewController.php": {
+            "hash": "9ed3b8a0842f6e3e6fc9573cdbeb1e5b528aa751fc9f0cd1d6a908ada17a3d1e",
+            "token_count": 809
+        },
+        "app/Controllers/Api/ApiRoleController.php": {
+            "hash": "36f55e6deacd673b5404cb055cd99b49cd091a117d21b84ff44df3e2e91aceba",
+            "token_count": 693
+        },
+        "app/Controllers/Api/ApiSearchTrackingController.php": {
+            "hash": "af2b6c1e3891349eebd4364f2f50e6971f1f11faf2d1b6e1f3bddad35d9ab119",
+            "token_count": 194
+        },
+        "app/Controllers/Api/ApiSecurityController.php": {
+            "hash": "3924379e02503ce0de9ee885c5e75d57a1deeccb7261c6c3d79fc592a83f87af",
+            "token_count": 1638
+        },
+        "app/Controllers/Api/ApiSuperadminController.php": {
+            "hash": "fbe9940547274f42367bf21e8c70d3aaf0d82563d4f320527a5e1a6578a97b47",
+            "token_count": 2990
+        },
+        "app/Controllers/Api/ApiSupportController.php": {
+            "hash": "9c5abbc23e1521af7e6c9cac8ef44f6fde3a87d059813066513dac3410eb3ea7",
+            "token_count": 1758
+        },
+        "app/Controllers/Api/ApiUserController.php": {
+            "hash": "bd5f666a1411ad0ef2d41d4f74a00096d90331d2e397395ed45c294a6063eba6",
+            "token_count": 4023
+        },
+        "app/Controllers/Api/ApiVendorController.php": {
+            "hash": "039e359ac176ce4504e6b5ea95a5c606ba9b4297f30ce1caaccd2751497ab6ab",
+            "token_count": 189
+        },
+        "app/Controllers/Api/ApiWebhookController.php": {
+            "hash": "38a67e591d7769ad6a9d89c619fc794dccf4965d4b1a1a51014e8e013bc19720",
+            "token_count": 266
+        },
+        "app/Controllers/Auth/AuthController.php": {
+            "hash": "573032476983a05260ea30cf58373c511c94e58f52bf0ffbf15a518d1194d2a1",
+            "token_count": 4405
+        },
+        "app/Controllers/Employee/EmployeeCalendarController.php": {
+            "hash": "4cedd42fd7c7aa9ba4503be5aebec8baf42967a40c12d3b784697d4091051078",
+            "token_count": 353
+        },
+        "app/Controllers/Employee/EmployeeClientsController.php": {
+            "hash": "60bd8265547cbfc11011c0227f2406328abfc57c1fcc98361cd05641c6a86b72",
+            "token_count": 597
+        },
+        "app/Controllers/Employee/EmployeeIndexController.php": {
+            "hash": "feceb1eb66d1ef10ab00b1df93df18584dc0815e913e48bb174da11e527faac6",
+            "token_count": 549
+        },
+        "app/Controllers/Employee/EmployeeProfileController.php": {
+            "hash": "f39d7c2bba070f7164c538b9c088c3ad4980d0cf8701071ae152d4b075f33a99",
+            "token_count": 396
+        },
+        "app/Controllers/Employee/EmployeeReservationsController.php": {
+            "hash": "5d69402c644f74ac729c2a76b9a4b59275ad672a34ad029df31fc9fb9cb248d2",
+            "token_count": 457
+        },
+        "app/Controllers/Integrations/IntegrationsGoogleCalendarController.php": {
+            "hash": "52adfb48e0c355db5fb10b3a7cf48856c48a91afd71b2e2216a5b37968587a8b",
+            "token_count": 1106
+        },
+        "app/Controllers/Public/PublicCartController.php": {
+            "hash": "9c8ecaff2811cd1ae4a86e239a0c7344798c686bb74fdfb5fb5b0e1471eacdb1",
+            "token_count": 251
+        },
+        "app/Controllers/Public/PublicCartSuccessController.php": {
+            "hash": "412ffb520f2b7b8cf6a36d753d0fc88e5867bac8123810774cf9ea4e4b2ec5c5",
+            "token_count": 102
+        },
+        "app/Controllers/Public/PublicECommerceController.php": {
+            "hash": "3c9413f3c170a7ac0451127284602cb81f43f28d5e3ade7d08ab95fa8ed37af0",
+            "token_count": 4968
+        },
+        "app/Controllers/Public/PublicECommerceGiftCardStoreController.php": {
+            "hash": "ce744f8583cf56398f450be04183f7d3688ee3efd78dec287876f065e1302d5e",
+            "token_count": 123
+        },
+        "app/Controllers/Public/PublicECommerceKatalogController.php": {
+            "hash": "836b3c3bcf18d2a1fea91fb7ba9e2c852ef1f32e916de04c6139cc66c8f009bb",
+            "token_count": 2481
+        },
+        "app/Controllers/Public/PublicECommercePackageStoreController.php": {
+            "hash": "5a395835dc8a616d658de6888255f0236ae0d43a1fbd43b4df4c7688c982bb0f",
+            "token_count": 239
+        },
+        "app/Controllers/Public/PublicFeedbackController.php": {
+            "hash": "7ff5dd842aea8bad78b8f8e52aaa3f3f40f9153327cbdda1a9db8b6a74b84891",
+            "token_count": 410
+        },
+        "app/Controllers/Public/PublicForumController.php": {
+            "hash": "f62ed28d7d376098366742b69241459319f4349023cc7aecfa79665b4f2c3d95",
+            "token_count": 1461
+        },
+        "app/Controllers/Public/PublicGiftCardCheckoutController.php": {
+            "hash": "309f6299536dfb850c01a67657065d3f83b05951439510a68979ae1d89fe5a6a",
+            "token_count": 979
+        },
+        "app/Controllers/Public/PublicLegalController.php": {
+            "hash": "60f626ee584c5a6613105476cac49fac04a2442370ffae80b48212ea8770c21a",
+            "token_count": 1383
+        },
+        "app/Controllers/Public/PublicMarketingController.php": {
+            "hash": "904e1b0e058932ff68cb7f09889998aba5300d343a523cb406679ffa4f18e8b8",
+            "token_count": 2188
+        },
+        "app/Controllers/Public/PublicMarketingControllerInterface.php": {
+            "hash": "4d49d9f081b28e7cfc965e37636fb643811ff5788e1472073dda6db2633bcfec",
+            "token_count": 74
+        },
+        "app/Controllers/Public/PublicMiscController.php": {
+            "hash": "b1d1c44348f85e041225caef79f45ed160e24f791cf9411c167ecb1384d69201",
+            "token_count": 1945
+        },
+        "app/Controllers/Public/PublicProductsController.php": {
+            "hash": "b6ce9bd9b84a2de57b6289cd8d938b0e4b10001fc444fafd0c9542457f04356d",
+            "token_count": 332
+        },
+        "app/Controllers/Public/PublicSocialProofController.php": {
+            "hash": "631e463de7b606866c620bdfd3194c72622cfd040840d4944a1258dfc24e326a",
+            "token_count": 106
+        },
+        "app/Controllers/Superadmin/SuperadminActivityLogsController.php": {
+            "hash": "cc02e027400ce64b07b8eaa58639b854624ed6ece0461582e45b80d9805816dc",
+            "token_count": 432
+        },
+        "app/Controllers/Superadmin/SuperadminAnalyticsController.php": {
+            "hash": "1d147f6d8f2b41e6c2bd127f37ef1d7b54c979b172331adc97d8d128809122a6",
+            "token_count": 930
+        },
+        "app/Controllers/Superadmin/SuperadminCampaignsController.php": {
+            "hash": "ca732d588ff1541efd40113db8fd999570173d02c3c6734e3ceb0753d1d7a4d0",
+            "token_count": 3228
+        },
+        "app/Controllers/Superadmin/SuperadminCategoriesController.php": {
+            "hash": "65d4a456a36b4f87c33f7a7fe4f6ffebc5c27c5990378fa068c2e020c4364402",
+            "token_count": 105
+        },
+        "app/Controllers/Superadmin/SuperadminCompaniesController.php": {
+            "hash": "67a97a0b98bc94c195d2a465f6d966d9a737703716efa5e74307684f981310bb",
+            "token_count": 98
+        },
+        "app/Controllers/Superadmin/SuperadminCompanyEditController.php": {
+            "hash": "34f7e5ebac7b8fd4f7ee71a6ee153a1efb4b959e813cc16b0e8c2e6727556de4",
+            "token_count": 523
+        },
+        "app/Controllers/Superadmin/SuperadminDebugController.php": {
+            "hash": "954a52af344ecd575dacd40569db843daf0bdfa45d3e9dc1ae5c33a1a9e2577d",
+            "token_count": 316
+        },
+        "app/Controllers/Superadmin/SuperadminEmailTesterController.php": {
+            "hash": "f606ba689b29d572fd4c21fa4c7ddbf1479b668539dc2774f7ada8ced0d628be",
+            "token_count": 1290
+        },
+        "app/Controllers/Superadmin/SuperadminGoogleAdsController.php": {
+            "hash": "b09d298362d6326521381983370a6251a34005538925e2600a386d9f17ef6b7d",
+            "token_count": 207
+        },
+        "app/Controllers/Superadmin/SuperadminImpersonateController.php": {
+            "hash": "4b1ef3c4451c6b13957d19e1a19a1a0978eba8ccd0e7a4bdd0b1289f401a372f",
+            "token_count": 532
+        },
+        "app/Controllers/Superadmin/SuperadminIndexController.php": {
+            "hash": "6fb3ca7656c49006288277ffaed015dbf422528400494f9079f007c152b00628",
+            "token_count": 127
+        },
+        "app/Controllers/Superadmin/SuperadminProfileController.php": {
+            "hash": "69cb403f350918c94914245345f75cfa0259b64bd7cdb158a2f0ea958a5d120b",
+            "token_count": 234
+        },
+        "app/Controllers/Superadmin/SuperadminRolesController.php": {
+            "hash": "c806a7224c98240f5c2f273e9b00ac910eb7e3594f410711087cda6a386a3fb9",
+            "token_count": 585
+        },
+        "app/Controllers/Superadmin/SuperadminSettingsController.php": {
+            "hash": "fa88d5b06482851eed3f83e5c8a50ef81db2e663e926c2407fa89207ef402648",
+            "token_count": 1259
+        },
+        "app/Controllers/Superadmin/SuperadminSupportInboxController.php": {
+            "hash": "3f4c7fa339adb6b332d198e7a2eb13dde8d9c7d219c05c08720f83b709073142",
+            "token_count": 111
+        },
+        "app/Controllers/Superadmin/SuperadminTenantPreviewController.php": {
+            "hash": "13b7f2883561ab6b35b02d616cfe47020f78747b075a6ab36f313580138c38e3",
+            "token_count": 605
+        },
+        "app/Controllers/Superadmin/SuperadminUsersController.php": {
+            "hash": "b9e7288521d3181c067cbbad2c9aaee381ad948214d36849637413b8d61fb1df",
+            "token_count": 98
+        },
+        "app/Controllers/User/SwitchRoleController.php": {
+            "hash": "86e1cb1a7641944e8a9e61db1e168927297deda5581cb6fb9d5b2aa125f4a40e",
+            "token_count": 255
+        },
+        "app/Controllers/User/UserAddReviewController.php": {
+            "hash": "21170e88c9a09467188fc3d217c7445cc1f2028fce690322f64042d9357d9b1d",
+            "token_count": 301
+        },
+        "app/Controllers/User/UserBookingController.php": {
+            "hash": "42f9f415d3369ba89317b7d6087605b63c008992c445916d30569b4ff79ea0e8",
+            "token_count": 57
+        },
+        "app/Controllers/User/UserCancelReservationController.php": {
+            "hash": "b3fdc8f3e0f5dc6e047b009dfa759abd35ba459a843b04e32d2eb94e6232a682",
+            "token_count": 272
+        },
+        "app/Controllers/User/UserCourseController.php": {
+            "hash": "8d8e13b84a5b112e813ad2b6a8a39b8588fd6d2c5fbf2a0aa1945bbc6da319f2",
+            "token_count": 341
+        },
+        "app/Controllers/User/UserFavoritesController.php": {
+            "hash": "a90d287c7abc6a81f22aa2151a41b0d7ecf8d9e47def4793c8e4f511b24e4737",
+            "token_count": 272
+        },
+        "app/Controllers/User/UserIndexController.php": {
+            "hash": "cd5da6408bec31fceabbe8c5096aca40db0fd31a4e322d85680f4279ca581931",
+            "token_count": 1349
+        },
+        "app/Core/AdvancedLogger.php": {
+            "hash": "055567583f0e73f0b5d4408fd05094a87cade7e1b167c0a47e27fdc944fbcd87",
+            "token_count": 513
+        },
+        "app/Core/Auth.php": {
+            "hash": "7301744624159b5e9ad113f22741fb45740dfa4137e72824e125fb0040a53414",
+            "token_count": 227
+        },
+        "app/Core/Bootstrap/App.php": {
+            "hash": "c8b7e637037daa9eafab6995ac114d0a6ea396b1153fbf68abfad59e887acc94",
+            "token_count": 2257
+        },
+        "app/Core/Classes/AjaxRenderer.php": {
+            "hash": "039b35ae9e1e6833106949caa8aa42a6527d73f176667c16d6e5195f10e2edcb",
+            "token_count": 134
+        },
+        "app/Core/Classes/AjaxRendererInterface.php": {
+            "hash": "8171457db374d8e32833964678e508252fb9bfb6ce8ba8fd7f3da9f8d1acb2e9",
+            "token_count": 40
+        },
+        "app/Core/Classes/AppDispatcher.php": {
+            "hash": "e88b715eba33787fca6ffe9a54f50d9c9edf82e513cfab099b44dc8956b9766c",
+            "token_count": 1398
+        },
+        "app/Core/Classes/AssetBuilder.php": {
+            "hash": "cf29e5eb0f540ad3a9735d582870ca19683b5f33865718240fe59e34ac2c77ac",
+            "token_count": 1858
+        },
+        "app/Core/Classes/BaseController.php": {
+            "hash": "ebabca3e8a9ba3fe78361043d7950c02b3243cac45e7db552606ef0ac44050ac",
+            "token_count": 741
+        },
+        "app/Core/Classes/CssLoader.php": {
+            "hash": "7de68c3d3a42af30cfdf148ef2a42bf30b65e423936913e090f9b957395d7343",
+            "token_count": 2721
+        },
+        "app/Core/Classes/Database.php": {
+            "hash": "8216b9af434d784f77612e6a443ad1202ba857f422cd40eea90cbf2546c84e28",
+            "token_count": 940
+        },
+        "app/Core/Classes/DatabaseSessionHandler.php": {
+            "hash": "f16191ed146d86387cb4132d0112d32e3b17e6c7236148fce169dc3c288f2cbc",
+            "token_count": 694
+        },
+        "app/Core/Classes/EnvParser.php": {
+            "hash": "e48a3d68d70ad4a866b3aac66580428301d9791612b03d7c8f418c3688317233",
+            "token_count": 239
+        },
+        "app/Core/Classes/JsLoader.php": {
+            "hash": "daaf7a5cde69365aac1eda831d020538c21070329c324b2bbb01911ecb3b240b",
+            "token_count": 8505
+        },
+        "app/Core/Classes/JsMinifier.php": {
+            "hash": "bd2d0fd9b669999ff6c00fffcf44fd70c025cd0c0fe38c7a8bcce51aaa98a234",
+            "token_count": 2794
+        },
+        "app/Core/Classes/LayoutDataProvider.php": {
+            "hash": "2bd1c9f6390540c4fd8afe4bd16ed5b4442f360d7c5d20e7ac864bb927ca3062",
+            "token_count": 1817
+        },
+        "app/Core/Classes/MigrationRunner.php": {
+            "hash": "9473574556e1566ddfebc7fb47cf479760ab6497e97dbbef9a0d31e626cea964",
+            "token_count": 287
+        },
+        "app/Core/Classes/PluginLoader.php": {
+            "hash": "2efc162f63676bd99b3decbcbb63ddb1668e09b0e27846a46224e667fdf00d99",
+            "token_count": 112
+        },
+        "app/Core/Classes/RankingService.php": {
+            "hash": "a1e687fb6936b45f10d51d18a35689a2d40e0aad94eefe6cdd8c90fa225d4fb5",
+            "token_count": 350
+        },
+        "app/Core/Classes/RequestContext.php": {
+            "hash": "8f2dc4166e19d0de6e141c149d8c0f053471308a034440358db2041e4717c2ae",
+            "token_count": 1659
+        },
+        "app/Core/Classes/SearchEngine.php": {
+            "hash": "e9b5f53146af56244aca875433d315ae106dc7ef5ca67bfcf532f5dab21132b1",
+            "token_count": 1859
+        },
+        "app/Core/Classes/SearchQueryBuilder.php": {
+            "hash": "f8e384f758e07030da4c5e108e788cf571980db0e8ba2dd244d6e273d1770e48",
+            "token_count": 1900
+        },
+        "app/Core/Classes/Security.php": {
+            "hash": "e0e21a627b56193a39fd17df4cdf85d1153c87ee9e5a275f28f06ec969b07c66",
+            "token_count": 1535
+        },
+        "app/Core/Classes/SessionContext.php": {
+            "hash": "62b13b3b3fd354952f9695c7c27fa85d38714b80594550f983c6dc695ebd9c73",
+            "token_count": 373
+        },
+        "app/Core/Classes/SimpleContainer.php": {
+            "hash": "b9f6659d04d354d074d2420bbab5e26039bfb0ff9bc048d47ba8d253e6b82bed",
+            "token_count": 546
+        },
+        "app/Core/Classes/SystemGuard.php": {
+            "hash": "a5daefa89d0642bfe51f863bd79b62e52f1c7afd9a298f126081453d70ee8e14",
+            "token_count": 408
+        },
+        "app/Core/Classes/TenantDataProvider.php": {
+            "hash": "a54f87d34476bffb5c2479a9d945868e73e578d97b81dea666cef9abdd5928fb",
+            "token_count": 1418
+        },
+        "app/Core/Classes/Translator.php": {
+            "hash": "aa9d2fcb2252aaa497e421fe79fc040c811002c458ac76bfcd06befa4b590537",
+            "token_count": 688
+        },
+        "app/Core/Classes/View.php": {
+            "hash": "9478a8d6cb558dda503c4ead804784bf8f735910cbacc6f28a61fdb1579ce823",
+            "token_count": 909
+        },
+        "app/Core/Config.php": {
+            "hash": "866d2fdc20efb2638e7f265ac7e9a86d824ba926abde86a46657063fe194a072",
+            "token_count": 2415
+        },
+        "app/Core/Exceptions/ExceptionHandler.php": {
+            "hash": "140471e48fc4a1be11be83408c29860bb2a4a834d27aeaf6b844d2141cccad82",
+            "token_count": 484
+        },
+        "app/Core/Exceptions/HttpResponseException.php": {
+            "hash": "95b1bb9b9192f8e9a585de5b3aa36f3b2f768b90211109ab613d349f0be2f02d",
+            "token_count": 56
+        },
+        "app/Core/FileCache.php": {
+            "hash": "0027b2c003cef05276b241e1404b7e01ec6280c3b7c3a1ccd1320ff98f8eb024",
+            "token_count": 880
+        },
+        "app/Core/Helpers/cloudflare.php": {
+            "hash": "72e91a9e5d1bdf97a71565a36657b413a1456c85f2f7f46779b3081871f5f88b",
+            "token_count": 675
+        },
+        "app/Core/Helpers/escape.php": {
+            "hash": "a995dc8a3182849765d4230a9d5d831cd5d3f805134e6a678823e5a557ee7a81",
+            "token_count": 83
+        },
+        "app/Core/Helpers/gui.php": {
+            "hash": "dd3cea5e530c816e9a26f10e83f148dd0c03efc94e80a666b0a6bc961ad62d47",
+            "token_count": 627
+        },
+        "app/Core/Helpers/hooks.php": {
+            "hash": "087f04e9a5b1e1e065b831118222c46476f1b27e44df33b1caaf26ef8c74a711",
+            "token_count": 1076
+        },
+        "app/Core/Helpers/lang.php": {
+            "hash": "e4c423ee4ce9b4561d549dfae426c8d16520a1babbed0f77bd7378be704ae42d",
+            "token_count": 59
+        },
+        "app/Core/Helpers/log_action.php": {
+            "hash": "a830ad3bc57bf6cf0bbd8b535c0bb4ca4b46804a2ef361f36316053683e6c67c",
+            "token_count": 255
+        },
+        "app/Core/Helpers/migrations.php": {
+            "hash": "9896539775c53362c3f5b66a546092242039986f0f5a586c2b49a090c972c357",
+            "token_count": 1
+        },
+        "app/Core/Helpers/online_status.php": {
+            "hash": "c7e07feed955ce1b4d0476c25a17668ec4e53ecd730b06442519a0a11acabdd0",
+            "token_count": 372
+        },
+        "app/Core/Helpers/options.php": {
+            "hash": "8c8652dfc2b7650fcca9a08c8ac4602ab6b9c837fad211973c3f7ae06528b14e",
+            "token_count": 558
+        },
+        "app/Core/Helpers/product_modules.php": {
+            "hash": "5caa135c011c519e66c20689234ae45d78de4362e8338afc408e0034f5558791",
+            "token_count": 1254
+        },
+        "app/Core/Helpers/tiers.php": {
+            "hash": "07f4ccd6e3357f920cb1ec516c97fb9c75b49ac48de6dd7e8342a6b0a11494d9",
+            "token_count": 869
+        },
+        "app/Core/Helpers/utils.php": {
+            "hash": "f20e7c459ad71ed80c7b3b0f38fad127ab908cd357a00150e69deb0208d7c7f8",
+            "token_count": 1500
+        },
+        "app/Core/Http/Request.php": {
+            "hash": "7aa4474da19f78fbd5493570eb59dc3c22985a86d3acdf9bba32f18fd23ea0f0",
+            "token_count": 663
+        },
+        "app/Core/Http/Response.php": {
+            "hash": "51bf268b07d3acf368262c5eb2569fdfcb9fd660db8274422f8628971d560c14",
+            "token_count": 689
+        },
+        "app/Core/Mail.php": {
+            "hash": "e2a9f3448a4896e1bf62f42c973aaa88f78b8e322171f89e32ea1de4110b61cf",
+            "token_count": 3151
+        },
+        "app/Core/Middleware/AuthMiddleware.php": {
+            "hash": "ecab1ff31f10355499e687bcd898bbebf2514a8914a0449ca350db2ddf6cd6ec",
+            "token_count": 225
+        },
+        "app/Core/Middleware/CsrfMiddleware.php": {
+            "hash": "6b7218046eb8bd25f4bc321ca2bd2f045ff30c52405e720f974b6b44cd6f0e92",
+            "token_count": 221
+        },
+        "app/Core/Middleware/MiddlewareInterface.php": {
+            "hash": "2e77acec116160675f085f432e04013c2895a089b09acde282473bd2f3c50c52",
+            "token_count": 31
+        },
+        "app/Core/Middleware/MiddlewarePipeline.php": {
+            "hash": "ffdfa347642d6b211bcd80cb19f0ee2ee443dc92c37c2ffb901c3b12e3b27102",
+            "token_count": 105
+        },
+        "app/Core/Middleware/RoleMiddleware.php": {
+            "hash": "d1dc25b7c00410bb8c5e173bdb25d82849a5a6fc168b1d88c259bd00240a7e8e",
+            "token_count": 351
+        },
+        "app/Core/Migrations/0001_core_infrastructure_options_store.php": {
+            "hash": "b156403dff972daf3cf080ba2a71fed8d425db58e5f77b452635d72d7545060a",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0002_core_infrastructure_security_rate_limiting.php": {
+            "hash": "ff5c74e540bf2ab0cbe41399ec28d0f25a07e93ee4eb8bf8ad2cd457c1afd8ae",
+            "token_count": 25
+        },
+        "app/Core/Migrations/0003_core_infrastructure_chat_system.php": {
+            "hash": "398956ccc47536c73eb1b5e02a17ed336f29793db729944e1da454638d2d44d2",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0004_ensure_users_chat_has_correct_id_column_legacy_might_have_msg_id.php": {
+            "hash": "7d38beed2745ff405a03c6fba19521e9b16e899b2de30131dcc3687b5865cf1e",
+            "token_count": 108
+        },
+        "app/Core/Migrations/0005_rename_msg_id_to_id_while_preserving_auto_increment.php": {
+            "hash": "bc6069ee9d0bdd2c0f882f6dd12d26cdf9d814a422b6d0b2ded7c5ad6ff03215",
+            "token_count": 15
+        },
+        "app/Core/Migrations/0006_standardize_columns_and_add_missing_indices.php": {
+            "hash": "590528fd55f0a888df65bf54649aa61d4c45e84df259b2ca3ae90e382b2188f6",
+            "token_count": 134
+        },
+        "app/Core/Migrations/0007_core_infrastructure_user_contacts.php": {
+            "hash": "848ca7c4491acadade9d00a1fe8e368099b973bf6c16e87a29b42b846594b03d",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0008_core_infrastructure_company_reviews.php": {
+            "hash": "8967849f06f66e55640af02d44c40c21603221a4b830317e4ab70569c43476fe",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0009_dynamically_add_missing_user_id_column_to_company_reviews_for_backwards_compatibility.php": {
+            "hash": "224b6c44f6895ef3b2311e581df31ddfe71dea91fba63a049d6057fd24f8415d",
+            "token_count": 74
+        },
+        "app/Core/Migrations/0010_companies_and_campaigns.php": {
+            "hash": "45434815281dc97c84aac443a82b8dbb69eb9cf99e9151fcdbd67e273cdd8785",
+            "token_count": 30
+        },
+        "app/Core/Migrations/0011_forum.php": {
+            "hash": "9c8d50aa515d1f06004cbf53e984ffda1070dcb925456975b71d2594d6e208aa",
+            "token_count": 30
+        },
+        "app/Core/Migrations/0012_seed_forum_categories.php": {
+            "hash": "298426d9bacc11e0b26f72b83769ddb32289c90c7f3c1e25e2e41fb711958e92",
+            "token_count": 37
+        },
+        "app/Core/Migrations/0013_company_profile_table.php": {
+            "hash": "014e67d669d25ef8606c2e6c38584ffad5369a9b3f24af245c13827cb1498d6d",
+            "token_count": 25
+        },
+        "app/Core/Migrations/0014_gallery_categories.php": {
+            "hash": "821ee467c680ac20627cfe95b90b13ae4aacab225b2a9f39596e6054d241171a",
+            "token_count": 54
+        },
+        "app/Core/Migrations/0015_billing_updates_for_companies_using_try_catch_for_individual_alters_as_they_might_fail_if_column_exists.php": {
+            "hash": "2310d63170e5e213d4d1afa002ae2df92472fab5178da97280270e4cfe8f86e6",
+            "token_count": 168
+        },
+        "app/Core/Migrations/0016_v16_8_3_pending_deletion.php": {
+            "hash": "5d7c070bb2edd5fe01ab99ae90fa8c4348c6174bebb2e42de93fa731f720f337",
+            "token_count": 122
+        },
+        "app/Core/Migrations/0017_profile_table_upgrades.php": {
+            "hash": "4ec9f60c6eb0eecde74a8767ce607acdf87fe9f274cb72334412f6f99f555e45",
+            "token_count": 406
+        },
+        "app/Core/Migrations/0018_employee_table_upgrades.php": {
+            "hash": "09283c83035ee90f75c22fdd90f670c9cd12f66b0e9f567fcd037b7247a6f286",
+            "token_count": 83
+        },
+        "app/Core/Migrations/0019_performance_indices_constraints.php": {
+            "hash": "57f19c128a9e83835339798ddf229912e797b6813cdc93d91f2822a9d805b9a5",
+            "token_count": 173
+        },
+        "app/Core/Migrations/0020_schema_upgrades_for_events_compatible_way.php": {
+            "hash": "e153955a0d8f967839010682c98c961985edd2c8d501c198c2a5dc4cde1b8bec",
+            "token_count": 76
+        },
+        "app/Core/Migrations/0021_add_manual_tier_ends_at_to_companies.php": {
+            "hash": "02467df3fb52c459490d4d56995dcccee94d32db3a360009fa17908e9fbc864b",
+            "token_count": 66
+        },
+        "app/Core/Migrations/0021_user_favorites.php": {
+            "hash": "8249e19301f89930580b6a8fb71866ba24698cd6174b0f3551dfd7272fdd91af",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0022_coupons_promo_code_infrastructure.php": {
+            "hash": "1c902adeb93c131d6095beb9f7f48a6de29e32f334f3c2a2d7386ca0837455e0",
+            "token_count": 151
+        },
+        "app/Core/Migrations/0023_robust_page_analytics_table.php": {
+            "hash": "148ec672c0e17a1517cc109d6839f1e4986cfe4185973d6243a881c7a4ced10b",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0024_utm_tracking_columns_for_page_analytics.php": {
+            "hash": "40854f05120bf15048419631f2507c83d3bce00080132d9a93a4dc77e182faa5",
+            "token_count": 100
+        },
+        "app/Core/Migrations/0025_custom_analytics_events_counters_table.php": {
+            "hash": "6ebc3207139a54318dbe0f158ef9f15e91445600723d98a3720e0b71c8f44e79",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0026_email_verification_additions.php": {
+            "hash": "13d58384473dbce6b676ec367c3af5183bb510e920175a6aa575c92273b25cb5",
+            "token_count": 32
+        },
+        "app/Core/Migrations/0027_mark_all_existing_users_as_verified_so_they_don_t_get_locked_out.php": {
+            "hash": "23cc633c3f5809ea79fca75ec8a817c543e6c564937c5efe03f7e09b5ab64180",
+            "token_count": 88
+        },
+        "app/Core/Migrations/0028_employee_invite_tokens.php": {
+            "hash": "df4207ff03ff0cac6dee94bb4e842eb4455416256e4709686f8ef55203af2711",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0028_standardize_product_modules.php": {
+            "hash": "8e4dd46f36a641e516497517022cfea91cd847020ee17dcb5574d90615a96303",
+            "token_count": 91
+        },
+        "app/Core/Migrations/0029_superadmin_email_log.php": {
+            "hash": "6ba7ee2c895924b1c9e5e486ddd7780e04d31c44d461c0cf91fe74730811f758",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0030_marketing_automation_engine.php": {
+            "hash": "bc6069ee9d0bdd2c0f882f6dd12d26cdf9d814a422b6d0b2ded7c5ad6ff03215",
+            "token_count": 15
+        },
+        "app/Core/Migrations/0031_central_log_for_all_automated_emails_reminders_follow_ups_win_back_birthday_etc.php": {
+            "hash": "5567ffec1d13d73ea0016ff66b017c5d8df6b076ff5569732acc9c8d3fdfea72",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0032_email_marketing_preferences_unsubscribe_management_gdpr.php": {
+            "hash": "d61bc35f7617669c83fba1ba53db90f5af611c2db5164c6e5b66b113da213d4a",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0033_per_company_marketing_automation_settings.php": {
+            "hash": "526509790b4431f376675db88d4380d439237c9603e5e04fca3971576ef5ee7e",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0034_add_date_of_birth_to_users_for_birthday_campaigns.php": {
+            "hash": "49cc5cd188df54a3aa03f92591b02d2f10aea004a93542bb89d5fa00ade1a188",
+            "token_count": 32
+        },
+        "app/Core/Migrations/0035_global_marketing_automation_settings_superadmin_level_defaults.php": {
+            "hash": "9c162e56c48ea91aa2bce162a5523a43958139dc0bbd9e42be25d3404f6a2e64",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0036_seed_default_row_if_empty.php": {
+            "hash": "730278a5da2b4e2a2d3c9a6b43a1e35c34e07ca15a908cb498d869f56f499825",
+            "token_count": 37
+        },
+        "app/Core/Migrations/0037_support_chat_floating_widget_for_visitors.php": {
+            "hash": "5c21ca9367b5eb511b7b610dd89e42a99f61c8699ae96e7ae48a14a1855611af",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0038_async_email_queue.php": {
+            "hash": "44787461b77e91b62ed9aba6c85ae5439b11b29dc6c3a4a1a0cdcf0ca874bd90",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0039_multi_device_session_tracking.php": {
+            "hash": "4e0a198f735bb2c74da1a6e7f60e666a622b2495eab75f3aebab314cf988c80d",
+            "token_count": 30
+        },
+        "app/Core/Migrations/0040_yellow_pages_pivot_authenticity_ranking.php": {
+            "hash": "5c01c7ad3e532b34ad505aacae4b012700f786e5535429dfbcdda6100578f35c",
+            "token_count": 42
+        },
+        "app/Core/Migrations/0041_product_sprava_produktov_v_pro_states.php": {
+            "hash": "bb240e22d5c526e484ad23816697d982b65cc9090e57a7276b3b2a63ea8082bc",
+            "token_count": 32
+        },
+        "app/Core/Migrations/0042_products_commerce.php": {
+            "hash": "a66760e57f53a4161884f02dac8e3936473c41eeb7b14590933e8ec980c2b4b5",
+            "token_count": 30
+        },
+        "app/Core/Migrations/0043_knowledges_courses_educational_content.php": {
+            "hash": "29fced291b2d8e826aa438c5b3b327f5b68eb073c537b375fdf6fae5616058d5",
+            "token_count": 30
+        },
+        "app/Core/Migrations/0044_google_ads_integration.php": {
+            "hash": "be8b04a76db0e5bfd6216edd0d4f1d0ee8a3ad495f6dade10138b319fad6b4ec",
+            "token_count": 35
+        },
+        "app/Core/Migrations/0045_gift_cards_upgrades.php": {
+            "hash": "33ec1e6c6154a6377061b9709080947e59c9409e2f5a6de83e4c05f8b4f12da4",
+            "token_count": 100
+        },
+        "app/Core/Migrations/0046_loyalty_points_system.php": {
+            "hash": "cb893179c4d44d70993c3fd6bebb2ba66ad14a1a0120413708f866ded68044ba",
+            "token_count": 67
+        },
+        "app/Core/Migrations/0047_update_digital_products.php": {
+            "hash": "1172896db9910875dcecf1fb3bada66623091f289f548d4827ff7d61f01dc963",
+            "token_count": 44
+        },
+        "app/Core/Migrations/0048_update_knowledge_progress.php": {
+            "hash": "7ce3fd4070e64c2353617b15d4846831e6991e11e23f634e7442279b8a788228",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0049_registration_fields.php": {
+            "hash": "f3651e6d1e57a757816d180f085f812af77a9bfd96bba940e91e2f668f0ca5db",
+            "token_count": 73
+        },
+        "app/Core/Migrations/0050_cron_and_jobs.php": {
+            "hash": "93e8382e158bb153d2db3d9d8d3bcb42a268578b38d404dd071722f9e9fde493",
+            "token_count": 26
+        },
+        "app/Core/Migrations/0051_legal_compliance.php": {
+            "hash": "fc8deecc6da4a025a621b15a6066490f784cb31f6d32af9439929bf18818d84f",
+            "token_count": 21
+        },
+        "app/Core/Migrations/0052_phase_4_2_customer_booking_features.php": {
+            "hash": "25daf65b8c68f8f00b6d41a44e5bb4ab397b167b12f52c0e05a8dbe3d229e36a",
+            "token_count": 49
+        },
+        "app/Core/Migrations/0053_tenant_page_views.php": {
+            "hash": "9c95afa042ec273bf32e78cf5e6cb425c122261dfc35d67ed67afc67255f2d97",
+            "token_count": 20
+        },
+        "app/Core/Migrations/0054_phase_b_compliance_and_seo.php": {
+            "hash": "69a815d4d6be1017a82f026bfe26ca70646e3280ca5bf66d95ee963e8cc217fb",
+            "token_count": 111
+        },
+        "app/Core/Migrations/0055_add_user_agent_to_login_challenges.php": {
+            "hash": "7762435802821142978860e02c7bc858f5cde4a3f0f7ae7d0809005fbe9410af",
+            "token_count": 35
+        },
+        "app/Core/PermissionGuard.php": {
+            "hash": "2414ba02f21be3edf2967520ab4afb299d9e56d59009623f28f47d17faab418f",
+            "token_count": 952
+        },
+        "app/Core/PgpVerifier.php": {
+            "hash": "ed016c7418a68b4e0435d08bc0a662fcce25393939ad471a068cf6848d363118",
+            "token_count": 2330
+        },
+        "app/Core/Plans.php": {
+            "hash": "6c85e100a457a92cc52284bd93acdf828dd0b2159645ced0e716319451accdec",
+            "token_count": 286
+        },
+        "app/Core/Plugins/stripe-billing/init.php": {
+            "hash": "8b9f87772ec0d63a09638411807240324574d89305db5de51386077581bcfd3c",
+            "token_count": 2190
+        },
+        "app/Core/Plugins/stripe-billing/webhook.php": {
+            "hash": "e2871dd3b50311018b83c2bd34cf44c8de0b8ffd8aa21403bf3ac1633a58d2fe",
+            "token_count": 1530
+        },
+        "app/Core/PusherLite.php": {
+            "hash": "43802a279ed0ea544e5e0eeb2d7c0c818f7a7810baf1796a93ad6c641b398d66",
+            "token_count": 387
+        },
+        "app/Core/RateLimiter.php": {
+            "hash": "286a60a3eff0e424aabe8f5f67085dece4730f21c6f10a6236578226a61cc116",
+            "token_count": 1828
+        },
+        "app/Core/Routing/Router.php": {
+            "hash": "9b81c28d7c6a70fccd9502ec1fb95efc12c7a770c91b2a4bb9dce6e2cefd100d",
+            "token_count": 1859
+        },
+        "app/Core/SessionManager.php": {
+            "hash": "31aec99a41da22d92e93c00526c282e521e9808fbd8a631ff1e5ba764ebfc86f",
+            "token_count": 1496
+        },
+        "app/Core/TrafficFilter.php": {
+            "hash": "6f5f2598068220e4ba31d3aa9090c10044f1607cfdf19fab77a51ab19bc2c013",
+            "token_count": 899
+        },
+        "app/Core/Validation/ValidationException.php": {
+            "hash": "eba76e575c30360ca2d4bc2c1ac47927662ec9897b493fb4e398c170256f34ee",
+            "token_count": 58
+        },
+        "app/Core/Validation/Validator.php": {
+            "hash": "ae5302a64a943b9081ed84f0b2b76c21de3d5e21496bef49c358c0c7e901ce1e",
+            "token_count": 1852
+        },
+        "app/Core/aliases.php": {
+            "hash": "71f86f7ef04eda6e2a02ea18ff89a64b50b0e81deb581d094fa78fc19a53cdc9",
+            "token_count": 1026
+        },
+        "app/Core/init.php": {
+            "hash": "2fbb5fac918d362e7d1476a2c06965d35edef2e951cac006c5f635c107fbcd84",
+            "token_count": 204
+        },
+        "app/Core/migrate.php": {
+            "hash": "631665980336dc9d7ccbe1751ba05b0de80719ebbe2aee383fda7df5799cb096",
+            "token_count": 103
+        },
+        "app/Core/routes.php": {
+            "hash": "1c8d7da4108231ef0825f5374a97c91c6c4687fd3ca9a4ebc7e5f6243f393cec",
+            "token_count": 4625
+        },
+        "app/Cron/clean_expired_retention.php": {
+            "hash": "77658d2b83f578d78c4b6bbf5062c067b1560e64a67e1cd013014d2c2b561070",
+            "token_count": 205
+        },
+        "app/Cron/cron_appointment_reminders.php": {
+            "hash": "1410af3bbf42cb2b8df17b7bd6f2030c6e1404e492f87b966303806868d0475b",
+            "token_count": 663
+        },
+        "app/Cron/cron_birthday_greetings.php": {
+            "hash": "dd9fa8574ca0012acc20f601637886a193913da567460ebfb2e1cff13edf3c06",
+            "token_count": 559
+        },
+        "app/Cron/cron_email_campaign.php": {
+            "hash": "a54f320218cfbf1cd62eeef53d58b7e5b32d66e142917c961db715608a3bac14",
+            "token_count": 1645
+        },
+        "app/Cron/cron_file_integrity.php": {
+            "hash": "9f2182c642c31933287a52e1f2fa70ca31cc54c9d6cc0cdd88fa160490466dcf",
+            "token_count": 414
+        },
+        "app/Cron/cron_post_visit_followup.php": {
+            "hash": "0da16028e1d84cca81e849b4e8fdcdbcd4d7effd0a5508e7fe5ec71cf826140f",
+            "token_count": 569
+        },
+        "app/Cron/cron_rankings.php": {
+            "hash": "7ddab84e64827f041cda853d53b04f79171d64871721edec6fdd651a06f897cc",
+            "token_count": 51
+        },
+        "app/Cron/cron_security_alert.php": {
+            "hash": "54d9be64b93626b506e7f4bf56e5f38c0ca2e079a4ba3efdc2ed89887faac48a",
+            "token_count": 402
+        },
+        "app/Cron/cron_subscriptions.php": {
+            "hash": "45d0e0141b7f23f747c81cef6f322b8926b399cec159ba30479e645132115631",
+            "token_count": 232
+        },
+        "app/Cron/cron_winback_campaign.php": {
+            "hash": "bea1108785449c4f5b2abfd8e10f234d0c419aa9737e7cb21261c0fcbe154965",
+            "token_count": 479
+        },
+        "app/Cron/gdpr_deletion_job.php": {
+            "hash": "d7d8883b2aabb320ae6f5da4cb7a66db2d544bd832302c6d894ca5dfd7c3e2da",
+            "token_count": 186
+        },
+        "app/Cron/google_ads_sync_metrics.php": {
+            "hash": "916916abfff14040b9990484a756c5905686692e210226a50633791045b9aff9",
+            "token_count": 298
+        },
+        "app/Cron/google_ads_upload_conversions.php": {
+            "hash": "690e1f7b228c7b1b95bd6564cbf611cfeefb593e4cc854b7417b860549aa6b37",
+            "token_count": 273
+        },
+        "app/Cron/google_calendar_sync.php": {
+            "hash": "777ac0145cdd174af086d17555be3a3c0013d91685176072276f1f26fbfb7e3d",
+            "token_count": 3
+        },
+        "app/Lang/cz.php": {
+            "hash": "9072bd908a68c244a4de842b95d01b0d8065eb30bad03e4f46d9060b725c65ff",
+            "token_count": 156
+        },
+        "app/Lang/en.php": {
+            "hash": "606b442d20fe6ca3087eb349fd2954fb350d704b060b6d4e74f853204907a903",
+            "token_count": 156
+        },
+        "app/Lang/hu.php": {
+            "hash": "00e52af888ea04b661a41a44c6dc29472a516c9c448db1659e142a4232ab2739",
+            "token_count": 156
+        },
+        "app/Lang/sk.php": {
+            "hash": "7132aa2815d194a7efa5dae6b12d348f062b5a82cf0d12c7e249f87af8cc40dc",
+            "token_count": 156
+        },
+        "app/Models/Analytics.php": {
+            "hash": "597b467799b5b296009ca81f7065c2cf9da3727a58d8d625ff07dbd44a113af4",
+            "token_count": 602
+        },
+        "app/Models/BaseModel.php": {
+            "hash": "bb765e28196016ec416276da83355a889a9d751aebe4023db8b93b436223e6ce",
+            "token_count": 643
+        },
+        "app/Models/Booking.php": {
+            "hash": "4d2575e4acfc23c6ae78ab8158e96adcadd4453c9522187333eecacd7475f574",
+            "token_count": 56
+        },
+        "app/Models/BookingAvailabilityTrait.php": {
+            "hash": "c9cd023302ca039309ba6346638bd768dc03bfe388a0668e3ecc2f1662179684",
+            "token_count": 2386
+        },
+        "app/Models/BookingNotificationTrait.php": {
+            "hash": "c9e8b858a4006634dc2add1b2d740a880ad06ac75f28c2c63366be99207e9acf",
+            "token_count": 1139
+        },
+        "app/Models/BookingOrderTrait.php": {
+            "hash": "8d5f6dd61ab715cd603c72fbd14a361bd2a052ac6a64ca736164041a7451ae1b",
+            "token_count": 5044
+        },
+        "app/Models/BookingQueryTrait.php": {
+            "hash": "e47ade1827fdab768a1abbc52bd4344f204b486e477076712762797d5bccf80b",
+            "token_count": 355
+        },
+        "app/Models/CRM.php": {
+            "hash": "86b7e6a61c383e22f12b77e82013bbe561dcfe2bfc14e6ea9b8248b9cad162a5",
+            "token_count": 334
+        },
+        "app/Models/Chat.php": {
+            "hash": "2dbabb6fcd979927c6bac27c3f20385825f80d245fc86d27db86faa5d1c36c2e",
+            "token_count": 422
+        },
+        "app/Models/Client.php": {
+            "hash": "1073d7c3b213234028f20e838ebf9ada64cbe9b82c0bf07029c5e2c770c1c058",
+            "token_count": 1065
+        },
+        "app/Models/Company.php": {
+            "hash": "355f2ddafb6b7e0ed32fa0dc4bd989c955ba94614a652b25593fe0b5316242a5",
+            "token_count": 3651
+        },
+        "app/Models/Employee.php": {
+            "hash": "ad4548280fbec759050ed7277dd705ba6eb38a4fe5601b116d7d583c6d36c0b7",
+            "token_count": 1868
+        },
+        "app/Models/Forum.php": {
+            "hash": "0b75e9e363cf927afa389bd407a5b9b4d8b9b6c34f7b28524034acf9809ed1be",
+            "token_count": 672
+        },
+        "app/Models/LegalAcceptance.php": {
+            "hash": "d13837d7b43c83c2b1766562195ee517c0829fcaed2d06c147dd3989138f939c",
+            "token_count": 158
+        },
+        "app/Models/Marketing.php": {
+            "hash": "25681abdb1d781a8abccb53077524724d669aa904dcc42ac4a8407df815fe055",
+            "token_count": 1394
+        },
+        "app/Models/Media.php": {
+            "hash": "81a8b17a84de48e05d4c3214b7113bb809464cf7c25fac78c2bc0e21990ab5eb",
+            "token_count": 1724
+        },
+        "app/Models/Order.php": {
+            "hash": "9edbac956af8837bffb0cb77f628704d09015ebf7899802d1f2201b69bcacab5",
+            "token_count": 99
+        },
+        "app/Models/Product.php": {
+            "hash": "02d41d170a8bd07f09a9897748339c343517c015908390e1bb9d863192953ed7",
+            "token_count": 50
+        },
+        "app/Models/Review.php": {
+            "hash": "b45195831e4db39b82fe1953e88635fd1ce351b927320a01b5f1d74216b92733",
+            "token_count": 299
+        },
+        "app/Models/Support.php": {
+            "hash": "1cd1363b0f704ab787ec5d654ed86794175cd560256603fba1cf00ec8934707c",
+            "token_count": 1120
+        },
+        "app/Models/User.php": {
+            "hash": "a8055fdc0b3be01714de11030184099f6dea8df0f7bbae6c337c1e6a3b9629ba",
+            "token_count": 1206
+        },
+        "app/Resources/Legal/documents.php": {
+            "hash": "7e3597ac6e82d7dac546bace5a5749ce4ea5c8e63ef22ccca7e7161e250ccad3",
+            "token_count": 292
+        },
+        "app/Services/Auth/EmailVerificationService.php": {
+            "hash": "5d7bb57736d86c4f5bd3bbab2272be70e5a63b2dad8ced4b69b06b4b26daff45",
+            "token_count": 1390
+        },
+        "app/Services/Auth/ImpersonationService.php": {
+            "hash": "be2e00b47af4630865e78280dbf99bc21d31584c35d524d24a9ed774c0f0633a",
+            "token_count": 1577
+        },
+        "app/Services/Auth/LoginService.php": {
+            "hash": "547b4a368407d9f86dfc1cd12396ff604a087c54cf66c2e98efffbb0b46ab097",
+            "token_count": 2640
+        },
+        "app/Services/Auth/OAuthService.php": {
+            "hash": "c7b81f996f0b5f452257b295ce8ffb5f89d9b3c8ec2442f25641e268545d9b8c",
+            "token_count": 417
+        },
+        "app/Services/Auth/PasswordResetService.php": {
+            "hash": "b80c19147771c769fd9c6186e0a0cb3d2c483f272da3ff7901df6a0ce69a8d2e",
+            "token_count": 721
+        },
+        "app/Services/Auth/UserRegistrationService.php": {
+            "hash": "0ea180e69c1fd457015086f31bd548f34fef7fd9d98da558b543a7699bfd2f7f",
+            "token_count": 545
+        },
+        "app/Services/BillingGatekeeper.php": {
+            "hash": "f68f00042ebafa3ae177baeb7ef77d75a18d1ee52781bf1b369740cacd00eed6",
+            "token_count": 1278
+        },
+        "app/Services/Calendar/CalendarSyncService.php": {
+            "hash": "73d486d4faa1f5c26d969f950de3ea2f96110b8fbfa9ca2f14c5562b5a4411de",
+            "token_count": 298
+        },
+        "app/Services/Calendar/GoogleCalendarService.php": {
+            "hash": "bcc4a16f4c98f5503d1737660eb76fb1a6d0186bebc17d87c18a041f8a201cfb",
+            "token_count": 1775
+        },
+        "app/Services/ForumService.php": {
+            "hash": "05c0705814bcc603c478891bb32d33452be1a1e9411fa4e4464bad3bbbeec83e",
+            "token_count": 207
+        },
+        "app/Services/GoogleAds/GoogleAdsAudienceService.php": {
+            "hash": "ddaa987b8ebccd554ada12893294b13cf57d3f69c98a931c1f98f035d065a9dd",
+            "token_count": 273
+        },
+        "app/Services/GoogleAds/GoogleAdsCampaignService.php": {
+            "hash": "3bfb852f353996ef125397c40aee0d2e2e9bf4e60293528b59d5e368e15d2642",
+            "token_count": 2617
+        },
+        "app/Services/GoogleAds/GoogleAdsConversionService.php": {
+            "hash": "5a3ca50c7c8c355ff61b5e84e159f3f9eb8fe2805a036c765a3d0a72ddcfd60c",
+            "token_count": 276
+        },
+        "app/Services/GoogleAds/GoogleAdsReportingService.php": {
+            "hash": "61db33fd7548d63c202351391cff4ef1d6801e7dc72ddcea6aa0a62cea248243",
+            "token_count": 465
+        },
+        "app/Services/GoogleAds/GoogleAdsService.php": {
+            "hash": "fbcadffa93edbcc6dd46c83b48655623616d69195b9bdcbbf4449f6315a93c3a",
+            "token_count": 246
+        },
+        "app/Services/HealthCheckService.php": {
+            "hash": "33eb62ebbf58be8a33d5d6bd74dfdb34cae18fcf5d09da70cf5b70acd1c7b92d",
+            "token_count": 844
+        },
+        "app/Services/LegalAcceptanceService.php": {
+            "hash": "96d98d79a3e9d01fae11b4eb84bc539b2b123df693980913c5357834b59e7e8f",
+            "token_count": 866
+        },
+        "app/Services/LoyaltyService.php": {
+            "hash": "99092793aaf15533be48fb82dc0ec3a6952191bf8dd89a22830bcf15804f102f",
+            "token_count": 386
+        },
+        "app/Services/MarketingService.php": {
+            "hash": "07c2aa16f525371e923bf782b3a0c90269fcd099ae70d7c16f036931d2240feb",
+            "token_count": 683
+        },
+        "app/Services/MessageService.php": {
+            "hash": "009e89f45123766d57c261a02542dc226421b5865adcba8a14e1818813ee7465",
+            "token_count": 1956
+        },
+        "app/Services/NotificationService.php": {
+            "hash": "e93bccba3bc6fdf482e688e90fcd63999103cd9a6a2f577a5cc1166315b12c39",
+            "token_count": 707
+        },
+        "app/Services/Payment/GiftCardService.php": {
+            "hash": "6eb9f8e0bdaed37874e9e2079c4e7acf59d51d8013833fd80863abc4d723e053",
+            "token_count": 395
+        },
+        "app/Services/Payment/StripeService.php": {
+            "hash": "cd9fdd340d932d4d40730b9cee4d269e7a20d03c1986e521b55e761e9f0ce953",
+            "token_count": 905
+        },
+        "app/Services/QueueService.php": {
+            "hash": "bcf4d3db1170fdfede78bd82642ab6c57d6d895c723be258614374497efd9503",
+            "token_count": 121
+        },
+        "app/Services/QueueWorker.php": {
+            "hash": "c7d06c6ebf0081b2abc3203a10772f1006788a03baf588f1608839f107bd0dfd",
+            "token_count": 111
+        },
+        "app/Services/Reservation/AvailabilityService.php": {
+            "hash": "44e4fb3cbaf02a184d4931cbc1c0e821da389c1a5116b22a8bb54d4183ede134",
+            "token_count": 383
+        },
+        "app/Services/Reservation/PricingService.php": {
+            "hash": "7785c643a5af139d6d0436be2d33f9241cb1daa2714d19e7cfe52f9060423555",
+            "token_count": 848
+        },
+        "app/Services/Reservation/ReservationService.php": {
+            "hash": "6920f6e0d044dc7b28b966f9a0ffb8a77875b25a672bb0fed4b9f9ffc27f95df",
+            "token_count": 879
+        },
+        "app/Services/Routing.php": {
+            "hash": "bd7f1d0f180dd5232f7ec924335b22f0ca84cd715477c86b34f9f89792888c64",
+            "token_count": 186
+        },
+        "app/Services/SearchIndexService.php": {
+            "hash": "0363a35c7e5134434110b5f4bf31c023d438a1ec4f682094aab1ada7cda755c3",
+            "token_count": 590
+        },
+        "app/Services/SeoSchemaService.php": {
+            "hash": "a63bb1c4e3adbf393dda75a304651d915be0c27f4cfd2760a9908659af0e27b1",
+            "token_count": 2171
+        },
+        "app/Services/SuperAdmin/SuperAdmin.php": {
+            "hash": "867830c15b9ec611acbed6e96353152cbafc55c401ff7fe0fa694695b387d556",
+            "token_count": 124
+        },
+        "app/Services/SuperAdmin/SuperAdminCategories.php": {
+            "hash": "4efe120d8ba18fb148fa79f1065e750578a8007aa6c01a2e7a879e945133233b",
+            "token_count": 586
+        },
+        "app/Services/SuperAdmin/SuperAdminCompanies.php": {
+            "hash": "6cb475e7e62a3e4bccd1d6c1833dc22667798f85321c0fd155d3ea2b523cebc6",
+            "token_count": 3699
+        },
+        "app/Services/SuperAdmin/SuperAdminDebug.php": {
+            "hash": "359a7b883e9e704570a1cd1ac290c0d2588ba24981e5cc05cb01654de1d73bfa",
+            "token_count": 2573
+        },
+        "app/Services/SuperAdmin/SuperAdminMail.php": {
+            "hash": "3e49cba9b6e053e9fda801550effbdcad1248cca6cb436e9686f29dc9094a38a",
+            "token_count": 619
+        },
+        "app/Services/SuperAdmin/SuperAdminStats.php": {
+            "hash": "3a547fe874663b4ac4a956b5e309718d67cc5b24fd3a8bd8f75081604cc6d7c4",
+            "token_count": 830
+        },
+        "app/Services/SuperAdmin/SuperAdminUsers.php": {
+            "hash": "7dbcf54c948c4f254a8587680f9ac5649c86e7f9489e29401bd300afc8472cf1",
+            "token_count": 2390
+        },
+        "app/Services/WebSupportApi.php": {
+            "hash": "9e3089438568bf6b1e8c1b34adecab9ea5f2c8f9f00330fbfed03b837a2f195c",
+            "token_count": 643
+        },
+        "app/Services/WebhookService.php": {
+            "hash": "1244e029671e142cf7fda1e1b83c367ad56315b3a7ad065c33103b151245f029",
+            "token_count": 283
+        },
+        "app/Views/Admin/analytics.php": {
+            "hash": "9ccedaf1fb250e93235b0d3e850c5cda896ba0de4608efeb52b1b3fd6b03b280",
+            "token_count": 114
+        },
+        "app/Views/Admin/book-manual.php": {
+            "hash": "5bccca9ec0ea1b1c5c76a50e6068635e32a1a79660c433ad662979d374e8cdec",
+            "token_count": 287
+        },
+        "app/Views/Admin/chat.php": {
+            "hash": "23546ce5db449f16ee09a4ecd8af9214b85218257f4e44cd500da05c3a03f8cc",
+            "token_count": 132
+        },
+        "app/Views/Admin/clients.php": {
+            "hash": "3cf668dc217c893f5e532788bc0febfbc9a3361ff6cf64a72e9fadf7df406210",
+            "token_count": 427
+        },
+        "app/Views/Admin/dashboard/alerts.php": {
+            "hash": "2f6aed9f26d114cffdc30c57cf5b1731f91781a43807b44c485e98bda72e9c87",
+            "token_count": 111
+        },
+        "app/Views/Admin/dashboard/calendar.php": {
+            "hash": "7ff9a7aff2011bc3bc46f60e2acab02699ef78566191ace28b0a56b6680340b5",
+            "token_count": 1
+        },
+        "app/Views/Admin/dashboard/charts.php": {
+            "hash": "8dad9a50cb48224b64e52390ff18c5fb6c72428371f169046455b0cf7ea1c5d0",
+            "token_count": 1
+        },
+        "app/Views/Admin/dashboard/hero.php": {
+            "hash": "d6b52f1481c77e541297e6849e1ba67cbf458d325f7be1027eb66129d21b19ab",
+            "token_count": 370
+        },
+        "app/Views/Admin/dashboard/notice_board.php": {
+            "hash": "8c47e8acbdd85330faf93804808bd65da44e4c10f053b984a0eec9f7f94880b9",
+            "token_count": 225
+        },
+        "app/Views/Admin/dashboard/onboarding.php": {
+            "hash": "d7d4c087ab249be90275593292250cc09fe31e9e9aca77677d3493d1182ef504",
+            "token_count": 376
+        },
+        "app/Views/Admin/dashboard/optimization.php": {
+            "hash": "80df16b5f79313079963315414efad9305275da953a097554d809396f8f58fd1",
+            "token_count": 95
+        },
+        "app/Views/Admin/dashboard/quick_actions.php": {
+            "hash": "e845024ec502b7e60cd2da9c6f2d5d9bc5a37b5129180d216bb8b0ba959d2aed",
+            "token_count": 100
+        },
+        "app/Views/Admin/dashboard/reviews.php": {
+            "hash": "0c7ef808fb09b588da1a4714cd28d0147c37c43c263dd852d6bd6fb95dac0079",
+            "token_count": 105
+        },
+        "app/Views/Admin/dashboard/stats.php": {
+            "hash": "d96a082148fd6246cad1be824a8a8b43d47100ccc7b36b5f929e970c541038bf",
+            "token_count": 126
+        },
+        "app/Views/Admin/dashboard/stats_basic.php": {
+            "hash": "b70ecc36c139a9c3c837c6c749843de246aa263180d196b59cf26303a7b56588",
+            "token_count": 210
+        },
+        "app/Views/Admin/dashboard/subdomain_onboarding.php": {
+            "hash": "3ca3951400233ce1623f4ca0e11b0372c8306c328a8566ea5221b0bffc2a8c01",
+            "token_count": 13
+        },
+        "app/Views/Admin/dashboard/tutorial.php": {
+            "hash": "8265683c0e1c343622035b56afaa4295b44bb4d8c41cb3b3acb4d8b7cc94f577",
+            "token_count": 13
+        },
+        "app/Views/Admin/dashboard/upcoming.php": {
+            "hash": "7816f178ebffec41a0ca69a33a23b1a9cb3bb06875b4d220b1d21ba4453bf93f",
+            "token_count": 519
+        },
+        "app/Views/Admin/fast-setup.php": {
+            "hash": "3a7c4f052f697df7be940fc4cea8ece08161dbcdc6e34f8980f60e66b06b7222",
+            "token_count": 1943
+        },
+        "app/Views/Admin/gift_cards.php": {
+            "hash": "9b3c94d86d77175f362d077d2c415dac3090cceebb73c49b26582459ef4f32d8",
+            "token_count": 239
+        },
+        "app/Views/Admin/index.php": {
+            "hash": "c882aaf6e681887a2b07a64a69420f23fb6e1146453db9c08bd2a1a2fc467ad9",
+            "token_count": 216
+        },
+        "app/Views/Admin/knowledges.php": {
+            "hash": "13442cc0412c2215135b61847a0a05dcb5cb192232fedc1bbb8b6a9e30c89409",
+            "token_count": 158
+        },
+        "app/Views/Admin/lections.php": {
+            "hash": "ff62d6404078f0fd50fde4cfdfad3f0a6672f5b96887ea54c66c8906d61f6977",
+            "token_count": 119
+        },
+        "app/Views/Admin/loyalty_history.php": {
+            "hash": "7fdf05ee41238222ff34d709206972edcd4bf7adb2b1c2f64bac8b36f487ae5a",
+            "token_count": 277
+        },
+        "app/Views/Admin/marketing.php": {
+            "hash": "6903559da05ea2517f19d03c68536ffbc1100eedfbf8a20fd6e7e2d88c700f24",
+            "token_count": 7
+        },
+        "app/Views/Admin/modules.php": {
+            "hash": "7db8360e973f8ecd3f506dbf38a4186f487d65a36b54894fc4e1fbdcf327eea5",
+            "token_count": 521
+        },
+        "app/Views/Admin/offerings.php": {
+            "hash": "c0d68844bc2c10159ca0c48936dc9903b8b9ba5d8d2ca4183a3feb49200d03aa",
+            "token_count": 133
+        },
+        "app/Views/Admin/packages.php": {
+            "hash": "acd89ccb955b92bc0a212cbcb4cc2fa859f395c782356ed49e9b8aad08e799b7",
+            "token_count": 194
+        },
+        "app/Views/Admin/pos.php": {
+            "hash": "2e24d54b5b700aadd82c93dca205c284cca4018ab22ce5ac91e5aa99f585fc0f",
+            "token_count": 18
+        },
+        "app/Views/Admin/products.php": {
+            "hash": "8a6e5f889703b55db4dfeb2fe29253e574478830426f7eae09e33ca8db62200b",
+            "token_count": 194
+        },
+        "app/Views/Admin/reservations.php": {
+            "hash": "d647deded403e5469a39503d3d7df9f4c195178ee284e146bf6ae807b64fc46d",
+            "token_count": 1325
+        },
+        "app/Views/Admin/reviews.php": {
+            "hash": "22c3b136c8a695ed8066f858ed8e5953df9e42de2887baeecd43771c556d4c98",
+            "token_count": 251
+        },
+        "app/Views/Admin/roles.php": {
+            "hash": "dd994fb3320815b2e1ec0b3fd3fbe0c559d58a1a1ebf70a8b48329eb95e01c68",
+            "token_count": 151
+        },
+        "app/Views/Admin/settings.php": {
+            "hash": "4a97c34e1b8fd9f0695c9fddd49cd8466a6a74c47813615b2a0157799007b876",
+            "token_count": 2970
+        },
+        "app/Views/Admin/settings_modules/authenticity.php": {
+            "hash": "a6b73720fedab3f9d2162cb893e169ed98001566639255f79d4528621715fa1f",
+            "token_count": 73
+        },
+        "app/Views/Admin/settings_modules/billing.php": {
+            "hash": "e4f6ac798c2ed2e523854c431f2208e32ecb2690cc7cf650d32fe3f87c3b75d7",
+            "token_count": 71
+        },
+        "app/Views/Admin/settings_modules/booking_rules.php": {
+            "hash": "15ff7518d41735c14b1243ac846223deddd5288a31767f5ff3d6862b32144a72",
+            "token_count": 203
+        },
+        "app/Views/Admin/settings_modules/categories.php": {
+            "hash": "ff36cd4dc54b752d8fd730959dd78c13b4e175460bf3af15a7c7300626bd42ac",
+            "token_count": 58
+        },
+        "app/Views/Admin/settings_modules/embed.php": {
+            "hash": "82d7cc738e79228da502cb535fc84869fbc44ef405020571299921f7b6388220",
+            "token_count": 65
+        },
+        "app/Views/Admin/settings_modules/events.php": {
+            "hash": "a59b184d28e1ec5176ddaff9e93dde91c02ca1ce7c46d7027addec3e52e09106",
+            "token_count": 379
+        },
+        "app/Views/Admin/settings_modules/general.php": {
+            "hash": "f6539e411d04a35fe60d2e4f65efcdb749ed88e394294f75ae14315a76dfaacb",
+            "token_count": 423
+        },
+        "app/Views/Admin/settings_modules/holidays.php": {
+            "hash": "65736e9dc26af7f726c4d6482d87521f192970ee41967afff62d451f7dbed207",
+            "token_count": 152
+        },
+        "app/Views/Admin/settings_modules/hours.php": {
+            "hash": "d71574b04689253c1a1159c37f8888dc2a6fc87ee39dea89e17daa7044a3a43f",
+            "token_count": 255
+        },
+        "app/Views/Admin/settings_modules/locations.php": {
+            "hash": "40bafe6ad8e154dbb3a7bf2a740998edab280ad7141faa06a349aaa8c02ea801",
+            "token_count": 145
+        },
+        "app/Views/Admin/settings_modules/loyalty.php": {
+            "hash": "b8c269f88fb434cd0fb16bf7a947820589880e8c545dc70495db5d2531cc93c0",
+            "token_count": 78
+        },
+        "app/Views/Admin/settings_modules/modules.php": {
+            "hash": "184caefb6c3272b0d3f9ab8dd4248b453b278cdd517b94e6e5cae04426800df4",
+            "token_count": 440
+        },
+        "app/Views/Admin/settings_modules/notifications.php": {
+            "hash": "fe910197cb214b9b924b683300774dc93611c1d7cf3ba83957136a06f0571885",
+            "token_count": 61
+        },
+        "app/Views/Admin/settings_modules/page_about.php": {
+            "hash": "1c8b1c3d1b4b952110f0cc6731224a6fc5c2cbeb7404f8cbe8cb888c12448896",
+            "token_count": 181
+        },
+        "app/Views/Admin/settings_modules/page_custom_sections.php": {
+            "hash": "d39377d560f5f84b298a5595cccea1f8e3c13e6f108a0934364630e1caee0c10",
+            "token_count": 139
+        },
+        "app/Views/Admin/settings_modules/page_gallery.php": {
+            "hash": "21d66d46f1f4321e22e269de21bb3c797f601d9566808b842ca10d7240b0ca86",
+            "token_count": 587
+        },
+        "app/Views/Admin/settings_modules/page_hero.php": {
+            "hash": "359a8857c0bfeaea62d28b2825eb4446b13010484ab76207a9da3278296135ef",
+            "token_count": 159
+        },
+        "app/Views/Admin/settings_modules/page_media.php": {
+            "hash": "8f5f08ce5d04c5c98cfb830162452e4fcb28433e258e2f9a6e0f9dfb9d84bfd3",
+            "token_count": 241
+        },
+        "app/Views/Admin/settings_modules/page_servicedetail.php": {
+            "hash": "f2f723766f898f8057db988b8a8e67085041774cc849679ed43bc08c58f6e0f7",
+            "token_count": 86
+        },
+        "app/Views/Admin/settings_modules/page_services.php": {
+            "hash": "8f0ce052a9148d20c509dfa7e657d4863a1de7d67026cf8f76f01e891beabbe7",
+            "token_count": 375
+        },
+        "app/Views/Admin/settings_modules/personal_profile.php": {
+            "hash": "69ddfd196c648705319862d8c9d992c6ccc9b810f9d73ca70b30adf3137732c6",
+            "token_count": 300
+        },
+        "app/Views/Admin/settings_modules/prevadzka_hub.php": {
+            "hash": "c96177e485ea7c2371469a9c4a22b7dddc2e1eb893432545d9873ac1616e18f4",
+            "token_count": 31
+        },
+        "app/Views/Admin/settings_modules/profile.php": {
+            "hash": "045b9f235ea688bbe0df73eb3c25e6d4b0e87511b40aacce2dff195802773bac",
+            "token_count": 194
+        },
+        "app/Views/Admin/settings_modules/services.php": {
+            "hash": "7c446248f6835047cf02bdb7e159a5b24f7a92702494b0da0b133a83e327cef0",
+            "token_count": 589
+        },
+        "app/Views/Admin/settings_modules/showcase.php": {
+            "hash": "6885b5a62be2a785d85dd42ab277c7af8449cbf09d736300f5c4cac126e3ebec",
+            "token_count": 217
+        },
+        "app/Views/Admin/settings_modules/sms.php": {
+            "hash": "26c9abda1a1193d540aa1baddc3c6e8ee02e9edd00ba90e1b2ecb7b597a5eabf",
+            "token_count": 43
+        },
+        "app/Views/Admin/settings_modules/subscription.php": {
+            "hash": "530653f6bded68262087ba26d1b14eab000be9fece2c6a8e1da2bb0b49e58c66",
+            "token_count": 723
+        },
+        "app/Views/Admin/settings_modules/team.php": {
+            "hash": "4b07368a1fe0b3ae7b934221ca02b596a8910dcae864a864812d0396baa90aa1",
+            "token_count": 401
+        },
+        "app/Views/Admin/support_inbox.php": {
+            "hash": "af3d77775f163ccc5fd046b85644f469c555025820e5313706c8c084e03f2ee7",
+            "token_count": 13
+        },
+        "app/Views/Auth/activate.php": {
+            "hash": "f9ad96bf36d03a97b4100869e4753db0a7818b3b02f476eb7a6caf5aad33c45e",
+            "token_count": 205
+        },
+        "app/Views/Auth/google_setup.php": {
+            "hash": "b29668493b9194e0f110dcff878a4dc0808d0003933572f6f89eeb2e9a91a997",
+            "token_count": 45
+        },
+        "app/Views/Auth/join.php": {
+            "hash": "72f1fbc7768349c0d970568c6cca26b118d5a1ae878941d4857d20db36b6fa48",
+            "token_count": 64
+        },
+        "app/Views/Auth/login.php": {
+            "hash": "8dfaf8782b22dc339d3601f8ea6eaccf617aeb2f6196dda09b02f28f2754cf84",
+            "token_count": 75
+        },
+        "app/Views/Auth/login_challenge.php": {
+            "hash": "fe724c05aeb8e06f934ef55f9f35216e64f365f0a384c04f74ef2724bfc7c898",
+            "token_count": 20
+        },
+        "app/Views/Auth/recovery.php": {
+            "hash": "36b37a587e8310cc747a103028576aa6a526bf2ae878011e319965fc2b231c13",
+            "token_count": 217
+        },
+        "app/Views/Auth/register.php": {
+            "hash": "73dac7c12a051825518c889d2148ef0f9ba2140be87971c0cd5b844b8d999085",
+            "token_count": 356
+        },
+        "app/Views/Auth/verify.php": {
+            "hash": "4f2e09fa4a557b3a30952b7798310bfa9b3db03366db4a990744ddd3f06a1353",
+            "token_count": 242
+        },
+        "app/Views/Components/b2b_pricing_new.php": {
+            "hash": "bb15b3c2d1f5a195351f597e1e922ac3acbdc934392dff1adb881860b40d2725",
+            "token_count": 168
+        },
+        "app/Views/Components/b2b_pricing_table.php": {
+            "hash": "b4f55e70e713b86d54f3437d51837d183489da6a2f8820ab746cee712c0c9da0",
+            "token_count": 384
+        },
+        "app/Views/Components/katalog_icons.php": {
+            "hash": "62462d6eddfd28b4c3406c404c46ab58131515a0c030b5296811938be7176800",
+            "token_count": 209
+        },
+        "app/Views/Components/katalog_top.php": {
+            "hash": "614b9c0cf5a00ad82d8a83f5d1d06b61840dd1cb41254ce4642fc2f77f129153",
+            "token_count": 246
+        },
+        "app/Views/Employee/calendar.php": {
+            "hash": "2059ca75f07c9ca02935e7ca95bf7c387aa6fc82010cfa3f305654139fee3c0b",
+            "token_count": 255
+        },
+        "app/Views/Employee/clients.php": {
+            "hash": "856a69d5ae4c1b0a2c2fedb6a766d311119f619515739831dbaed1b7e530c707",
+            "token_count": 332
+        },
+        "app/Views/Employee/dashboard/hero.php": {
+            "hash": "e4c58b4b951bdc752e86b674ac5028300208546a5f91b35d3dde727c596cbfd5",
+            "token_count": 85
+        },
+        "app/Views/Employee/dashboard/notices.php": {
+            "hash": "2a53b3bece42b442dd7adbf4ec39d6b26e8c350e042eff656d4a5d3af2973814",
+            "token_count": 188
+        },
+        "app/Views/Employee/dashboard/stats.php": {
+            "hash": "d8d64a189f0ff6f9024af16499c62542a44d21a3f72957c344a95faf0a91948d",
+            "token_count": 33
+        },
+        "app/Views/Employee/dashboard/team_connect.php": {
+            "hash": "bc179e853fe81183b73cfc1d6c4fade1e5378d2c13257907415a41fd1e847222",
+            "token_count": 198
+        },
+        "app/Views/Employee/dashboard/timeline.php": {
+            "hash": "0ed3a4f5e275d69e22b486ba8377fde2d68aaac0184ebb649f302fe0a01dca90",
+            "token_count": 498
+        },
+        "app/Views/Employee/index.php": {
+            "hash": "1b7dd1273c29241cd44a3ca46dcac99d93639ff196a00f719ca45d07d4a665c7",
+            "token_count": 74
+        },
+        "app/Views/Employee/profile.php": {
+            "hash": "e7d2db3863b3edc6d645538deaabb486c989b87da11e710e373c9020fe8e9115",
+            "token_count": 215
+        },
+        "app/Views/Employee/reservations.php": {
+            "hash": "61ec4787c2a50cb65a0dfe354d14f31b0ee89a251643422215518f0577b339c5",
+            "token_count": 698
+        },
+        "app/Views/Layout/ajax_master.php": {
+            "hash": "4fdd94db58a24b9d0173f53735e02841466090fa0696d49de99603122c4a561e",
+            "token_count": 152
+        },
+        "app/Views/Layout/components/inline_ui.php": {
+            "hash": "6624d0c2662ee0cfa331536bb42c86683e4eda0570aac7cd20d712febe868b89",
+            "token_count": 119
+        },
+        "app/Views/Layout/components/superadmin_impersonation.php": {
+            "hash": "10b2c5b8f7a959499a133b1684bf1dba78ded5f0b1b4c885c1b5dc4a48842f45",
+            "token_count": 123
+        },
+        "app/Views/Layout/components/tutorial_script.php": {
+            "hash": "84ced41c64b6653c3117c570da4425fa113ab4ae461a920db6c2625cebce5d15",
+            "token_count": 98
+        },
+        "app/Views/Layout/core/body_scripts.php": {
+            "hash": "abac9de2e1462a784ec9c7c48fd5856bb87e62bfd1191a47b83a6fdd4d9e5277",
+            "token_count": 359
+        },
+        "app/Views/Layout/core/footer.php": {
+            "hash": "af4bd218f2217c9d7bdab5a33140455aa0276c138c5f5f6f4402915016da9d8d",
+            "token_count": 460
+        },
+        "app/Views/Layout/core/head.php": {
+            "hash": "ddddb2383f6f5ed888c7efc4ee675475d6ff73092bacfad14c6c2c4ddf5b886e",
+            "token_count": 778
+        },
+        "app/Views/Layout/core/lavdin_loader.php": {
+            "hash": "df7c44fc355fc3c445068d3007d34cde5364791bb6a1a08b4bb4cf26ae7929f1",
+            "token_count": 238
+        },
+        "app/Views/Layout/header/ajax_response.php": {
+            "hash": "426ea1735c38ecb1571ed7db0a58324420c40e2861156418aaa00d5ee4bd995d",
+            "token_count": 208
+        },
+        "app/Views/Layout/master.php": {
+            "hash": "f684f23fb10691917375fed9d13951c6dd85b6e6af585a67366f0c2f19b2613f",
+            "token_count": 356
+        },
+        "app/Views/Layout/navbar/mobile_account_panel.php": {
+            "hash": "f0ad672aa78b364d7036f1c4cdbecbc57ee7c388262c75e2e223290c65845e9a",
+            "token_count": 584
+        },
+        "app/Views/Layout/navbar/mobile_bottom_nav.php": {
+            "hash": "d25c4a1264cc3ff0ab2a4528e94ab96a0682d1d27dd0f0a52410276d417ad8fd",
+            "token_count": 492
+        },
+        "app/Views/Layout/navbar/mobile_menu.php": {
+            "hash": "1cd43f9142163cedf538fc9c67c53e9a6274246d2f16a285a0bbea9b38a17889",
+            "token_count": 126
+        },
+        "app/Views/Layout/navbar/nav_links.php": {
+            "hash": "c2bc18377947f0a3e6b08d410018a0621b7bdf1b3953ba388994364a0057739a",
+            "token_count": 349
+        },
+        "app/Views/Layout/navbar/navbar.php": {
+            "hash": "f83cb48178ffd38aef207bac7e6e874afedc44fa612c960552dd93c939eb6be3",
+            "token_count": 1804
+        },
+        "app/Views/Layout/navbar/notifications.php": {
+            "hash": "1d0060a518fe8bf29a8cb6ee475a844410e4eba5059547611823228630f00134",
+            "token_count": 60
+        },
+        "app/Views/Layout/navbar/superadmin_modals.php": {
+            "hash": "7f7e6da34a0091744f57b403ebec297696741286cc449507cb5f330a973cd5d7",
+            "token_count": 17
+        },
+        "app/Views/Layout/navbar/toolbox_navbar.php": {
+            "hash": "89899d78b95b2ea23a8de4202b01ffddcc612f1f284c68ef275ed15a28455f59",
+            "token_count": 259
+        },
+        "app/Views/Layout/navbar/user_dropdown.php": {
+            "hash": "93861cf0345e717ef98c7d37df338be5e5122bb1f37e2f3f06a09b0a19fe5032",
+            "token_count": 355
+        },
+        "app/Views/Layout/sidebars/admin.php": {
+            "hash": "9cdc0093434b182ff4de7eead0f6ff90e846029c6d2aef99431dd0ae9f5b0cdc",
+            "token_count": 1975
+        },
+        "app/Views/Layout/sidebars/employee.php": {
+            "hash": "9748adcf5cdf1141a3897b2b426c08a9093bd29e4ff54b55fcf8c5d34e60f694",
+            "token_count": 247
+        },
+        "app/Views/Layout/sidebars/settings.php": {
+            "hash": "3125605ae025c89d53fa1c4242e626d1405a3aed2fdf2882cc09e174380afef9",
+            "token_count": 115
+        },
+        "app/Views/Layout/sidebars/sidebar_navigation.php": {
+            "hash": "b84426491f1443738d3fc679f684b3ba3693bf7083c00a9373c406745f31c124",
+            "token_count": 659
+        },
+        "app/Views/Layout/sidebars/superadmin.php": {
+            "hash": "1d3820704476fb39b4c5e104af59e257ff21beb21b791e9c00cb4775a64af606",
+            "token_count": 308
+        },
+        "app/Views/Layout/sidebars/unlogged.php": {
+            "hash": "7a324db7c386945201a67911a823db3727a91a7168c80a4efecdd1b1b7b11fe5",
+            "token_count": 66
+        },
+        "app/Views/Layout/sidebars/unlogged_tenant.php": {
+            "hash": "4d1a2812a1a78d91001b2546424ab5c3156f01042acbf715adb3b26d941e469e",
+            "token_count": 65
+        },
+        "app/Views/Layout/sidebars/user.php": {
+            "hash": "388f5aef44d71678874757f4ff04d0bbfabb4c223c508c7f0bd7f2c32e3d43dd",
+            "token_count": 228
+        },
+        "app/Views/Layout/tenant/components/about_story.php": {
+            "hash": "a0db1c7295f7e896b685180abdec182e3e6353402c77513315a61c348a41872c",
+            "token_count": 607
+        },
+        "app/Views/Layout/tenant/components/custom_sections.php": {
+            "hash": "b6b268eae7b22f237d24435dca95e393b15702208297f54520478bb908e2f7bf",
+            "token_count": 204
+        },
+        "app/Views/Layout/tenant/components/gallery.php": {
+            "hash": "892ef69bbf4932fbbd9ac854f0a3bc35153160e7571de1e54d0fadbfffbf5562",
+            "token_count": 250
+        },
+        "app/Views/Layout/tenant/components/hero.php": {
+            "hash": "15f95b126339f2f5ae1e9ef19d37451592424cfccbe92ca0e2a55fc6b817e2e1",
+            "token_count": 710
+        },
+        "app/Views/Layout/tenant/components/knowledges.php": {
+            "hash": "05fb34274db341d277f8547fbee1b8f05c4d7a73e233fa85241101a5463e2b4d",
+            "token_count": 353
+        },
+        "app/Views/Layout/tenant/components/products.php": {
+            "hash": "a8a922a35cd8b527b108f559522bc8771c07597532f62d21831faed7347d7d3b",
+            "token_count": 260
+        },
+        "app/Views/Layout/tenant/components/reviews.php": {
+            "hash": "279e333bb25b049349eb2b66af70d2c90d07e90fb96665f254f58a7454f4b166",
+            "token_count": 364
+        },
+        "app/Views/Layout/tenant/components/services.php": {
+            "hash": "f9f5dbe002ba50b207a785f65473c037cb1b9642027909499f6d5772bab1141f",
+            "token_count": 799
+        },
+        "app/Views/Layout/tenant/components/sidebar.php": {
+            "hash": "a99c911d2cde16d9ad01d8b5a811ef46a4431a5b8d433482d97304770fab8a9b",
+            "token_count": 746
+        },
+        "app/Views/Layout/tenant/components/team.php": {
+            "hash": "375c807ef9ae84d0cc5848614583035bf3f673dbb258c2e6ac42913789507b9a",
+            "token_count": 297
+        },
+        "app/Views/Layout/tenant/components_shared.php": {
+            "hash": "457986ecb28daf5fa955352122bd4a09da5575ec422ced96e7899ac1ded5f753",
+            "token_count": 3
+        },
+        "app/Views/Layout/tenant/tenant_navbar.php": {
+            "hash": "c026b44047c1413ab02767c77c524b4016c4188fd0b4fe36879ed076651d81e4",
+            "token_count": 365
+        },
+        "app/Views/Layout/tenant/theme_master.php": {
+            "hash": "8fcb4d7f70cca0b14d4b5d22eb622973775ec2ac7b2f1854f7b01ec49777987a",
+            "token_count": 469
+        },
+        "app/Views/Modals/Admin_clients_modals.php": {
+            "hash": "318b7ef11dc11071181eb15596fbab32ddb3b79015d88c28cbb77dabf1b27a30",
+            "token_count": 1
+        },
+        "app/Views/Modals/Admin_dashboard_subdomain_onboarding_modals.php": {
+            "hash": "56ccc47fecfad6d2d5ac0e7ef7a5360e048e3ebcc8b1f413fe81a5d68a9f887f",
+            "token_count": 12
+        },
+        "app/Views/Modals/Admin_dashboard_tutorial_modals.php": {
+            "hash": "a3417f7a32af3cb222cb5b7343d0a2f0a5c93ca141dcc0231a58e70007ca03f6",
+            "token_count": 1
+        },
+        "app/Views/Modals/Admin_gift_cards_modals.php": {
+            "hash": "292cf7997f4e8a8e26aa68da59a58cf1fe9b347f7008191c86637a3761438fbb",
+            "token_count": 1
+        },
+        "app/Views/Modals/Admin_knowledges_modals.php": {
+            "hash": "357f6e892c80970e2927b2d8ef78b35e05ea18c87c33661bd83746d60a6bad6f",
+            "token_count": 15
+        },
+        "app/Views/Modals/Admin_lections_modals.php": {
+            "hash": "da0e58fb0d8ac25ef8384cdd6fc03ea4983e9f4b2681b530a4e4b52ad17f04c3",
+            "token_count": 9
+        },
+        "app/Views/Modals/Admin_packages_modals.php": {
+            "hash": "972ac32a0b0981a9caab94aba1ba4f27c559ff55b2165425bde637199d22e163",
+            "token_count": 33
+        },
+        "app/Views/Modals/Admin_products_modals.php": {
+            "hash": "3221ec5c3792d8796cf810731fe8bf8334e25e84cb47822b28306cc91791d538",
+            "token_count": 15
+        },
+        "app/Views/Modals/Admin_roles_modals.php": {
+            "hash": "9c58e583148a736438b8cdcaa51f9fbee7e9afa04b011e5619e903f4cd8c076a",
+            "token_count": 40
+        },
+        "app/Views/Modals/Admin_settings_modules_locations_modals.php": {
+            "hash": "42cb7d8f23afd2725fab33bce19276a830659110042f89abd0b27c0bae118ba4",
+            "token_count": 8
+        },
+        "app/Views/Modals/Admin_settings_modules_page_custom_sections_modals.php": {
+            "hash": "f98dd2b043fb911212d759d2a78a43d7089f1b56b9c3f92a8ca521953bca6309",
+            "token_count": 141
+        },
+        "app/Views/Modals/Admin_settings_modules_subscription_modals.php": {
+            "hash": "747a3d17594b921aa402e1d87ba6ed7e64b701ab1c099d0104b7bc5b9b757587",
+            "token_count": 1
+        },
+        "app/Views/Modals/Employee_clients_modals.php": {
+            "hash": "2b3946d6700925293ba43d8140148997691297f5c8a31a3afbdaa62070abbf64",
+            "token_count": 1
+        },
+        "app/Views/Modals/Public_Forum_category_modals.php": {
+            "hash": "b0e765288d9fe89931a6332862775571ffe526e56b84f889015defacd25394c0",
+            "token_count": 13
+        },
+        "app/Views/Modals/Public_Miscellaneous_profile_modals.php": {
+            "hash": "f8f9e3bba93caef1a5a3ce4bd8d8086e89e2ba7ef4b84e04b0f01e2457461c2e",
+            "token_count": 8
+        },
+        "app/Views/Modals/Public_lead_magnet_modals.php": {
+            "hash": "1501267ca043031e54d3df578b87547871cf93adb3406a5107791d9fa7d3ce87",
+            "token_count": 33
+        },
+        "app/Views/Modals/Superadmin_analytics_modals.php": {
+            "hash": "fcc7b6fd288c0421282610a01211222e9bcb5100c55542af96d177e377f87ffc",
+            "token_count": 1
+        },
+        "app/Views/Modals/Superadmin_campaigns_modals.php": {
+            "hash": "78ade45ce4ebda33e43c9cdb0bb18da4e93a06d1ad45e917a840eb5f0351bcab",
+            "token_count": 134
+        },
+        "app/Views/Modals/Superadmin_categories_modals.php": {
+            "hash": "eabd25ebef5708be174183b1b4cf1ef44f850b3384f35a39a5aef825c8a5e22b",
+            "token_count": 59
+        },
+        "app/Views/Modals/Superadmin_companies_modals.php": {
+            "hash": "25ba08e12ed881761a221ed6721acadcf98d39bb41316536df45ecc6e3d3c8bb",
+            "token_count": 1
+        },
+        "app/Views/Modals/Superadmin_google_ads_modals.php": {
+            "hash": "71d8c1f35b76807cce6843e6799a84f8eb30897e82665bf100bd81498f54e8ec",
+            "token_count": 1
+        },
+        "app/Views/Modals/Superadmin_roles_modals.php": {
+            "hash": "2d90db03f90027759b55879dc08dfea7ee21b3b3f73cf366c74fb28913a0461f",
+            "token_count": 208
+        },
+        "app/Views/Modals/Superadmin_users_modals.php": {
+            "hash": "a652d13e8e99d97bd0f95396f62626fd60c49792421ef8499d0b0a4f5a9d4f48",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/Admin_dashboard_modals.php": {
+            "hash": "f12787d29a465638f48e4240c1547fb208c2156b7c45b9a1e7eff7982c42a592",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/Admin_reservation_modals.php": {
+            "hash": "5d1fc5a14fd14517561c4185dcf0d2d9280bb1940ec440d5d0232c7276d2aef7",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/User_dashboard_modals.php": {
+            "hash": "5d0903e4b1064e7383371f8a50e8d7841a2346fab700a0c6ef7e5203a626bc86",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/User_drawer.php": {
+            "hash": "e2e67532b80f5bce428245599a27d19270ac35f19f7dec6878d21cdba8480c3f",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/auth_modals.php": {
+            "hash": "08aeb09fd0299d249c6ea43030f63821ac56ae2a18b5eec3b8bc760da4866937",
+            "token_count": 27
+        },
+        "app/Views/Modals/global/booking_restore.php": {
+            "hash": "180eafdf044d9b87c99274c8e654e2f819cea06a10cbd2610bcbe83df23e7154",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/bulk_delete.php": {
+            "hash": "1f45f470e2d9039bd7af1f7a43dfc02cf17db4cd9093dcafad0a8df5633e9c7e",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/community_rules_modal.php": {
+            "hash": "772ef53257e063de9c3b50242734095451f8f196f8340c88067fa7b0335a0977",
+            "token_count": 37
+        },
+        "app/Views/Modals/global/company_event.php": {
+            "hash": "881a005f12f8b63667f052f3c72eb9b15620caa73e74f0d5ddf4b06ab3cb50c0",
+            "token_count": 235
+        },
+        "app/Views/Modals/global/cookie_consent.php": {
+            "hash": "cc1c1ad770fd688da2cd91fda28f30dca87e817fa57b35c912fff9e61dc85ff7",
+            "token_count": 18
+        },
+        "app/Views/Modals/global/global_cropper.php": {
+            "hash": "ad332253a95bc9539f23f7bb85da98e4df04daa500d0bc82c1e5ba13afb6ac16",
+            "token_count": 15
+        },
+        "app/Views/Modals/global/manual.php": {
+            "hash": "c73d91f20808ecbe3b35752eda95ca5f0820e175ecbcea831c892e4e6c6632aa",
+            "token_count": 86
+        },
+        "app/Views/Modals/global/manual_modal.php": {
+            "hash": "261bcbccba17293d2c1d0f156de67f2560a563791f58ebcce9414024b918cc54",
+            "token_count": 3
+        },
+        "app/Views/Modals/global/report_modal.php": {
+            "hash": "e741506064eebadd6f1195751899a4f8b7b6f3a508b0d02a3b40ea373f61f488",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/review_modal.php": {
+            "hash": "fc47a2214d44edf74292714669ad0f9d6dbb64d0e3c558d7ea91bb300103e202",
+            "token_count": 21
+        },
+        "app/Views/Modals/global/search_engine.php": {
+            "hash": "333936976e4e86d68cd8ba5e21279642168a30bf48790156c5841798fc12004b",
+            "token_count": 108
+        },
+        "app/Views/Modals/global/security_alerts_modal.php": {
+            "hash": "6c3bb2f21ab5421eda7c6d34fb0d220aeafdad513edea265f8b48df9a7f8c134",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/summary_drawer.php": {
+            "hash": "e3bdb5c3ca6c792ba73458daa1427df5b0691ea2afcb44b957ec50adb700d322",
+            "token_count": 1
+        },
+        "app/Views/Modals/global/upgrade_modal.php": {
+            "hash": "521b21150d70380dfab331c8e773ac40e0833d700e505bcdadbfcd02256aab14",
+            "token_count": 20
+        },
+        "app/Views/Modals/global/wip_modal.php": {
+            "hash": "95f3f416f94ca1638e30fdb228d12da27afa51480acbd8afe064c5401b8f6c3a",
+            "token_count": 1
+        },
+        "app/Views/Modals/global_modals.php": {
+            "hash": "b1c83dcdd5a2a48a97e2a85e2900cd720689d5779eca3cd08ffa177d5c270259",
+            "token_count": 645
+        },
+        "app/Views/Public/ECommerce/booking.php": {
+            "hash": "9c75478635a5866c87a0f4f20e1696f6133a2a8655c4f50f6af6e9d94e608953",
+            "token_count": 1197
+        },
+        "app/Views/Public/ECommerce/booking/sidebar.php": {
+            "hash": "65bf49cade0660e9fb37edd4bc1064b7068c15e64c20ad2aa40e118aa21a389b",
+            "token_count": 1
+        },
+        "app/Views/Public/ECommerce/booking/step_datetime.php": {
+            "hash": "b27f74738b8fbbac636c4cde4f151ac5d2db803ed93b890d860691b97330f9c5",
+            "token_count": 99
+        },
+        "app/Views/Public/ECommerce/booking/step_employee.php": {
+            "hash": "5306afc4aa8ef7c869bb3894748684f3ae6e7729f880fbe94a3c9a1fb07846e7",
+            "token_count": 1
+        },
+        "app/Views/Public/ECommerce/booking/step_service.php": {
+            "hash": "f6f16288cf367c715f1eedb8d7cc6520452da1c646ce88f332de42ed608bce4e",
+            "token_count": 67
+        },
+        "app/Views/Public/ECommerce/booking/step_success.php": {
+            "hash": "0b8facd171ed2323141682f9ede1082ba43d2bfc1b10c80cd8b94d381bffb64f",
+            "token_count": 1
+        },
+        "app/Views/Public/ECommerce/cart_detail.php": {
+            "hash": "95dac097ed545a78fc9bfb9afcb97d5ac9ad5e1705b1f6c213b34d8f43ffde65",
+            "token_count": 175
+        },
+        "app/Views/Public/ECommerce/cart_success.php": {
+            "hash": "66efce4ff38dd4643a3633a535b4da54a86559ddaa9f7721b1871948a3b257e2",
+            "token_count": 40
+        },
+        "app/Views/Public/ECommerce/company_profile.php": {
+            "hash": "860a0d8b0eb0403ee9821c4250d3d107718bb99293f3e2843bdf1828be2c3261",
+            "token_count": 1469
+        },
+        "app/Views/Public/ECommerce/confirmation.php": {
+            "hash": "e2ebd5cfab9518462adf89bd66f7a4902c0e91d22f89bab7616844ef67813288",
+            "token_count": 316
+        },
+        "app/Views/Public/ECommerce/gift_card_success.php": {
+            "hash": "bb390b92d1db0286ebb92b08a81653606a5bb2899dd2aae2c6519d4573107928",
+            "token_count": 89
+        },
+        "app/Views/Public/ECommerce/gift_cards.php": {
+            "hash": "6d62ca8c2f5111f8aeaec2e4365c4f9301a8d9a13280451ab616a73772b5cb83",
+            "token_count": 77
+        },
+        "app/Views/Public/ECommerce/global_courses.php": {
+            "hash": "e1d70213ba69312f2ed47ca1fd8b624b67ec3b74f4ce07dbf5278234fbb8b326",
+            "token_count": 162
+        },
+        "app/Views/Public/ECommerce/global_products.php": {
+            "hash": "56755b9220855769727d3a819f9b0c2bd414a4320d00d3b3e28e744b45d167b5",
+            "token_count": 199
+        },
+        "app/Views/Public/ECommerce/katalog.php": {
+            "hash": "591e1f3b28e915e5e6b13495082c595aa46acffb959606833d240d7575e33584",
+            "token_count": 1381
+        },
+        "app/Views/Public/ECommerce/packages.php": {
+            "hash": "4505665da9422fe295170672c644d0e2380321e68fd79c608cb57cb6b03ffef1",
+            "token_count": 258
+        },
+        "app/Views/Public/ECommerce/purchase_success.php": {
+            "hash": "e4673e653e1a91adc8ed938bbebfcc6a2d1d525baddfef5e249dacd444100c58",
+            "token_count": 84
+        },
+        "app/Views/Public/ECommerce/service_detail.php": {
+            "hash": "1418060808c4e8c2f7e834ff4ef752c75764bd613df42f186687f4fe2f83d441",
+            "token_count": 1381
+        },
+        "app/Views/Public/Error/response_code.php": {
+            "hash": "48cb2ab12160b791e48c54cd6749fad9cfc38045dc9d04d4ab0db7bba8235e94",
+            "token_count": 475
+        },
+        "app/Views/Public/Forum/category.php": {
+            "hash": "2b1032b1552dd3e9007a5a28e61f150bc46b533e16c2812f42cdd6880945d187",
+            "token_count": 373
+        },
+        "app/Views/Public/Forum/create_topic.php": {
+            "hash": "9da17d8c9dbbbcd484406d8c35973c59c540e1dae3d2a0bdf8a1e4f024795737",
+            "token_count": 86
+        },
+        "app/Views/Public/Forum/forum.php": {
+            "hash": "5d635d1eb48839c9c9ebb36470ea848729814a65f0e503fa09e95208e4875ddd",
+            "token_count": 213
+        },
+        "app/Views/Public/Forum/topic.php": {
+            "hash": "c106011d9abd94992564d1d3194ff2e05a2abf945bbbdd579eaab25037cb00c1",
+            "token_count": 756
+        },
+        "app/Views/Public/Legal/billing.php": {
+            "hash": "da99f3b221586bd58132d8ea2e6cb92d83834f996964189b0897204dde7e20a9",
+            "token_count": 1
+        },
+        "app/Views/Public/Legal/document.php": {
+            "hash": "edd58d02743ba26d4f02c42f03fe859306a880df4ebc73fe6149fc2eae6fa198",
+            "token_count": 132
+        },
+        "app/Views/Public/Legal/index.php": {
+            "hash": "04298b128ae641e95d51d5e6a3df17a09023ec7f89eb11787b2b9c22dd1db6ea",
+            "token_count": 176
+        },
+        "app/Views/Public/Legal/privacy.php": {
+            "hash": "6f9bfbd8c45e3e5e3745b662d211dd601fda60a4befb9fe287a7b402513a2615",
+            "token_count": 1
+        },
+        "app/Views/Public/Legal/report_content.php": {
+            "hash": "9969ed82b077bd14002accd72cc08d856c4c9e9094ddee641de6e25c660daeb0",
+            "token_count": 406
+        },
+        "app/Views/Public/Legal/terms.php": {
+            "hash": "314cd38d8335f33d55bfd790fdca48ddecd50bcbbf5122c017b88f1dc9c73c6e",
+            "token_count": 1
+        },
+        "app/Views/Public/Marketing/b2b_landing.php": {
+            "hash": "48427c020b9a612ade1327c53246eee4221161075269dc9f4e66835d2b59d9ad",
+            "token_count": 1058
+        },
+        "app/Views/Public/Marketing/campaign1.php": {
+            "hash": "9a2b110e0f635d25d9a9d4f4072ad9aa93364c77ec6f9198f1a666a515130af6",
+            "token_count": 543
+        },
+        "app/Views/Public/Marketing/campaign2.php": {
+            "hash": "6592246f4c203fa7a5f4a5f4b0a49e2adf8bbec7d2aafd51e514fb3cb5a3d8ba",
+            "token_count": 507
+        },
+        "app/Views/Public/Marketing/campaign3.php": {
+            "hash": "3de2cd3fad1a721cc413aff8fdffe64f3152d039241c63bcd9ece4ae5b3b47eb",
+            "token_count": 549
+        },
+        "app/Views/Public/Marketing/campaign4.php": {
+            "hash": "6f3d57138bbe355075b26e0515c3a012b3b7119802ce35820998592c00d5830c",
+            "token_count": 548
+        },
+        "app/Views/Public/Marketing/customweborder.php": {
+            "hash": "e5465a1fb3db7095b05f90a9919e30b1f6c41a8bcefda53850249b288673cc41",
+            "token_count": 1
+        },
+        "app/Views/Public/Marketing/google_verification.php": {
+            "hash": "ba8eaab327b1024e8e6869b7a2cd51e503bcd9e136e964597f0e28fa5c545479",
+            "token_count": 8
+        },
+        "app/Views/Public/Marketing/landing.php": {
+            "hash": "596aad96845aeb4de5e69922be5f62e56e6e29b07c7462865cd0129e3717faa2",
+            "token_count": 662
+        },
+        "app/Views/Public/Marketing/newsletter_unsubscribe.php": {
+            "hash": "8f35b9a1033bf315b57e356f7ad96f02f15d19630d43c6997a22974eaa0e9660",
+            "token_count": 80
+        },
+        "app/Views/Public/Marketing/unsubscribe.php": {
+            "hash": "695c40a73175855eceeea8645b7d2ebbfe8cce63a10eba99d24669e320ec5b03",
+            "token_count": 104
+        },
+        "app/Views/Public/Miscellaneous/profile.php": {
+            "hash": "2fd84a5776941bae4f031809d2f08d62fe4233e2f793b650f11f301dda72128c",
+            "token_count": 406
+        },
+        "app/Views/Public/Utility/search.php": {
+            "hash": "853599f38039f432aea76ee731c69444723bf882fc6cf62230c0d95c4a25a60b",
+            "token_count": 250
+        },
+        "app/Views/Public/shared_styles.php": {
+            "hash": "8195c7aa936f48378ebd9dabebfdc328904f2fe3b98235c779744bd5c647f386",
+            "token_count": 47
+        },
+        "app/Views/Superadmin/activity-logs.php": {
+            "hash": "aceea9e61fcf21b4211704b4eec45cd821bac4fe6746aa50afa8d7b095543f63",
+            "token_count": 275
+        },
+        "app/Views/Superadmin/analytics.php": {
+            "hash": "565c6710575ddb28e33c0e58e6bc20319338d733529864fdae0e267170f257cc",
+            "token_count": 1615
+        },
+        "app/Views/Superadmin/campaigns.php": {
+            "hash": "acc458c2976b547bbec8815f774653bcc06e9bda2d1b0277a0b037ef18d4c8af",
+            "token_count": 675
+        },
+        "app/Views/Superadmin/categories.php": {
+            "hash": "a483cb0b608f387e287d437de5bf654106ddcb53aaeff9039a0e820cbf4c696a",
+            "token_count": 297
+        },
+        "app/Views/Superadmin/companies.php": {
+            "hash": "80b7a79ce7bb35eb156ef8ec413fd4280c15e7f941847d0deeb4a19aaf0e5ff4",
+            "token_count": 85
+        },
+        "app/Views/Superadmin/company-edit.php": {
+            "hash": "525e92e662eb8e641ae78edd9ec6f02b21de69723b39b58ad3c058f540cf9c06",
+            "token_count": 265
+        },
+        "app/Views/Superadmin/dashboard/activity.php": {
+            "hash": "a1fd8e66750493d51588f6578cdd6d9361e0d663648f4e2b0d7ec362883bee7a",
+            "token_count": 73
+        },
+        "app/Views/Superadmin/dashboard/control_center.php": {
+            "hash": "033f26f9ec8ffb7656338436c9f2b5e5233609ee93839c4df2fdf969303a83e6",
+            "token_count": 13
+        },
+        "app/Views/Superadmin/dashboard/health.php": {
+            "hash": "e423a1d16ea530ca9d080e6855111092aedc3070c13221900f57025a3788e273",
+            "token_count": 86
+        },
+        "app/Views/Superadmin/dashboard/hero.php": {
+            "hash": "34abe62728feed86cc8f5187ff480be6158e445c8d5d601a2156200c22c7143e",
+            "token_count": 1
+        },
+        "app/Views/Superadmin/dashboard/stats.php": {
+            "hash": "1efd68836a6403a72f2a04c5eaf44a99fa292dc1c19fc289db6e9bf90851b102",
+            "token_count": 79
+        },
+        "app/Views/Superadmin/debug.php": {
+            "hash": "6458d74fd4549db7f2ee1100132f92dc8ac4879b10525c67756f5c988ad93b4b",
+            "token_count": 286
+        },
+        "app/Views/Superadmin/email-tester.php": {
+            "hash": "39807980ef495b2ac72de5180b483913740562f72ac9eefb7e790a252e5b76b0",
+            "token_count": 133
+        },
+        "app/Views/Superadmin/google_ads.php": {
+            "hash": "52e958021eb038dad1234ad2d3b36cb58fabd949bbe9fb9072f3d22eea64bedf",
+            "token_count": 1275
+        },
+        "app/Views/Superadmin/index.php": {
+            "hash": "d55a6a88175b171e0c40c2ab148557200199eb8308e672d38656ca10dd9d558d",
+            "token_count": 65
+        },
+        "app/Views/Superadmin/profile.php": {
+            "hash": "782148801b874e9f85474a67f85f2597cb31e030a2314b04446b5082af88e653",
+            "token_count": 120
+        },
+        "app/Views/Superadmin/roles.php": {
+            "hash": "5b1fae44519d4c10ecec4aba85c0accfd2072f57b4a12fb4f358385bfcd29cd5",
+            "token_count": 326
+        },
+        "app/Views/Superadmin/settings.php": {
+            "hash": "c15317a91574b432c50fcfc9d06921bee514ddf5a51fc99a20f131e74903e6d2",
+            "token_count": 739
+        },
+        "app/Views/Superadmin/support-inbox.php": {
+            "hash": "decc5672433d5d77e4076d5d4d6999d2981432468f14c3f88a6dbf0100ea451e",
+            "token_count": 3
+        },
+        "app/Views/Superadmin/users.php": {
+            "hash": "9c298adc014b47c31d473093d2e717b67ea217fbbb96280c1d87e68b5747c3c9",
+            "token_count": 85
+        },
+        "app/Views/Tenant/courses.php": {
+            "hash": "531dcca41ba336f1489dcba25c41f323d0674bb2c3295526c0130c57c3c9dacf",
+            "token_count": 628
+        },
+        "app/Views/Tenant/eshop.php": {
+            "hash": "fa76f9d7c4c90d85aa4a51bbc70247b00578ef0d03c7a63912266cfdc930f6e4",
+            "token_count": 527
+        },
+        "app/Views/Tools/minifier.php": {
+            "hash": "7e76f03e368ba557107a5cbce351f7cfd5abdf9a736edc94505b4200946aca2c",
+            "token_count": 120
+        },
+        "app/Views/User/cancel-reservation.php": {
+            "hash": "dcf2cc1974e377aad71ea5959e97f308332bf01e8ee359064d80e2f20e5c74f1",
+            "token_count": 58
+        },
+        "app/Views/User/chat.php": {
+            "hash": "29f0590f3f535eff338f98473b39e0aecd9e8432423a2224115ec883862b5770",
+            "token_count": 118
+        },
+        "app/Views/User/course_view.php": {
+            "hash": "c6800eec297531680518b1c93f7725eba06f1541d1aab5e69ed31f8d0572b700",
+            "token_count": 624
+        },
+        "app/Views/User/dashboard/gamification_tab.php": {
+            "hash": "a4baf74d5a9ed18b2bf59fc788e5e4b6c568614753ea2f1f5a1004a282e82689",
+            "token_count": 235
+        },
+        "app/Views/User/dashboard/hero.php": {
+            "hash": "26ee0c17c32d9e62e3abad690e735a46c26a3d2e763bf4a5055eee2b35813646",
+            "token_count": 356
+        },
+        "app/Views/User/dashboard/knowledges_tab.php": {
+            "hash": "0155f9853640caf96b7b916efc0d3c15953a4f56b2a9b7e710cf74e46f2a767b",
+            "token_count": 109
+        },
+        "app/Views/User/dashboard/loyalty_tab.php": {
+            "hash": "86770d8aec79866ef6d99b3cb2beaf075fef654acdf51af34a7cc3db3a84c0de",
+            "token_count": 82
+        },
+        "app/Views/User/dashboard/overview_tab.php": {
+            "hash": "8fb19a4190e4e3cc40a8f008fd60aac1eb0a66b69820d36b9c78a35d92038efa",
+            "token_count": 887
+        },
+        "app/Views/User/dashboard/pinned.php": {
+            "hash": "1ed5080d6c728769994d8b589d3c3acac4ca89c88c3a6a9af2529b7337079923",
+            "token_count": 174
+        },
+        "app/Views/User/dashboard/products_tab.php": {
+            "hash": "3b131b8c04c7b1ad57497580e72bc70d90300029e1f11f2be194f6f8bee87036",
+            "token_count": 172
+        },
+        "app/Views/User/dashboard/quick_links.php": {
+            "hash": "d27a79b9c655cbf1bed2978daa9b7e9e6f9b8c4788de2919ed313118cbfdd825",
+            "token_count": 84
+        },
+        "app/Views/User/dashboard/recommended.php": {
+            "hash": "4f87cd6b777050fc004fd5be8cba0a0a25955804150134127db78eb7dc70d3c6",
+            "token_count": 145
+        },
+        "app/Views/User/dashboard/reservations_tab.php": {
+            "hash": "55c3a2589ac6c629c6c9a211e773d599db6fa3ea8f019920cdbc6b551b84b25e",
+            "token_count": 682
+        },
+        "app/Views/User/dashboard/stats.php": {
+            "hash": "d2d8a025ef78fc2a5ca3790341c4a119f0f3e63419b7a249e74c4cca7a5d8085",
+            "token_count": 70
+        },
+        "app/Views/User/dashboard/tabs.php": {
+            "hash": "9896539775c53362c3f5b66a546092242039986f0f5a586c2b49a090c972c357",
+            "token_count": 1
+        },
+        "app/Views/User/favorites.php": {
+            "hash": "b88b7dad0cc7baf14eca01fde9f037bd2341c9b849106990a442c54ae266d9c8",
+            "token_count": 170
+        },
+        "app/Views/User/index.php": {
+            "hash": "57b5c4cf2846d73cdc9489c6646f13b9e6d834bdba4965cefd73011e21eaadd8",
+            "token_count": 231
+        },
+        "app/Views/User/order.php": {
+            "hash": "05b723c891c96be8d385a996ddba5df6c88b33de2d55f542209abd21d863b00f",
+            "token_count": 286
+        },
+        "app/Views/User/profile.php": {
+            "hash": "94adb380f53a1d25ce985f45213cc9cafcf2137216adbb7040d4c852defde3f3",
+            "token_count": 178
+        },
+        "app/Views/User/reservation.php": {
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "token_count": 0
+        },
+        "app/Views/Widgets/booking.php": {
+            "hash": "fa7806a382b488dff107f3519b414a7ce02a619e0da638e914f91efd14e3c211",
+            "token_count": 316
+        },
+        "app/Views/emails/appointment_reminder.php": {
+            "hash": "9eed700748e95ab56a4eebeea6e686b3ff5199eef90d2962ea6dc513c857d2da",
+            "token_count": 106
+        },
+        "app/Views/emails/birthday.php": {
+            "hash": "d5caf93b295a7f956cef79a8397f4040aaf4969dea9cba4c06c8baac022ecf75",
+            "token_count": 61
+        },
+        "app/Views/emails/claim_business.php": {
+            "hash": "084b20d0c53ff701d7621b85b78960aa64b6028567aa52685f2e08c54173d746",
+            "token_count": 152
+        },
+        "app/Views/emails/default.php": {
+            "hash": "429572036a8e2d5088e9f5b1c172a619e4b8329eb1a7ea035fee4f81d9c597fa",
+            "token_count": 59
+        },
+        "app/Views/emails/follow_up.php": {
+            "hash": "bb2230b674efd344c2158f8f47394bd5557bd345928e3dc6282b3bd0450ab919",
+            "token_count": 85
+        },
+        "app/Views/emails/password_reset.php": {
+            "hash": "b8b8bc81dc9d3e2697127e6578a45bfa3449ba59a7f60aa489038aef06b55c2b",
+            "token_count": 49
+        },
+        "app/Views/emails/win_back.php": {
+            "hash": "0b41f4c75b6926fb3e3b7ec3ecef380333db4d7f415c40c29b2e178adc80565f",
+            "token_count": 69
+        },
+        "app/Views/errors/503.php": {
+            "hash": "28df11f4a30b6f86d76e16c903f18d4bc5fc7fe4cb4b354c1a61d8caff85523e",
+            "token_count": 286
+        },
+        "app/Views/errors/error.php": {
+            "hash": "381ecb9cb6b5c96b71ca31fbdf7d79b4fa5418980b92e95751fccf21ae08bc6b",
+            "token_count": 60
+        },
+        "app/Views/errors/wip.php": {
+            "hash": "339eec81a1f1dabc3b83d59dcd5d3ae19d8d90c0a0c472716588c48cd80010eb",
+            "token_count": 24
+        }
+    }
+}

@@ -1,0 +1,219 @@
+/* ================== LEGAL & DOC PAGES ================== */
+.lnd-doc-hero {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  padding: 160px 0 80px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(59, 130, 246, 0.15),
+      transparent 60%
+    ),
+    var(--color-bg-base);
+  overflow: hidden;
+}
+
+.lnd-doc-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(circle at 50% 50%, black, transparent 80%);
+  pointer-events: none;
+}
+
+.lnd-doc-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.lnd-doc-hero-icon {
+  font-size: 3rem;
+  color: #3b82f6;
+  margin-bottom: 1rem;
+}
+
+.lnd-doc-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #60a5fa;
+  margin-bottom: 1.5rem;
+}
+
+.lnd-doc-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.lnd-doc-wrap {
+  position: relative;
+  padding: 40px 0 100px;
+  background: var(--color-bg-base);
+}
+
+.lnd-doc-card {
+  background: var(--color-bg-card);
+  border: var(--border-glass);
+  border-radius: var(--radius-xl);
+  padding: 50px;
+  backdrop-filter: blur(20px);
+  box-shadow: var(--shadow-glass);
+  max-width: 900px;
+  margin: -80px auto 0;
+  position: relative;
+  z-index: 3;
+}
+
+.lnd-doc-badge {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+  padding: 4px 12px;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.lnd-doc-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-white);
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.lnd-doc-content {
+  color: #d4d4d8;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.lnd-doc-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin: 2.5rem 0 1rem;
+}
+
+.lnd-doc-content p {
+  margin-bottom: 1.2rem;
+}
+
+.lnd-doc-content ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.lnd-doc-content li {
+  margin-bottom: 0.5rem;
+}
+
+.lnd-doc-content strong {
+  color: #60a5fa;
+}
+
+.lnd-doc-footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.lnd-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lnd-btn-primary:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--color-white);
+}
+
+.lnd-doc-footer-note {
+  font-size: 0.9rem;
+  color: #71717a;
+}
+
+/* Light Theme Overrides */
+body.is-gdpr-page.light-theme .lnd-doc-hero {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.1), transparent 60%),
+    var(--color-slate-50);
+}
+
+body.is-gdpr-page.light-theme .lnd-doc-hero-grid {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+}
+
+body.is-gdpr-page.light-theme .lnd-doc-heading,
+body.is-gdpr-page.light-theme .lnd-doc-hero-title,
+body.is-gdpr-page.light-theme .lnd-doc-title {
+  color: var(--dark-surface);
+}
+
+body.is-gdpr-page.light-theme .lnd-doc-wrap {
+  background: var(--color-slate-50);
+}
+
+body.is-gdpr-page.light-theme .lnd-doc-card {
+  background: var(--color-white);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+body.is-gdpr-page.light-theme .lnd-doc-content {
+  color: var(--color-slate-600);
+}
+
+body.is-gdpr-page.light-theme .lnd-btn-primary {
+  background: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+}
+
+body.is-gdpr-page.light-theme .lnd-btn-primary:hover {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+@media (max-width: 768px) {
+  .lnd-doc-card {
+    padding: 30px 20px;
+  }
+}
+
+body.is-gdpr-page .lnd-doc-wrap,
+body.is-gdpr-page div.lnd-doc-hero {
+  background: 0 0 !important;
+}

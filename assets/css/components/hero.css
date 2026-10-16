@@ -1,0 +1,16 @@
+/*
+ * Hero Component Styles
+ */
+
+/* Utilities for Hero */
+.text-balance {
+  text-wrap: balance;
+}
+
+.opacity-90 {
+  opacity: 0.9;
+}
+
+.opacity-30 {
+  opacity: 0.3;
+}

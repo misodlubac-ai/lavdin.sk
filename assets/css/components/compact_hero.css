@@ -1,0 +1,683 @@
+/* ═══════════════════════════════════════════════════
+   Compact Theme — Hero Component
+   Light-adapted styles for the unified hero template
+   (pm-hero-* classes shared with elegant theme)
+   ═══════════════════════════════════════════════════ */
+
+/* ── Base Container ── */
+.pm-hero-upgraded {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--c-bg, var(--color-slate-50));
+}
+
+/* ── Cinematic Background ── */
+.pm-hero-bg-wrapper {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.pm-hero-main-img-animated {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+  -webkit-animation: compactKenBurns 20s ease-out forwards;
+  animation: compactKenBurns 20s ease-out forwards;
+}
+
+/* ── Depth Overlay ── */
+.pm-hero-overlay-deep {
+  position: absolute !important;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.45) 0%,
+    rgba(15, 23, 42, 0.72) 45%,
+    rgba(15, 23, 42, 0.96) 100%
+  ) !important;
+  backdrop-filter: blur(1.5px);
+  -webkit-backdrop-filter: blur(1.5px);
+}
+
+[data-bs-theme="dark"] .pm-hero-overlay-deep {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 15, 30, 0.55) 0%,
+    rgba(10, 15, 30, 0.8) 45%,
+    rgba(10, 15, 30, 0.98) 100%
+  ) !important;
+}
+
+/* ── Content Wrapper ── */
+.pm-hero-content-wrapper,
+.pm-hero-content-wrapper.reveal-up {
+  position: relative;
+  z-index: 2;
+  width: 100% !important;
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+  padding: 9rem 1rem 5rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
+
+/* Force text centering */
+.pm-hero-content-wrapper h1,
+.pm-hero-content-wrapper h1 *,
+.pm-hero-content-wrapper p,
+.pm-hero-content-wrapper p * {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ── Force white text inside the dark hero overlay ──
+   The compact theme sets body/heading colors to dark (--c-text-main: var(--dark-surface)).
+   These cascade into the hero and make text invisible against the overlay.
+   We must use !important to override them. */
+
+.pm-hero-upgraded,
+.pm-hero-upgraded .pm-hero-content-wrapper,
+.pm-hero-upgraded .pm-hero-content-wrapper h1,
+.pm-hero-upgraded .pm-hero-content-wrapper h2,
+.pm-hero-upgraded .pm-hero-content-wrapper h3,
+.pm-hero-upgraded .pm-hero-content-wrapper h4,
+.pm-hero-upgraded .pm-hero-content-wrapper h5,
+.pm-hero-upgraded .pm-hero-content-wrapper h6 {
+  color: var(--color-white) !important;
+}
+
+.pm-hero-upgraded .pm-hero-content-wrapper p {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.pm-hero-upgraded .pm-hero-content-wrapper a:not(.pm-btn-book),
+.pm-hero-upgraded .pm-hero-content-wrapper span {
+  color: inherit;
+}
+
+/* ── Badge ── */
+.pm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.16) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  padding: 5px 14px;
+  border-radius: 9999px !important;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-white) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ── Mobile Location & Contact Meta Strip ── */
+.pm-hero-mobile-meta {
+  width: 100%;
+  max-width: 440px;
+}
+
+.pm-hero-meta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 9999px;
+  padding: 5px 13px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.pm-hero-meta-badge i {
+  color: #60a5fa !important;
+}
+
+.pm-hero-meta-badge:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff !important;
+}
+
+/* ── Action Bar Containers ── */
+.pm-hero-actions-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pm-hero-secondary-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pm-hero-secondary-actions:empty {
+  display: none !important;
+}
+
+/* ── Live Dot ── */
+.pm-live-dot {
+  width: 8px;
+  height: 8px;
+  position: relative;
+}
+
+.pm-live-dot,
+.pm-live-dot::after {
+  background: var(--color-emerald-500, #10b981);
+  border-radius: 50%;
+}
+
+.pm-live-dot::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  animation: compactLivePulse 2s infinite;
+}
+
+@keyframes compactLivePulse {
+  0% {
+    opacity: 0.8;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* ── Glass Logo ── */
+.pm-glass-logo {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.pm-glass-logo:hover {
+  
+}
+
+/* ── Glass Action Panel ── */
+.pm-glass-panel {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.pm-glass-panel:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.55);
+  transform: translateY(-2px);
+}
+
+/* ── Action Bar Typography & Styling ── */
+#heroActionButtons {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+}
+
+#heroActionButtons .pm-action-label,
+.pm-action-label {
+  font-size: 0.75rem;
+  color: #6b7280 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+#heroActionButtons .pm-action-text,
+.pm-action-text {
+  font-size: 0.95rem;
+  color: #111827 !important;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#heroActionButtons .pm-action-text i {
+  color: #0d6efd !important;
+}
+
+a.pm-action-text:hover {
+  color: var(--c-primary, #0d6efd) !important;
+}
+
+/* ── Icon Buttons inside Action Bar ── */
+.pm-btn-icon,
+#heroActionButtons .pm-btn-icon {
+  width: 44px;
+  height: 44px;
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: var(--radius-lg, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569 !important;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.pm-btn-icon i,
+#heroActionButtons .pm-btn-icon i {
+  color: #475569 !important;
+}
+
+.pm-btn-icon:hover,
+#heroActionButtons .pm-btn-icon:hover {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  transform: translateY(-2px);
+  color: #0d6efd !important;
+}
+
+.pm-btn-icon:hover i,
+#heroActionButtons .pm-btn-icon:hover i {
+  color: #0d6efd !important;
+}
+
+.pm-btn-icon.is-favorite,
+#heroActionButtons .pm-btn-icon.is-favorite,
+.pm-btn-icon.is-favorite i,
+#heroActionButtons .pm-btn-icon.is-favorite i {
+  color: #ef4444 !important;
+  background: #fef2f2 !important;
+  border-color: #fecaca !important;
+}
+
+.pm-btn-icon.is-contact,
+#heroActionButtons .pm-btn-icon.is-contact,
+.pm-btn-icon.is-contact i,
+#heroActionButtons .pm-btn-icon.is-contact i {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #0d6efd !important;
+}
+
+/* ── Circle Icon Buttons ── */
+.pm-btn-icon-circle,
+#heroActionButtons .pm-btn-icon-circle {
+  border-radius: 50% !important;
+  background: #f8fafc !important;
+  color: #475569 !important;
+  border: 1px solid #e2e8f0 !important;
+  transition: all 0.2s ease;
+}
+
+.pm-btn-icon-circle i,
+#heroActionButtons .pm-btn-icon-circle i {
+  color: #475569 !important;
+}
+
+.pm-btn-icon-circle:hover,
+#heroActionButtons .pm-btn-icon-circle:hover {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #0d6efd !important;
+}
+
+.pm-btn-icon-circle:hover i,
+#heroActionButtons .pm-btn-icon-circle:hover i {
+  color: #0d6efd !important;
+}
+
+.pm-btn-icon-circle.is-contact,
+#heroActionButtons .pm-btn-icon-circle.is-contact,
+.pm-btn-icon-circle.is-contact i,
+#heroActionButtons .pm-btn-icon-circle.is-contact i {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #0d6efd !important;
+}
+
+.pm-btn-icon-circle.is-favorite,
+#heroActionButtons .pm-btn-icon-circle.is-favorite,
+.pm-btn-icon-circle.is-favorite i,
+#heroActionButtons .pm-btn-icon-circle.is-favorite i {
+  background: #fef2f2 !important;
+  border-color: #fecaca !important;
+  color: #ef4444 !important;
+}
+
+#heroActionButtons .fa-gift {
+  color: #0d6efd !important;
+}
+
+/* ── Book Button ── */
+.pm-btn-book {
+  background: var(--c-primary, #2563eb);
+  color: #fff !important;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 4px 14px
+    color-mix(in srgb, var(--c-primary, #2563eb) 40%, transparent);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pm-btn-book:hover {
+  background: color-mix(in srgb, var(--c-primary, #2563eb) 85%, black);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px
+    color-mix(in srgb, var(--c-primary, #2563eb) 50%, transparent);
+  color: #fff !important;
+}
+
+/* ── Hero Book Button Responsive ── */
+.pm-hero-book-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pm-hero-book-text {
+  /* Visible by default */
+}
+
+/* ── Responsive ── */
+
+/* ── Contenteditable Admin States ── */
+body.theme-compact [contenteditable="true"] {
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+body.theme-compact [contenteditable="true"]:hover {
+  outline: 1px dashed rgba(255, 255, 255, 0.3);
+  padding: 2px 6px;
+}
+
+body.theme-compact [contenteditable="true"]:focus {
+  outline: 2px solid var(--c-primary, #2563eb);
+  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* ── Stats Card ── */
+.pm-stats {
+  display: flex;
+  gap: 0;
+  background: var(--c-surface, rgba(255, 255, 255, 0.85));
+  border: 1px solid var(--c-border, rgba(226, 232, 240, 0.8));
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+
+.pm-stat {
+  flex: 1;
+  text-align: center;
+  padding: 28px 16px;
+  border-right: 1px solid var(--c-border, rgba(226, 232, 240, 0.8));
+  transition: background 0.3s;
+  min-width: 0;
+}
+
+.pm-stat:last-child {
+  border-right: none;
+}
+
+.pm-stat:hover {
+  background: color-mix(in srgb, var(--c-primary, #2563eb) 5%, transparent);
+}
+
+.pm-stat-val {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--c-primary, #2563eb);
+  line-height: 1.5;
+}
+
+.pm-stat-lbl {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--c-text-muted, var(--color-slate-500));
+  margin-top: 8px;
+  font-weight: 800;
+}
+
+/* ═══════════════════════════════════════════════════
+   Compact Theme — Override dark-theme variables
+   The shared unified templates (about_story, custom_sections,
+   etc.) use --pm-* vars and inline rgba(255,255,255,…) colors
+   designed for the dark elegant theme. Map them to light values.
+   ═══════════════════════════════════════════════════ */
+
+body.theme-compact {
+  --pm-primary: var(--c-primary, #2563eb);
+  --pm-bg: var(--c-bg, var(--color-slate-50));
+  --pm-surface: var(--c-surface, rgba(255, 255, 255, 0.85));
+  --pm-card: var(--c-surface-solid, var(--color-white));
+  --pm-border: var(--c-border, rgba(226, 232, 240, 0.8));
+  --pm-muted: var(--c-text-muted, var(--color-slate-600));
+  --pm-text: var(--c-text-main, var(--dark-surface));
+  --pm-r: 16px;
+  --pm-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.04));
+  --pm-blue: var(--c-primary, #2563eb);
+}
+
+/* ── pm-card for light theme ── */
+body.theme-compact .pm-card {
+  background: var(--c-surface-solid, var(--color-white));
+  border: 1px solid var(--c-border, rgba(226, 232, 240, 0.8));
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.04));
+  color: var(--c-text-main, var(--dark-surface));
+}
+
+body.theme-compact .pm-card:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--c-primary, #2563eb) 30%,
+    var(--c-border)
+  );
+  box-shadow: var(--shadow-hover, 0 24px 48px rgba(0, 0, 0, 0.08));
+}
+
+body.theme-compact .pm-card::before {
+  display: none;
+}
+
+/* ── Fix inline white text inside pm-card ── */
+body.theme-compact .pm-card h1,
+body.theme-compact .pm-card h2,
+body.theme-compact .pm-card h3,
+body.theme-compact .pm-card h4,
+body.theme-compact .pm-card h5,
+body.theme-compact .pm-card h6 {
+  color: var(--c-text-main, var(--dark-surface)) !important;
+}
+
+body.theme-compact .pm-card .pm-content,
+body.theme-compact .pm-card p {
+  color: var(--c-text-muted, var(--color-slate-600)) !important;
+}
+
+body.theme-compact .pm-section-label {
+  color: var(--c-primary, #2563eb) !important;
+}
+
+/* Override the inline gradient divider next to section labels */
+body.theme-compact .pm-card .flex-grow-1[style*="rgba(255,255,255"] {
+  background: linear-gradient(
+    90deg,
+    var(--c-border, rgba(226, 232, 240, 0.8)),
+    transparent
+  ) !important;
+}
+@media (max-width: 991.98px) {
+  #header.lv-header ~ .lv-subnav.d-none ~ main,
+  #header.lv-header ~ .lv-subnav.d-none.d-lg-flex ~ main {
+    padding-top: var(--lvh-h, 60px) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .pm-hero-upgraded {
+    min-height: auto !important;
+    padding: 2.25rem 1rem 3.25rem !important;
+  }
+
+  .pm-hero-content-wrapper {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .pm-hero-content-wrapper h1 {
+    font-size: clamp(1.65rem, 6vw, 2.25rem) !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.025em !important;
+    margin-bottom: 0.65rem !important;
+  }
+
+  .pm-hero-content-wrapper p,
+  .pm-hero-content-wrapper p.subtitle-text {
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    margin-bottom: 1.25rem !important;
+    max-width: 520px !important;
+  }
+
+  #heroActionButtons {
+    width: 100% !important;
+    max-width: 420px !important;
+    border-radius: 16px !important;
+    padding: 12px 14px !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(229, 231, 235, 0.9) !important;
+    box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.28), 0 4px 12px -2px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .pm-hero-actions-container {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 10px !important;
+  }
+
+  .pm-hero-book-btn {
+    order: 1 !important;
+    width: 100% !important;
+    height: 48px !important;
+    padding: 0 20px !important;
+    border-radius: 10px !important;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 14px rgba(13, 110, 253, 0.3) !important;
+  }
+
+  .pm-hero-book-text {
+    display: inline !important;
+  }
+
+  .pm-hero-secondary-actions {
+    order: 2 !important;
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid #f1f5f9 !important;
+  }
+
+  .pm-hero-secondary-actions:empty {
+    display: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .pm-btn-icon-circle {
+    width: 42px !important;
+    height: 42px !important;
+    border-radius: 50% !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #475569 !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .pm-stats {
+    flex-wrap: wrap;
+    margin-top: -24px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.08) !important;
+  }
+
+  .pm-stat {
+    flex: 0 0 50%;
+    border-right: none;
+    border-bottom: 1px solid var(--c-border, rgba(226, 232, 240, 0.8));
+    padding: 16px 8px;
+  }
+
+  .pm-stat:nth-child(odd) {
+    border-right: 1px solid var(--c-border, rgba(226, 232, 240, 0.8));
+  }
+
+  .pm-stat:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .pm-hero-upgraded {
+    min-height: auto !important;
+    padding: 2rem 0.875rem 3rem !important;
+  }
+
+  .pm-hero-content-wrapper {
+    padding: 0 !important;
+  }
+}

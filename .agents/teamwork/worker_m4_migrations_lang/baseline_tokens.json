@@ -1,0 +1,250 @@
+{
+    "app/Core/Migrations/0001_core_infrastructure_options_store.php": {
+        "token_count": 20,
+        "hash": "7de7e3502d3a4b30fb21443472dc036c3cfcdc13e925f1eb62401be408423fe7"
+    },
+    "app/Core/Migrations/0002_core_infrastructure_security_rate_limiting.php": {
+        "token_count": 25,
+        "hash": "ef99b4fd8e113df65c77e828dabccddfdb4f4be8eb034bcf3ee99688d519c467"
+    },
+    "app/Core/Migrations/0003_core_infrastructure_chat_system.php": {
+        "token_count": 20,
+        "hash": "e77f27916fc706f960c7793ce942753b446478c9532c70f85eba0c6a3b82bf1c"
+    },
+    "app/Core/Migrations/0004_ensure_users_chat_has_correct_id_column_legacy_might_have_msg_id.php": {
+        "token_count": 108,
+        "hash": "820adf4f54b4b57d59544866fa488e71d6565212eb04ab15f0f966d99576b826"
+    },
+    "app/Core/Migrations/0005_rename_msg_id_to_id_while_preserving_auto_increment.php": {
+        "token_count": 15,
+        "hash": "94b044243ae8011ed8ce0d721079d8da51d08dff52461768f6958591e627b11c"
+    },
+    "app/Core/Migrations/0006_standardize_columns_and_add_missing_indices.php": {
+        "token_count": 134,
+        "hash": "812ca446a60137b9daef7b6d5dcbd1ccf0288f37c51d8a0289eb6087fa7e3563"
+    },
+    "app/Core/Migrations/0007_core_infrastructure_user_contacts.php": {
+        "token_count": 20,
+        "hash": "dcd926074c9ca637bea6fe9069e9059ad771a90672df6c8bf45ce8e45cecab2e"
+    },
+    "app/Core/Migrations/0008_core_infrastructure_company_reviews.php": {
+        "token_count": 20,
+        "hash": "25c31ac184a437971d72819694e15aaa88ece0e51482be26e348a2a8c303f12d"
+    },
+    "app/Core/Migrations/0009_dynamically_add_missing_user_id_column_to_company_reviews_for_backwards_compatibility.php": {
+        "token_count": 74,
+        "hash": "1f0bbda5a7746d335cbd87dbeefcf08323a33ed3823025d86a3312a50b0b3dcc"
+    },
+    "app/Core/Migrations/0010_companies_and_campaigns.php": {
+        "token_count": 30,
+        "hash": "24bf8382eb404dd45cd55efca41961bdc8959b944f969445ac838a540551e91b"
+    },
+    "app/Core/Migrations/0011_forum.php": {
+        "token_count": 30,
+        "hash": "ab29e0aea4d0be398d34d88f95ee1b1f8eb7ec7b94db8bcff57d01958c57584d"
+    },
+    "app/Core/Migrations/0012_seed_forum_categories.php": {
+        "token_count": 37,
+        "hash": "4fccd636995b3632c36469551c8f4e5cf1f5984d7b0780ae3f6c708a95ea7732"
+    },
+    "app/Core/Migrations/0013_company_profile_table.php": {
+        "token_count": 25,
+        "hash": "b77e8b8697388044232a25168fbc9c20d2282551972a6971b8b62ee89eb0bd11"
+    },
+    "app/Core/Migrations/0014_gallery_categories.php": {
+        "token_count": 54,
+        "hash": "4a545da026cc57a05da22237781be22071f95f026532ce626a3ca1f766eb1a26"
+    },
+    "app/Core/Migrations/0015_billing_updates_for_companies_using_try_catch_for_individual_alters_as_they_might_fail_if_column_exists.php": {
+        "token_count": 168,
+        "hash": "eecc13987a1f37548c75529003f6b1e5033286efad97d00014bfda8cd8694c83"
+    },
+    "app/Core/Migrations/0016_v16_8_3_pending_deletion.php": {
+        "token_count": 122,
+        "hash": "61a07affe9cedaa83d234b640d22b68a5994cf6b77f54cf9c70936a77e84ae06"
+    },
+    "app/Core/Migrations/0017_profile_table_upgrades.php": {
+        "token_count": 406,
+        "hash": "6ba253ad674fe454ef4fdcd62be278e2568dd51fa5195cd7ed7aace600af2f95"
+    },
+    "app/Core/Migrations/0018_employee_table_upgrades.php": {
+        "token_count": 83,
+        "hash": "03dcb675415171f64e8360145f0a9b302e49d42ae1f5a5c257e9d3996a3b0dba"
+    },
+    "app/Core/Migrations/0019_performance_indices_constraints.php": {
+        "token_count": 173,
+        "hash": "df58ee9e03f9433b71730c83e7d2195ef5375416afce0a712369a20f10955842"
+    },
+    "app/Core/Migrations/0020_schema_upgrades_for_events_compatible_way.php": {
+        "token_count": 76,
+        "hash": "933604cb237bda4507d9503f4a27ef82512c12aae0ef222e5a892315af7952de"
+    },
+    "app/Core/Migrations/0021_add_manual_tier_ends_at_to_companies.php": {
+        "token_count": 66,
+        "hash": "89fda4f6d1202c183e9c1a4946edf32c22ca96001bfe38221c1f2365f460bf98"
+    },
+    "app/Core/Migrations/0021_user_favorites.php": {
+        "token_count": 20,
+        "hash": "d123658db4c707c3071ff33b7ae999081ac2b73ddb729729c35ed8ec6ec43f76"
+    },
+    "app/Core/Migrations/0022_coupons_promo_code_infrastructure.php": {
+        "token_count": 151,
+        "hash": "77351ac989fef4c5664dd32c2e70b811ddc50cc13becaaaf69e34771d5e106c8"
+    },
+    "app/Core/Migrations/0023_robust_page_analytics_table.php": {
+        "token_count": 20,
+        "hash": "097f5b2ce24846f7cbb3789d2fdc30e8c6aa1d5d0cbdf0f502eacb9118869917"
+    },
+    "app/Core/Migrations/0024_utm_tracking_columns_for_page_analytics.php": {
+        "token_count": 100,
+        "hash": "e13f5bf6b1abe48b73f73977b8e0c49eebb45cfd98de3f16887e6d53c3654938"
+    },
+    "app/Core/Migrations/0025_custom_analytics_events_counters_table.php": {
+        "token_count": 20,
+        "hash": "ebaff8cb95ed701c1560054e87f66ff2ec9e82c99710af823d5a792032addca9"
+    },
+    "app/Core/Migrations/0026_email_verification_additions.php": {
+        "token_count": 32,
+        "hash": "d0e7c6b77e4f1fe67ae904fea9368c6a617e8f975c4f8dafe51c2e73aefd7f39"
+    },
+    "app/Core/Migrations/0027_mark_all_existing_users_as_verified_so_they_don_t_get_locked_out.php": {
+        "token_count": 88,
+        "hash": "7dd31978e0c5159ac57a8db3ef94206fe1860dc982a26ac5155556b0da8dc646"
+    },
+    "app/Core/Migrations/0028_employee_invite_tokens.php": {
+        "token_count": 20,
+        "hash": "6df893cf02f825cf1165178c1533ebb7d534b245516f2d4b251ef4364f17a3d7"
+    },
+    "app/Core/Migrations/0028_standardize_product_modules.php": {
+        "token_count": 91,
+        "hash": "74c67adb8f67f688085af3622e4107fd0d4c5962efddede940e50c5f18335f2a"
+    },
+    "app/Core/Migrations/0029_superadmin_email_log.php": {
+        "token_count": 20,
+        "hash": "75182484d129ac9b507589f747dde4f395c17caed073ecc46704daa486ae1ebe"
+    },
+    "app/Core/Migrations/0030_marketing_automation_engine.php": {
+        "token_count": 15,
+        "hash": "94b044243ae8011ed8ce0d721079d8da51d08dff52461768f6958591e627b11c"
+    },
+    "app/Core/Migrations/0031_central_log_for_all_automated_emails_reminders_follow_ups_win_back_birthday_etc.php": {
+        "token_count": 20,
+        "hash": "89b8b40c8fbd66f8af8670b79ccd5746373ee9d986cc918f2bd89140ca8e3253"
+    },
+    "app/Core/Migrations/0032_email_marketing_preferences_unsubscribe_management_gdpr.php": {
+        "token_count": 20,
+        "hash": "b42471d2e4019aaa6c6af428bf6a1bd95976d14dc6f63793dae709e6132757a8"
+    },
+    "app/Core/Migrations/0033_per_company_marketing_automation_settings.php": {
+        "token_count": 20,
+        "hash": "3753d122a489049ab72ed364be1a63af9c4fd9d8ebb95371041fb0309910d8db"
+    },
+    "app/Core/Migrations/0034_add_date_of_birth_to_users_for_birthday_campaigns.php": {
+        "token_count": 32,
+        "hash": "77f380f4aa46e1f2c631c77976054b890c98b9d6e33d5ef5d4ce1a5dc7fad92b"
+    },
+    "app/Core/Migrations/0035_global_marketing_automation_settings_superadmin_level_defaults.php": {
+        "token_count": 20,
+        "hash": "ba919d3b7ea3236bf7cd73797d2a7ed9198553120752d23fcc49eb92959e8dc3"
+    },
+    "app/Core/Migrations/0036_seed_default_row_if_empty.php": {
+        "token_count": 37,
+        "hash": "95d18e6ef6692632d0aba2ee6e4ac0b4b46ec7626c15573a06c966cf20443f9f"
+    },
+    "app/Core/Migrations/0037_support_chat_floating_widget_for_visitors.php": {
+        "token_count": 20,
+        "hash": "46562c7f32cc65d03591f7a214411aeb2c2e1537cb7ffa12aa4eede59712d7cd"
+    },
+    "app/Core/Migrations/0038_async_email_queue.php": {
+        "token_count": 20,
+        "hash": "f9eec93b0acf00ffd5d649cfb9edfa967fa6c07c47f40a01203689e75516871c"
+    },
+    "app/Core/Migrations/0039_multi_device_session_tracking.php": {
+        "token_count": 30,
+        "hash": "b063db7055249546169a58ce200aa8b1ad7e1759abbb4b261a27d6f14a9d07ea"
+    },
+    "app/Core/Migrations/0040_yellow_pages_pivot_authenticity_ranking.php": {
+        "token_count": 42,
+        "hash": "d3b92c8eb437d85a4393f9d193a41359d0b93dd5d81e65607404b05d48255150"
+    },
+    "app/Core/Migrations/0041_product_sprava_produktov_v_pro_states.php": {
+        "token_count": 32,
+        "hash": "de577be28778a2b8a3058856bfb37956b70d4518e7aa6fe814be59ca628287c2"
+    },
+    "app/Core/Migrations/0042_products_commerce.php": {
+        "token_count": 30,
+        "hash": "bbecb44c860b9002c30fdbc15b570b9c0f80fc36c87c924cb8c93eea492339b7"
+    },
+    "app/Core/Migrations/0043_knowledges_courses_educational_content.php": {
+        "token_count": 30,
+        "hash": "907260862c06949a560a1e760cf8c1490e010cf9b9e9f6f977a1a2ba485ace0f"
+    },
+    "app/Core/Migrations/0044_google_ads_integration.php": {
+        "token_count": 35,
+        "hash": "8cf7e2c40aea8dc51fb97ae492866b23e37d62c5c50ceb06068700715da237a3"
+    },
+    "app/Core/Migrations/0045_gift_cards_upgrades.php": {
+        "token_count": 100,
+        "hash": "fe7b72657b89784b37caef11230a4e81055b70ad32d4cac137b58b7711cae54f"
+    },
+    "app/Core/Migrations/0046_loyalty_points_system.php": {
+        "token_count": 67,
+        "hash": "e669ab361a05b8a4eb0e571dfc9f1ccea572d14e12aefe61f1535aa6148398dc"
+    },
+    "app/Core/Migrations/0047_update_digital_products.php": {
+        "token_count": 44,
+        "hash": "49d92173a23b1ca61e13d0618946bf72f2301e0790cf4ad4e1503477341ebe13"
+    },
+    "app/Core/Migrations/0048_update_knowledge_progress.php": {
+        "token_count": 20,
+        "hash": "538cf091ebf70c08dc2a8423f6765ef36d1df774cb73ea70c917a434b81e239f"
+    },
+    "app/Core/Migrations/0049_registration_fields.php": {
+        "token_count": 73,
+        "hash": "c644d01b68e260ea0ef496a679a2531f7fbd86a900b057ea6a96d0aaf7957b11"
+    },
+    "app/Core/Migrations/0050_cron_and_jobs.php": {
+        "token_count": 26,
+        "hash": "eccbdb97ee23f154e1fe8067cf95e182784b0b0144f566dc5cb0fa468f8f8e9c"
+    },
+    "app/Core/Migrations/0051_legal_compliance.php": {
+        "token_count": 21,
+        "hash": "3a7ba76e5c20fa8c83d678a78c9721ccde53aaf63f842ebb2e386433dacc532d"
+    },
+    "app/Core/Migrations/0052_phase_4_2_customer_booking_features.php": {
+        "token_count": 49,
+        "hash": "15f7edc981454f2319b3f339fec3a2555ec970c232c3b9ed8076c7bf4e4026c8"
+    },
+    "app/Core/Migrations/0053_tenant_page_views.php": {
+        "token_count": 20,
+        "hash": "188f9e608a87b032d2b91fbbdf4335291cdd8cb154fb595034d31a0843cb9a0b"
+    },
+    "app/Core/Migrations/0054_phase_b_compliance_and_seo.php": {
+        "token_count": 111,
+        "hash": "2c9ba8ecf48be9924c82fb080e16a53a65ebb517fb82d3a2d8d749cb5ee74503"
+    },
+    "app/Core/Migrations/0055_add_user_agent_to_login_challenges.php": {
+        "token_count": 35,
+        "hash": "675e7571624a782a0d0ed96c239ec154235f0c909d3a52a9b682f2acee761421"
+    },
+    "app/Lang/cz.php": {
+        "token_count": 156,
+        "hash": "fd9f1ba62ab0df254e62a96621b59c48fc898b74a5e6ae36dda6d16f021a4e92"
+    },
+    "app/Lang/en.php": {
+        "token_count": 156,
+        "hash": "ac16d1e7cb5da56f80894bbb490bc2c1e638bef0ac36e8c0ef74867375ccb915"
+    },
+    "app/Lang/hu.php": {
+        "token_count": 156,
+        "hash": "2cf9899c7c9de5be23af446d7aece08997a1e225187eb67623859b02f8a73b51"
+    },
+    "app/Lang/sk.php": {
+        "token_count": 156,
+        "hash": "694927395a9f48bac518955940faf624358e77036dbc67c41db7269ecc613b99"
+    },
+    "app/Resources/Legal/documents.php": {
+        "token_count": 292,
+        "hash": "6a3fa28650272b38623a8c380eb52171769ee70f6b50ecfb6303bedfe2955512"
+    }
+}

@@ -1,0 +1,302 @@
+/* 
+ * Dashboard Core 
+ * Contains shared layout components across all dashboards
+ */
+
+/* ── Settings Navigation ── */
+.settings-nav-group-label {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--color-text-muted);
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.settings-nav {
+  background: var(--color-bg-card, var(--color-white));
+  border-radius: var(--radius-md);
+  padding: 6px;
+  border: 1px solid var(--color-border, var(--color-border-light));
+}
+
+.settings-nav .nav-link {
+  color: var(--color-text-muted);
+  font-weight: 600;
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  margin-bottom: 1px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  border: 1px solid transparent;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.settings-nav .nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 0%;
+  background: var(--color-blue-600);
+  border-radius: var(--radius-md);
+  transition: height 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.settings-nav .nav-link.active::before {
+  height: 100%;
+}
+
+.settings-nav .nav-link .sn-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  background: var(--color-bg-body, var(--color-slate-100));
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+
+.settings-nav .nav-link.active,
+.settings-nav .nav-link:hover {
+  background: var(--color-bg-body, var(--color-blue-50));
+}
+
+.settings-nav .nav-link:hover {
+  color: var(--color-blue-800);
+}
+
+.settings-nav .nav-link:hover .sn-icon {
+  background: var(--color-blue-100);
+  color: var(--color-blue-600);
+}
+
+.settings-nav .nav-link.active {
+  color: var(--color-blue-700);
+  border-color: var(--color-blue-200);
+  font-weight: 700;
+}
+
+.settings-nav .nav-link.active .sn-icon {
+  background: var(--color-blue-600);
+  color: var(--color-white);
+}
+
+/* ── Glass Stat Card ── */
+.glass-stat-card {
+  background: var(--color-bg-card, #fff);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all var(--transition-bounce);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+[data-bs-theme="dark"] body .glass-stat-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.glass-stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+[data-bs-theme="dark"] body .glass-stat-card:hover {
+  box-shadow:
+    var(--shadow-lg),
+    0 20px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.glass-stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+[data-bs-theme="dark"] body .glass-stat-card::before {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.glass-stat-card .kpi-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  position: relative;
+}
+
+/* ── Glass Card (Shared) ── */
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-bs-theme="dark"] body .glass-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  z-index: 10;
+}
+
+[data-bs-theme="dark"] body .glass-card:hover {
+  box-shadow:
+    var(--shadow-lg),
+    0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+.glass-card:hover::before {
+  opacity: 1;
+}
+
+.glass-card.card-primary:hover {
+  border-color: rgba(13, 110, 253, 0.5);
+  box-shadow: 0 15px 45px rgba(13, 110, 253, 0.15);
+}
+
+.glass-card.card-success:hover {
+  border-color: rgba(25, 135, 84, 0.5);
+  box-shadow: 0 15px 45px rgba(25, 135, 84, 0.15);
+}
+
+.glass-card.card-info:hover {
+  border-color: rgba(13, 202, 240, 0.5);
+  box-shadow: 0 15px 45px rgba(13, 202, 240, 0.15);
+}
+
+.glass-card.card-warning:hover {
+  border-color: rgba(255, 193, 7, 0.5);
+  box-shadow: 0 15px 45px rgba(255, 193, 7, 0.15);
+}
+
+.glass-card.card-purple:hover {
+  border-color: rgba(111, 66, 193, 0.5);
+  box-shadow: 0 15px 45px rgba(111, 66, 193, 0.15);
+}
+
+.glass-card.card-danger:hover {
+  border-color: rgba(220, 53, 69, 0.5);
+  box-shadow: 0 15px 45px rgba(220, 53, 69, 0.15);
+}
+
+/* ── Badges ── */
+.badge-premium {
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.badge-pending {
+  background: var(--color-amber-50);
+  border: 1px solid var(--color-amber-100);
+  color: var(--color-amber-700);
+}
+.badge-confirmed {
+  background: var(--color-emerald-50);
+  border: 1px solid var(--color-emerald-100);
+  color: var(--color-emerald-800);
+}
+.badge-cancelled {
+  background: var(--color-red-50);
+  border: 1px solid var(--color-red-100);
+  color: var(--color-red-800);
+}
+.badge-paid {
+  background: var(--color-bg-body, var(--color-blue-50));
+  border: 1px solid var(--color-blue-100);
+  color: var(--color-blue-800);
+}
+
+/* Fix sidebar badges overlapping long text */
+.dashboard-sidebar .nav-link,
+.dashboard-sidebar .sidebar-accordion-trigger,
+.mobile-settings-nav .nav-link,
+.mobile-settings-nav .sidebar-accordion-trigger,
+.offcanvas-body .nav-link,
+.offcanvas-body .sidebar-accordion-trigger,
+.settings-nav .nav-link {
+  display: flex;
+  align-items: center;
+}
+.dashboard-sidebar .nav-link > span:not(.badge),
+.dashboard-sidebar .sidebar-accordion-trigger > span:not(.badge),
+.mobile-settings-nav .nav-link > span:not(.badge),
+.mobile-settings-nav .sidebar-accordion-trigger > span:not(.badge),
+.offcanvas-body .nav-link > span:not(.badge),
+.offcanvas-body .sidebar-accordion-trigger > span:not(.badge),
+.settings-nav .nav-link > span:not(.badge) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.dashboard-sidebar .nav-link > .badge,
+.dashboard-sidebar .sidebar-accordion-trigger > .badge,
+.mobile-settings-nav .nav-link > .badge,
+.mobile-settings-nav .sidebar-accordion-trigger > .badge,
+.offcanvas-body .nav-link > .badge,
+.offcanvas-body .sidebar-accordion-trigger > .badge,
+.settings-nav .nav-link > .badge {
+  flex-shrink: 0;
+  margin-left: auto;
+}

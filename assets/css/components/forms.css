@@ -1,0 +1,77 @@
+.form-control {
+  background-color: var(--color-bg-main);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-text-main);
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-inner);
+}
+
+.form-control:focus {
+  background-color: var(--color-white);
+  border-color: var(--color-primary);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--c-primary) 20%, transparent),
+    var(--shadow-inner);
+  outline: 0;
+}
+
+.auth-card .form-control {
+  background-color: var(--color-bg-main);
+  border: 1px solid var(--color-border-light);
+  padding: 0.875rem 1.25rem !important;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem !important;
+  transition: 0.2s !important;
+  color: var(--color-text-main);
+}
+
+.auth-card .form-control:focus {
+  background-color: var(--color-white);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-muted);
+}
+
+[data-bs-theme="dark"]
+  input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not(
+    [type="checkbox"]
+  ):not([type="radio"]),
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select,
+[data-bs-theme="dark"] .input-group-text,
+[data-bs-theme="dark"] textarea {
+  background-color: rgba(2, 6, 23, 0.8);
+  border-color: var(--dark-border);
+  color: var(--dark-text-main);
+  transition: all 0.3s ease;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus,
+[data-bs-theme="dark"] input:focus,
+[data-bs-theme="dark"] textarea:focus {
+  background-color: var(--color-bg-surface);
+  border-color: var(--color-primary);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--c-primary) 30%, transparent),
+    var(--shadow-inner);
+}
+
+[data-bs-theme="dark"] .form-control::placeholder,
+[data-bs-theme="dark"] .form-select::placeholder,
+[data-bs-theme="dark"] input::placeholder,
+[data-bs-theme="dark"] textarea::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
